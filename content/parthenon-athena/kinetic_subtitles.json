@@ -1,0 +1,338 @@
+[
+  {
+    "text": "TAHUKAH KAMU",
+    "startFrame": 3,
+    "endFrame": 23,
+    "emphasis": false
+  },
+  {
+    "text": "KUIL PALING SIMETRIS",
+    "startFrame": 23,
+    "endFrame": 51,
+    "emphasis": false
+  },
+  {
+    "text": "DI YUNANI INI",
+    "startFrame": 51,
+    "endFrame": 68,
+    "emphasis": true
+  },
+  {
+    "text": "DIBANGUN TANPA SATU",
+    "startFrame": 68,
+    "endFrame": 96,
+    "emphasis": true
+  },
+  {
+    "text": "PUN GARIS LURUS",
+    "startFrame": 96,
+    "endFrame": 126,
+    "emphasis": true
+  },
+  {
+    "text": "DIBANGUN TAHUN EMPAT",
+    "startFrame": 148,
+    "endFrame": 177,
+    "emphasis": true
+  },
+  {
+    "text": "RATUS EMPAT PULUH",
+    "startFrame": 177,
+    "endFrame": 195,
+    "emphasis": false
+  },
+  {
+    "text": "TUJUH HINGGA EMPAT",
+    "startFrame": 195,
+    "endFrame": 221,
+    "emphasis": false
+  },
+  {
+    "text": "RATUS TIGA PULUH",
+    "startFrame": 220,
+    "endFrame": 239,
+    "emphasis": false
+  },
+  {
+    "text": "DUA SEBELUM",
+    "startFrame": 239,
+    "endFrame": 254,
+    "emphasis": true
+  },
+  {
+    "text": "MASEHI DI ATHENA",
+    "startFrame": 254,
+    "endFrame": 286,
+    "emphasis": true
+  },
+  {
+    "text": "PARTHENON DIRANCANG IKTINOS",
+    "startFrame": 292,
+    "endFrame": 332,
+    "emphasis": true
+  },
+  {
+    "text": "DAN KALLIKRATES DARI",
+    "startFrame": 332,
+    "endFrame": 362,
+    "emphasis": true
+  },
+  {
+    "text": "PULUHAN RIBU TON",
+    "startFrame": 362,
+    "endFrame": 386,
+    "emphasis": false
+  },
+  {
+    "text": "MARMER PENTELIKON",
+    "startFrame": 386,
+    "endFrame": 420,
+    "emphasis": true
+  },
+  {
+    "text": "RAHASIANYA ADALAH ILUSI",
+    "startFrame": 442,
+    "endFrame": 481,
+    "emphasis": true
+  },
+  {
+    "text": "OPTIK ENTASIS DAN CURVATURE",
+    "startFrame": 481,
+    "endFrame": 538,
+    "emphasis": true
+  },
+  {
+    "text": "MATA MANUSIA MELIHAT",
+    "startFrame": 560,
+    "endFrame": 592,
+    "emphasis": false
+  },
+  {
+    "text": "GARIS PANJANG SEOLAH",
+    "startFrame": 592,
+    "endFrame": 621,
+    "emphasis": true
+  },
+  {
+    "text": "MELENGKUNG CEKUNG",
+    "startFrame": 621,
+    "endFrame": 651,
+    "emphasis": true
+  },
+  {
+    "text": "MAKA LANTAINYA DIBUAT",
+    "startFrame": 674,
+    "endFrame": 705,
+    "emphasis": false
+  },
+  {
+    "text": "SEDIKIT MELENGKUNG CEMBUNG",
+    "startFrame": 705,
+    "endFrame": 737,
+    "emphasis": true
+  },
+  {
+    "text": "SERTA PILARNYA MENGGEMBUNG",
+    "startFrame": 737,
+    "endFrame": 768,
+    "emphasis": true
+  },
+  {
+    "text": "HALUS DI TENGAH",
+    "startFrame": 768,
+    "endFrame": 790,
+    "emphasis": false
+  },
+  {
+    "text": "AGAR TERLIHAT LURUS",
+    "startFrame": 790,
+    "endFrame": 817,
+    "emphasis": true
+  },
+  {
+    "text": "SEMPURNA DARI KEJAUHAN",
+    "startFrame": 817,
+    "endFrame": 860,
+    "emphasis": true
+  },
+  {
+    "text": "PULUHAN RIBU TON",
+    "startFrame": 882,
+    "endFrame": 905,
+    "emphasis": false
+  },
+  {
+    "text": "MARMER PUTIHNYA JUGA",
+    "startFrame": 905,
+    "endFrame": 933,
+    "emphasis": true
+  },
+  {
+    "text": "DITUMPUK TANPA SETETES",
+    "startFrame": 933,
+    "endFrame": 966,
+    "emphasis": true
+  },
+  {
+    "text": "PUN SEMEN PEREKAT",
+    "startFrame": 966,
+    "endFrame": 999,
+    "emphasis": true
+  },
+  {
+    "text": "TIAP DRUM KOLOM",
+    "startFrame": 1021,
+    "endFrame": 1045,
+    "emphasis": true
+  },
+  {
+    "text": "DIPAHAT SUPER PRESISI",
+    "startFrame": 1045,
+    "endFrame": 1075,
+    "emphasis": true
+  },
+  {
+    "text": "MEMAKAI PASAK BATU",
+    "startFrame": 1075,
+    "endFrame": 1101,
+    "emphasis": true
+  },
+  {
+    "text": "KUNO",
+    "startFrame": 1101,
+    "endFrame": 1110,
+    "emphasis": false
+  },
+  {
+    "text": "AGAR MENCENGKERAM RAPAT",
+    "startFrame": 1110,
+    "endFrame": 1140,
+    "emphasis": false
+  },
+  {
+    "text": "MENOPANG BEBAN ATAP",
+    "startFrame": 1140,
+    "endFrame": 1166,
+    "emphasis": false
+  },
+  {
+    "text": "SERTA MENAHAN GUNCANGAN",
+    "startFrame": 1166,
+    "endFrame": 1199,
+    "emphasis": false
+  },
+  {
+    "text": "GEMPA RIBUAN TAHUN",
+    "startFrame": 1199,
+    "endFrame": 1235,
+    "emphasis": true
+  },
+  {
+    "text": "SETELAH SEMPAT HANCUR",
+    "startFrame": 1258,
+    "endFrame": 1284,
+    "emphasis": false
+  },
+  {
+    "text": "OLEH LEDAKAN DAN PELAPUKAN",
+    "startFrame": 1284,
+    "endFrame": 1317,
+    "emphasis": false
+  },
+  {
+    "text": "WAKTU",
+    "startFrame": 1317,
+    "endFrame": 1336,
+    "emphasis": false
+  },
+  {
+    "text": "PROYEK RESTORASI PRESISI",
+    "startFrame": 1342,
+    "endFrame": 1377,
+    "emphasis": true
+  },
+  {
+    "text": "MODERN KINI MEMINDAI",
+    "startFrame": 1377,
+    "endFrame": 1406,
+    "emphasis": true
+  },
+  {
+    "text": "SERTA MENYUSUN KEMBALI",
+    "startFrame": 1406,
+    "endFrame": 1434,
+    "emphasis": false
+  },
+  {
+    "text": "KEPINGAN MARMER ASLINYA",
+    "startFrame": 1434,
+    "endFrame": 1466,
+    "emphasis": true
+  },
+  {
+    "text": "MENGGUNAKAN PASAK TITANIUM",
+    "startFrame": 1466,
+    "endFrame": 1502,
+    "emphasis": true
+  },
+  {
+    "text": "ANTI-KARAT",
+    "startFrame": 1502,
+    "endFrame": 1517,
+    "emphasis": true
+  },
+  {
+    "text": "AGAR AMAN MENJAGA",
+    "startFrame": 1517,
+    "endFrame": 1544,
+    "emphasis": false
+  },
+  {
+    "text": "STRUKTUR BATU BERSEJARAH",
+    "startFrame": 1544,
+    "endFrame": 1589,
+    "emphasis": false
+  },
+  {
+    "text": "PARTHENON",
+    "startFrame": 1611,
+    "endFrame": 1628,
+    "emphasis": true
+  },
+  {
+    "text": "MEMBUKTIKAN KECERDASAN ARSITEKTUR",
+    "startFrame": 1628,
+    "endFrame": 1675,
+    "emphasis": false
+  },
+  {
+    "text": "YUNANI KUNO MELAMPAUI",
+    "startFrame": 1675,
+    "endFrame": 1710,
+    "emphasis": true
+  },
+  {
+    "text": "ZAMANNYA",
+    "startFrame": 1710,
+    "endFrame": 1734,
+    "emphasis": false
+  },
+  {
+    "text": "KEAJAIBAN ARSITEKTUR DUNIA",
+    "startFrame": 1756,
+    "endFrame": 1800,
+    "emphasis": false
+  },
+  {
+    "text": "MANA LAGI NIH YANG WAJIB",
+    "startFrame": 1800,
+    "endFrame": 1835,
+    "emphasis": false
+  },
+  {
+    "text": "KITA BEDAH DI ARCHITALES",
+    "startFrame": 1835,
+    "endFrame": 1874,
+    "emphasis": true
+  }
+]

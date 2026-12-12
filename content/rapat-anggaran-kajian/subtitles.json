@@ -1,0 +1,1176 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "fps": 30,
+  "durationSeconds": 69.354,
+  "durationFrames": 2096,
+  "text": "Di sebuah gedung perkantoran bertingkat yang megah, ruang rapat berpendingin udara disiapkan sejak pagi dengan rapi. Sementara di luar pagar, keluhan jalan rusak warga masih menanti kejelasan. Begitu pintu ruang rapat ditutup, suasana langsung berubah sejuk di bawah embusan AC delapan belas derajat. Kursi empuk dan mikrofon tertata rapi mengawali agenda rapat koordinasi seremonial. Di sudut ruangan, deretan meja prasmanan tersaji melimpah dari kue pagi hingga santap siang mewah. Anggaran rapat terus mengalir deras sebelum satu pun keputusan nyata lahir. Jarum jam berputar dari pagi hingga menjelang petang, diisi paparan panjang dan istilah rumit yang membingungkan. Berlembar-lembar catatan menumpuk tinggi di atas meja kayu mengkilap. Ketika rapat maraton akhirnya ditutup dan peserta bersiap pulang, awak media pun menanyakan hasil akhirnya. Jawaban yang keluar tetap sama klasik: sedang dalam tahap pengkajian mendalam. Keesokan harinya di lapangan, lubang jalan dan saluran air tetap dibiarkan menggantung seperti semula. Rapat berbiaya mahal usai sudah, sementara nasib warga kembali menunggu kajian berikutnya.",
+  "words": [
+    {
+      "text": "Di",
+      "startSec": 0.115,
+      "endSec": 0.232,
+      "startFrame": 3,
+      "endFrame": 7
+    },
+    {
+      "text": "sebuah",
+      "startSec": 0.232,
+      "endSec": 0.571,
+      "startFrame": 7,
+      "endFrame": 17
+    },
+    {
+      "text": "gedung",
+      "startSec": 0.571,
+      "endSec": 0.831,
+      "startFrame": 17,
+      "endFrame": 25,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "perkantoran",
+      "startSec": 0.831,
+      "endSec": 1.287,
+      "startFrame": 25,
+      "endFrame": 39
+    },
+    {
+      "text": "bertingkat",
+      "startSec": 1.287,
+      "endSec": 1.717,
+      "startFrame": 39,
+      "endFrame": 51
+    },
+    {
+      "text": "yang",
+      "startSec": 1.717,
+      "endSec": 1.847,
+      "startFrame": 51,
+      "endFrame": 55
+    },
+    {
+      "text": "megah",
+      "startSec": 1.847,
+      "endSec": 2.355,
+      "startFrame": 55,
+      "endFrame": 71
+    },
+    {
+      "text": "ruang",
+      "startSec": 2.641,
+      "endSec": 2.889,
+      "startFrame": 79,
+      "endFrame": 87
+    },
+    {
+      "text": "rapat",
+      "startSec": 2.889,
+      "endSec": 3.162,
+      "startFrame": 87,
+      "endFrame": 95,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "berpendingin",
+      "startSec": 3.162,
+      "endSec": 3.592,
+      "startFrame": 95,
+      "endFrame": 108
+    },
+    {
+      "text": "udara",
+      "startSec": 3.592,
+      "endSec": 3.93,
+      "startFrame": 108,
+      "endFrame": 118
+    },
+    {
+      "text": "disiapkan",
+      "startSec": 3.93,
+      "endSec": 4.477,
+      "startFrame": 118,
+      "endFrame": 134
+    },
+    {
+      "text": "sejak",
+      "startSec": 4.477,
+      "endSec": 4.816,
+      "startFrame": 134,
+      "endFrame": 144
+    },
+    {
+      "text": "pagi",
+      "startSec": 4.816,
+      "endSec": 5.154,
+      "startFrame": 144,
+      "endFrame": 155
+    },
+    {
+      "text": "dengan",
+      "startSec": 5.154,
+      "endSec": 5.415,
+      "startFrame": 155,
+      "endFrame": 162
+    },
+    {
+      "text": "rapi",
+      "startSec": 5.415,
+      "endSec": 5.948,
+      "startFrame": 162,
+      "endFrame": 178
+    },
+    {
+      "text": "Sementara",
+      "startSec": 6.822,
+      "endSec": 7.343,
+      "startFrame": 205,
+      "endFrame": 220
+    },
+    {
+      "text": "di",
+      "startSec": 7.343,
+      "endSec": 7.434,
+      "startFrame": 220,
+      "endFrame": 223
+    },
+    {
+      "text": "luar",
+      "startSec": 7.434,
+      "endSec": 7.629,
+      "startFrame": 223,
+      "endFrame": 229
+    },
+    {
+      "text": "pagar",
+      "startSec": 7.629,
+      "endSec": 8.189,
+      "startFrame": 229,
+      "endFrame": 246
+    },
+    {
+      "text": "keluhan",
+      "startSec": 8.502,
+      "endSec": 8.827,
+      "startFrame": 255,
+      "endFrame": 265
+    },
+    {
+      "text": "jalan",
+      "startSec": 8.827,
+      "endSec": 9.074,
+      "startFrame": 265,
+      "endFrame": 272
+    },
+    {
+      "text": "rusak",
+      "startSec": 9.075,
+      "endSec": 9.361,
+      "startFrame": 272,
+      "endFrame": 281
+    },
+    {
+      "text": "warga",
+      "startSec": 9.361,
+      "endSec": 9.712,
+      "startFrame": 281,
+      "endFrame": 291,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "masih",
+      "startSec": 9.713,
+      "endSec": 9.999,
+      "startFrame": 291,
+      "endFrame": 300
+    },
+    {
+      "text": "menanti",
+      "startSec": 9.999,
+      "endSec": 10.351,
+      "startFrame": 300,
+      "endFrame": 311
+    },
+    {
+      "text": "kejelasan",
+      "startSec": 10.351,
+      "endSec": 11.132,
+      "startFrame": 311,
+      "endFrame": 334,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "Begitu",
+      "startSec": 12.018,
+      "endSec": 12.357,
+      "startFrame": 361,
+      "endFrame": 371
+    },
+    {
+      "text": "pintu",
+      "startSec": 12.357,
+      "endSec": 12.604,
+      "startFrame": 371,
+      "endFrame": 378
+    },
+    {
+      "text": "ruang",
+      "startSec": 12.604,
+      "endSec": 12.799,
+      "startFrame": 378,
+      "endFrame": 384
+    },
+    {
+      "text": "rapat",
+      "startSec": 12.8,
+      "endSec": 13.034,
+      "startFrame": 384,
+      "endFrame": 391,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "ditutup",
+      "startSec": 13.034,
+      "endSec": 13.659,
+      "startFrame": 391,
+      "endFrame": 410
+    },
+    {
+      "text": "suasana",
+      "startSec": 13.971,
+      "endSec": 14.44,
+      "startFrame": 419,
+      "endFrame": 433
+    },
+    {
+      "text": "langsung",
+      "startSec": 14.44,
+      "endSec": 14.792,
+      "startFrame": 433,
+      "endFrame": 444
+    },
+    {
+      "text": "berubah",
+      "startSec": 14.792,
+      "endSec": 15.078,
+      "startFrame": 444,
+      "endFrame": 452
+    },
+    {
+      "text": "sejuk",
+      "startSec": 15.078,
+      "endSec": 15.417,
+      "startFrame": 452,
+      "endFrame": 462
+    },
+    {
+      "text": "di",
+      "startSec": 15.417,
+      "endSec": 15.508,
+      "startFrame": 462,
+      "endFrame": 465
+    },
+    {
+      "text": "bawah",
+      "startSec": 15.508,
+      "endSec": 15.742,
+      "startFrame": 465,
+      "endFrame": 472
+    },
+    {
+      "text": "embusan",
+      "startSec": 15.742,
+      "endSec": 16.107,
+      "startFrame": 472,
+      "endFrame": 483
+    },
+    {
+      "text": "AC",
+      "startSec": 16.107,
+      "endSec": 16.406,
+      "startFrame": 483,
+      "endFrame": 492,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "delapan",
+      "startSec": 16.406,
+      "endSec": 16.732,
+      "startFrame": 492,
+      "endFrame": 502,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "belas",
+      "startSec": 16.732,
+      "endSec": 16.979,
+      "startFrame": 502,
+      "endFrame": 509,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "derajat",
+      "startSec": 16.979,
+      "endSec": 17.604,
+      "startFrame": 509,
+      "endFrame": 528,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "Kursi",
+      "startSec": 18.476,
+      "endSec": 18.788,
+      "startFrame": 554,
+      "endFrame": 564
+    },
+    {
+      "text": "empuk",
+      "startSec": 18.788,
+      "endSec": 19.087,
+      "startFrame": 564,
+      "endFrame": 573
+    },
+    {
+      "text": "dan",
+      "startSec": 19.087,
+      "endSec": 19.231,
+      "startFrame": 573,
+      "endFrame": 577
+    },
+    {
+      "text": "mikrofon",
+      "startSec": 19.231,
+      "endSec": 19.66,
+      "startFrame": 577,
+      "endFrame": 590
+    },
+    {
+      "text": "tertata",
+      "startSec": 19.66,
+      "endSec": 19.973,
+      "startFrame": 590,
+      "endFrame": 599
+    },
+    {
+      "text": "rapi",
+      "startSec": 19.973,
+      "endSec": 20.272,
+      "startFrame": 599,
+      "endFrame": 608
+    },
+    {
+      "text": "mengawali",
+      "startSec": 20.272,
+      "endSec": 20.741,
+      "startFrame": 608,
+      "endFrame": 622
+    },
+    {
+      "text": "agenda",
+      "startSec": 20.741,
+      "endSec": 21.158,
+      "startFrame": 622,
+      "endFrame": 635
+    },
+    {
+      "text": "rapat",
+      "startSec": 21.158,
+      "endSec": 21.444,
+      "startFrame": 635,
+      "endFrame": 643,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "koordinasi",
+      "startSec": 21.444,
+      "endSec": 22.017,
+      "startFrame": 643,
+      "endFrame": 661
+    },
+    {
+      "text": "seremonial",
+      "startSec": 22.017,
+      "endSec": 22.838,
+      "startFrame": 661,
+      "endFrame": 685,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "Di",
+      "startSec": 23.71,
+      "endSec": 23.879,
+      "startFrame": 711,
+      "endFrame": 716
+    },
+    {
+      "text": "sudut",
+      "startSec": 23.879,
+      "endSec": 24.153,
+      "startFrame": 716,
+      "endFrame": 725
+    },
+    {
+      "text": "ruangan",
+      "startSec": 24.153,
+      "endSec": 24.726,
+      "startFrame": 725,
+      "endFrame": 742
+    },
+    {
+      "text": "deretan",
+      "startSec": 25.038,
+      "endSec": 25.429,
+      "startFrame": 751,
+      "endFrame": 763
+    },
+    {
+      "text": "meja",
+      "startSec": 25.429,
+      "endSec": 25.702,
+      "startFrame": 763,
+      "endFrame": 771
+    },
+    {
+      "text": "prasmanan",
+      "startSec": 25.702,
+      "endSec": 26.158,
+      "startFrame": 771,
+      "endFrame": 785,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "tersaji",
+      "startSec": 26.158,
+      "endSec": 26.614,
+      "startFrame": 785,
+      "endFrame": 798
+    },
+    {
+      "text": "melimpah",
+      "startSec": 26.614,
+      "endSec": 26.991,
+      "startFrame": 798,
+      "endFrame": 810,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "dari",
+      "startSec": 26.991,
+      "endSec": 27.186,
+      "startFrame": 810,
+      "endFrame": 816
+    },
+    {
+      "text": "kue",
+      "startSec": 27.186,
+      "endSec": 27.369,
+      "startFrame": 816,
+      "endFrame": 821
+    },
+    {
+      "text": "pagi",
+      "startSec": 27.369,
+      "endSec": 27.772,
+      "startFrame": 821,
+      "endFrame": 833
+    },
+    {
+      "text": "hingga",
+      "startSec": 27.772,
+      "endSec": 28.085,
+      "startFrame": 833,
+      "endFrame": 843
+    },
+    {
+      "text": "santap",
+      "startSec": 28.085,
+      "endSec": 28.436,
+      "startFrame": 843,
+      "endFrame": 853
+    },
+    {
+      "text": "siang",
+      "startSec": 28.436,
+      "endSec": 28.697,
+      "startFrame": 853,
+      "endFrame": 861
+    },
+    {
+      "text": "mewah",
+      "startSec": 28.697,
+      "endSec": 29.205,
+      "startFrame": 861,
+      "endFrame": 876,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "Anggaran",
+      "startSec": 30.077,
+      "endSec": 30.507,
+      "startFrame": 902,
+      "endFrame": 915,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "rapat",
+      "startSec": 30.507,
+      "endSec": 30.793,
+      "startFrame": 915,
+      "endFrame": 924,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "terus",
+      "startSec": 30.793,
+      "endSec": 31.028,
+      "startFrame": 924,
+      "endFrame": 931
+    },
+    {
+      "text": "mengalir",
+      "startSec": 31.028,
+      "endSec": 31.327,
+      "startFrame": 931,
+      "endFrame": 940,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "deras",
+      "startSec": 31.327,
+      "endSec": 31.666,
+      "startFrame": 940,
+      "endFrame": 950
+    },
+    {
+      "text": "sebelum",
+      "startSec": 31.666,
+      "endSec": 31.978,
+      "startFrame": 950,
+      "endFrame": 959
+    },
+    {
+      "text": "satu",
+      "startSec": 31.978,
+      "endSec": 32.252,
+      "startFrame": 959,
+      "endFrame": 968
+    },
+    {
+      "text": "pun",
+      "startSec": 32.252,
+      "endSec": 32.46,
+      "startFrame": 968,
+      "endFrame": 974
+    },
+    {
+      "text": "keputusan",
+      "startSec": 32.46,
+      "endSec": 32.955,
+      "startFrame": 974,
+      "endFrame": 989,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "nyata",
+      "startSec": 32.955,
+      "endSec": 33.189,
+      "startFrame": 989,
+      "endFrame": 996
+    },
+    {
+      "text": "lahir",
+      "startSec": 33.189,
+      "endSec": 33.71,
+      "startFrame": 996,
+      "endFrame": 1011
+    },
+    {
+      "text": "Jarum",
+      "startSec": 34.596,
+      "endSec": 34.948,
+      "startFrame": 1038,
+      "endFrame": 1048
+    },
+    {
+      "text": "jam",
+      "startSec": 34.948,
+      "endSec": 35.117,
+      "startFrame": 1048,
+      "endFrame": 1054
+    },
+    {
+      "text": "berputar",
+      "startSec": 35.117,
+      "endSec": 35.508,
+      "startFrame": 1054,
+      "endFrame": 1065,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "dari",
+      "startSec": 35.508,
+      "endSec": 35.703,
+      "startFrame": 1065,
+      "endFrame": 1071
+    },
+    {
+      "text": "pagi",
+      "startSec": 35.703,
+      "endSec": 36.081,
+      "startFrame": 1071,
+      "endFrame": 1082
+    },
+    {
+      "text": "hingga",
+      "startSec": 36.081,
+      "endSec": 36.367,
+      "startFrame": 1082,
+      "endFrame": 1091
+    },
+    {
+      "text": "menjelang",
+      "startSec": 36.367,
+      "endSec": 36.706,
+      "startFrame": 1091,
+      "endFrame": 1101
+    },
+    {
+      "text": "petang",
+      "startSec": 36.706,
+      "endSec": 37.201,
+      "startFrame": 1101,
+      "endFrame": 1116,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "diisi",
+      "startSec": 37.5,
+      "endSec": 37.878,
+      "startFrame": 1125,
+      "endFrame": 1136
+    },
+    {
+      "text": "paparan",
+      "startSec": 37.878,
+      "endSec": 38.229,
+      "startFrame": 1136,
+      "endFrame": 1147
+    },
+    {
+      "text": "panjang",
+      "startSec": 38.229,
+      "endSec": 38.698,
+      "startFrame": 1147,
+      "endFrame": 1161
+    },
+    {
+      "text": "dan",
+      "startSec": 38.698,
+      "endSec": 38.841,
+      "startFrame": 1161,
+      "endFrame": 1165
+    },
+    {
+      "text": "istilah",
+      "startSec": 38.841,
+      "endSec": 39.18,
+      "startFrame": 1165,
+      "endFrame": 1175,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "rumit",
+      "startSec": 39.18,
+      "endSec": 39.479,
+      "startFrame": 1175,
+      "endFrame": 1184,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "yang",
+      "startSec": 39.479,
+      "endSec": 39.609,
+      "startFrame": 1184,
+      "endFrame": 1188
+    },
+    {
+      "text": "membingungkan",
+      "startSec": 39.609,
+      "endSec": 40.391,
+      "startFrame": 1188,
+      "endFrame": 1212
+    },
+    {
+      "text": "Berlembar-lembar",
+      "startSec": 41.262,
+      "endSec": 41.978,
+      "startFrame": 1238,
+      "endFrame": 1259
+    },
+    {
+      "text": "catatan",
+      "startSec": 41.978,
+      "endSec": 42.447,
+      "startFrame": 1259,
+      "endFrame": 1273
+    },
+    {
+      "text": "menumpuk",
+      "startSec": 42.447,
+      "endSec": 42.785,
+      "startFrame": 1273,
+      "endFrame": 1284,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "tinggi",
+      "startSec": 42.785,
+      "endSec": 43.189,
+      "startFrame": 1284,
+      "endFrame": 1296
+    },
+    {
+      "text": "di",
+      "startSec": 43.189,
+      "endSec": 43.306,
+      "startFrame": 1296,
+      "endFrame": 1299
+    },
+    {
+      "text": "atas",
+      "startSec": 43.306,
+      "endSec": 43.58,
+      "startFrame": 1299,
+      "endFrame": 1307
+    },
+    {
+      "text": "meja",
+      "startSec": 43.58,
+      "endSec": 43.905,
+      "startFrame": 1307,
+      "endFrame": 1317
+    },
+    {
+      "text": "kayu",
+      "startSec": 43.905,
+      "endSec": 44.179,
+      "startFrame": 1317,
+      "endFrame": 1325
+    },
+    {
+      "text": "mengkilap",
+      "startSec": 44.179,
+      "endSec": 44.804,
+      "startFrame": 1325,
+      "endFrame": 1344
+    },
+    {
+      "text": "Ketika",
+      "startSec": 45.69,
+      "endSec": 45.977,
+      "startFrame": 1371,
+      "endFrame": 1379
+    },
+    {
+      "text": "rapat",
+      "startSec": 45.977,
+      "endSec": 46.211,
+      "startFrame": 1379,
+      "endFrame": 1386,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "maraton",
+      "startSec": 46.211,
+      "endSec": 46.602,
+      "startFrame": 1386,
+      "endFrame": 1398,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "akhirnya",
+      "startSec": 46.602,
+      "endSec": 46.979,
+      "startFrame": 1398,
+      "endFrame": 1409
+    },
+    {
+      "text": "ditutup",
+      "startSec": 46.979,
+      "endSec": 47.422,
+      "startFrame": 1409,
+      "endFrame": 1423
+    },
+    {
+      "text": "dan",
+      "startSec": 47.422,
+      "endSec": 47.591,
+      "startFrame": 1423,
+      "endFrame": 1428
+    },
+    {
+      "text": "peserta",
+      "startSec": 47.591,
+      "endSec": 47.969,
+      "startFrame": 1428,
+      "endFrame": 1439
+    },
+    {
+      "text": "bersiap",
+      "startSec": 47.969,
+      "endSec": 48.32,
+      "startFrame": 1439,
+      "endFrame": 1450
+    },
+    {
+      "text": "pulang",
+      "startSec": 48.32,
+      "endSec": 48.802,
+      "startFrame": 1450,
+      "endFrame": 1464
+    },
+    {
+      "text": "awak",
+      "startSec": 49.102,
+      "endSec": 49.375,
+      "startFrame": 1473,
+      "endFrame": 1481
+    },
+    {
+      "text": "media",
+      "startSec": 49.375,
+      "endSec": 49.661,
+      "startFrame": 1481,
+      "endFrame": 1490
+    },
+    {
+      "text": "pun",
+      "startSec": 49.661,
+      "endSec": 49.844,
+      "startFrame": 1490,
+      "endFrame": 1495
+    },
+    {
+      "text": "menanyakan",
+      "startSec": 49.844,
+      "endSec": 50.326,
+      "startFrame": 1495,
+      "endFrame": 1510
+    },
+    {
+      "text": "hasil",
+      "startSec": 50.326,
+      "endSec": 50.612,
+      "startFrame": 1510,
+      "endFrame": 1518
+    },
+    {
+      "text": "akhirnya",
+      "startSec": 50.612,
+      "endSec": 51.224,
+      "startFrame": 1518,
+      "endFrame": 1537
+    },
+    {
+      "text": "Jawaban",
+      "startSec": 52.109,
+      "endSec": 52.604,
+      "startFrame": 1563,
+      "endFrame": 1578
+    },
+    {
+      "text": "yang",
+      "startSec": 52.604,
+      "endSec": 52.734,
+      "startFrame": 1578,
+      "endFrame": 1582
+    },
+    {
+      "text": "keluar",
+      "startSec": 52.734,
+      "endSec": 53.047,
+      "startFrame": 1582,
+      "endFrame": 1591
+    },
+    {
+      "text": "tetap",
+      "startSec": 53.047,
+      "endSec": 53.307,
+      "startFrame": 1591,
+      "endFrame": 1599
+    },
+    {
+      "text": "sama",
+      "startSec": 53.307,
+      "endSec": 53.542,
+      "startFrame": 1599,
+      "endFrame": 1606
+    },
+    {
+      "text": "klasik",
+      "startSec": 53.542,
+      "endSec": 54.115,
+      "startFrame": 1606,
+      "endFrame": 1623,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "sedang",
+      "startSec": 54.362,
+      "endSec": 54.714,
+      "startFrame": 1631,
+      "endFrame": 1641
+    },
+    {
+      "text": "dalam",
+      "startSec": 54.714,
+      "endSec": 54.909,
+      "startFrame": 1641,
+      "endFrame": 1647
+    },
+    {
+      "text": "tahap",
+      "startSec": 54.909,
+      "endSec": 55.169,
+      "startFrame": 1647,
+      "endFrame": 1655,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "pengkajian",
+      "startSec": 55.169,
+      "endSec": 55.664,
+      "startFrame": 1655,
+      "endFrame": 1670,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "mendalam",
+      "startSec": 55.664,
+      "endSec": 56.302,
+      "startFrame": 1670,
+      "endFrame": 1689
+    },
+    {
+      "text": "Keesokan",
+      "startSec": 57.188,
+      "endSec": 57.617,
+      "startFrame": 1716,
+      "endFrame": 1729
+    },
+    {
+      "text": "harinya",
+      "startSec": 57.617,
+      "endSec": 57.956,
+      "startFrame": 1729,
+      "endFrame": 1739
+    },
+    {
+      "text": "di",
+      "startSec": 57.956,
+      "endSec": 58.047,
+      "startFrame": 1739,
+      "endFrame": 1741
+    },
+    {
+      "text": "lapangan",
+      "startSec": 58.047,
+      "endSec": 58.646,
+      "startFrame": 1741,
+      "endFrame": 1759
+    },
+    {
+      "text": "lubang",
+      "startSec": 58.958,
+      "endSec": 59.271,
+      "startFrame": 1769,
+      "endFrame": 1778,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "jalan",
+      "startSec": 59.271,
+      "endSec": 59.583,
+      "startFrame": 1778,
+      "endFrame": 1787
+    },
+    {
+      "text": "dan",
+      "startSec": 59.583,
+      "endSec": 59.727,
+      "startFrame": 1787,
+      "endFrame": 1792
+    },
+    {
+      "text": "saluran",
+      "startSec": 59.727,
+      "endSec": 60.065,
+      "startFrame": 1792,
+      "endFrame": 1802
+    },
+    {
+      "text": "air",
+      "startSec": 60.065,
+      "endSec": 60.417,
+      "startFrame": 1802,
+      "endFrame": 1812
+    },
+    {
+      "text": "tetap",
+      "startSec": 60.417,
+      "endSec": 60.703,
+      "startFrame": 1812,
+      "endFrame": 1821
+    },
+    {
+      "text": "dibiarkan",
+      "startSec": 60.703,
+      "endSec": 61.172,
+      "startFrame": 1821,
+      "endFrame": 1835
+    },
+    {
+      "text": "menggantung",
+      "startSec": 61.172,
+      "endSec": 61.641,
+      "startFrame": 1835,
+      "endFrame": 1849,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "seperti",
+      "startSec": 61.641,
+      "endSec": 61.979,
+      "startFrame": 1849,
+      "endFrame": 1859
+    },
+    {
+      "text": "semula",
+      "startSec": 61.979,
+      "endSec": 62.591,
+      "startFrame": 1859,
+      "endFrame": 1878
+    },
+    {
+      "text": "Rapat",
+      "startSec": 63.462,
+      "endSec": 63.814,
+      "startFrame": 1904,
+      "endFrame": 1914,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "berbiaya",
+      "startSec": 63.814,
+      "endSec": 64.27,
+      "startFrame": 1914,
+      "endFrame": 1928
+    },
+    {
+      "text": "mahal",
+      "startSec": 64.27,
+      "endSec": 64.556,
+      "startFrame": 1928,
+      "endFrame": 1937,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "usai",
+      "startSec": 64.556,
+      "endSec": 64.817,
+      "startFrame": 1937,
+      "endFrame": 1944
+    },
+    {
+      "text": "sudah",
+      "startSec": 64.817,
+      "endSec": 65.39,
+      "startFrame": 1944,
+      "endFrame": 1962
+    },
+    {
+      "text": "sementara",
+      "startSec": 65.663,
+      "endSec": 66.132,
+      "startFrame": 1970,
+      "endFrame": 1984
+    },
+    {
+      "text": "nasib",
+      "startSec": 66.132,
+      "endSec": 66.444,
+      "startFrame": 1984,
+      "endFrame": 1993
+    },
+    {
+      "text": "warga",
+      "startSec": 66.444,
+      "endSec": 66.731,
+      "startFrame": 1993,
+      "endFrame": 2002,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "kembali",
+      "startSec": 66.731,
+      "endSec": 67.108,
+      "startFrame": 2002,
+      "endFrame": 2013
+    },
+    {
+      "text": "menunggu",
+      "startSec": 67.108,
+      "endSec": 67.473,
+      "startFrame": 2013,
+      "endFrame": 2024
+    },
+    {
+      "text": "kajian",
+      "startSec": 67.473,
+      "endSec": 67.864,
+      "startFrame": 2024,
+      "endFrame": 2036,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "berikutnya",
+      "startSec": 67.864,
+      "endSec": 68.554,
+      "startFrame": 2036,
+      "endFrame": 2057
+    }
+  ]
+}

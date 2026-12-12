@@ -1,0 +1,452 @@
+[
+  {
+    "text": "TAHUKAH KAMU",
+    "startFrame": 3,
+    "endFrame": 24,
+    "emphasis": false
+  },
+  {
+    "text": "KALAU",
+    "startFrame": 24,
+    "endFrame": 30,
+    "emphasis": false
+  },
+  {
+    "text": "DI PESISIR UTARA",
+    "startFrame": 30,
+    "endFrame": 50,
+    "emphasis": true
+  },
+  {
+    "text": "JAKARTA BERDIRI SALAH",
+    "startFrame": 50,
+    "endFrame": 80,
+    "emphasis": true
+  },
+  {
+    "text": "SATU STASIUN KERETA",
+    "startFrame": 80,
+    "endFrame": 106,
+    "emphasis": true
+  },
+  {
+    "text": "API TERMEGAH",
+    "startFrame": 106,
+    "endFrame": 125,
+    "emphasis": true
+  },
+  {
+    "text": "DI ASIA TENGGARA",
+    "startFrame": 125,
+    "endFrame": 146,
+    "emphasis": true
+  },
+  {
+    "text": "PADA MASANYA",
+    "startFrame": 146,
+    "endFrame": 163,
+    "emphasis": false
+  },
+  {
+    "text": "YANG PUNYA BUNKER",
+    "startFrame": 163,
+    "endFrame": 182,
+    "emphasis": true
+  },
+  {
+    "text": "RAHASIA",
+    "startFrame": 182,
+    "endFrame": 194,
+    "emphasis": true
+  },
+  {
+    "text": "DI BAWAH TANAH",
+    "startFrame": 194,
+    "endFrame": 221,
+    "emphasis": false
+  },
+  {
+    "text": "INILAH STASIUN TANJUNG",
+    "startFrame": 244,
+    "endFrame": 273,
+    "emphasis": true
+  },
+  {
+    "text": "PRIOK MAHAKARYA BERGAYA",
+    "startFrame": 273,
+    "endFrame": 319,
+    "emphasis": true
+  },
+  {
+    "text": "ART DECO",
+    "startFrame": 319,
+    "endFrame": 332,
+    "emphasis": true
+  },
+  {
+    "text": "YANG MULAI DIBANGUN",
+    "startFrame": 332,
+    "endFrame": 355,
+    "emphasis": false
+  },
+  {
+    "text": "TAHUN 1914",
+    "startFrame": 355,
+    "endFrame": 405,
+    "emphasis": true
+  },
+  {
+    "text": "DAN DIRESMIKAN TAHUN",
+    "startFrame": 405,
+    "endFrame": 432,
+    "emphasis": false
+  },
+  {
+    "text": "1925",
+    "startFrame": 432,
+    "endFrame": 476,
+    "emphasis": true
+  },
+  {
+    "text": "UNTUK MENGHUBUNGKAN PELABUHAN",
+    "startFrame": 476,
+    "endFrame": 513,
+    "emphasis": true
+  },
+  {
+    "text": "UTAMA HINDIA BELANDA",
+    "startFrame": 513,
+    "endFrame": 552,
+    "emphasis": true
+  },
+  {
+    "text": "MEMBANGUN ISTANA KERETA",
+    "startFrame": 574,
+    "endFrame": 604,
+    "emphasis": true
+  },
+  {
+    "text": "SEBESAR INI",
+    "startFrame": 604,
+    "endFrame": 622,
+    "emphasis": false
+  },
+  {
+    "text": "DI ATAS TANAH",
+    "startFrame": 622,
+    "endFrame": 638,
+    "emphasis": false
+  },
+  {
+    "text": "RAWA PESISIR PANTAI",
+    "startFrame": 638,
+    "endFrame": 664,
+    "emphasis": true
+  },
+  {
+    "text": "JELAS BUKAN PERKARA",
+    "startFrame": 664,
+    "endFrame": 692,
+    "emphasis": false
+  },
+  {
+    "text": "MUDAH",
+    "startFrame": 692,
+    "endFrame": 709,
+    "emphasis": false
+  },
+  {
+    "text": "ARSITEK C.W KOCH",
+    "startFrame": 732,
+    "endFrame": 762,
+    "emphasis": true
+  },
+  {
+    "text": "BERSAMA RIBUAN PEKERJA",
+    "startFrame": 762,
+    "endFrame": 792,
+    "emphasis": true
+  },
+  {
+    "text": "HARUS MENANAM HAMPIR",
+    "startFrame": 792,
+    "endFrame": 818,
+    "emphasis": false
+  },
+  {
+    "text": "EMPAT RIBU TIANG",
+    "startFrame": 818,
+    "endFrame": 839,
+    "emphasis": true
+  },
+  {
+    "text": "PANCANG KAYU",
+    "startFrame": 838,
+    "endFrame": 857,
+    "emphasis": true
+  },
+  {
+    "text": "DAN BETON",
+    "startFrame": 857,
+    "endFrame": 871,
+    "emphasis": true
+  },
+  {
+    "text": "JAUH KE DALAM",
+    "startFrame": 871,
+    "endFrame": 890,
+    "emphasis": false
+  },
+  {
+    "text": "LUMPUR RAWA MENGGUNAKAN",
+    "startFrame": 890,
+    "endFrame": 920,
+    "emphasis": true
+  },
+  {
+    "text": "MESIN UAP",
+    "startFrame": 920,
+    "endFrame": 935,
+    "emphasis": true
+  },
+  {
+    "text": "AGAR GEDUNG RAKSASA",
+    "startFrame": 935,
+    "endFrame": 963,
+    "emphasis": false
+  },
+  {
+    "text": "INI TIDAK AMBLES",
+    "startFrame": 963,
+    "endFrame": 996,
+    "emphasis": true
+  },
+  {
+    "text": "DI BAGIAN PERONNYA",
+    "startFrame": 1019,
+    "endFrame": 1052,
+    "emphasis": false
+  },
+  {
+    "text": "TERBENTANG ATAP BAJA",
+    "startFrame": 1056,
+    "endFrame": 1084,
+    "emphasis": true
+  },
+  {
+    "text": "LENGKUNG RAKSASA ATAU",
+    "startFrame": 1084,
+    "endFrame": 1112,
+    "emphasis": true
+  },
+  {
+    "text": "OVERKAPPING TANPA TIANG",
+    "startFrame": 1112,
+    "endFrame": 1145,
+    "emphasis": true
+  },
+  {
+    "text": "TENGAH",
+    "startFrame": 1145,
+    "endFrame": 1153,
+    "emphasis": false
+  },
+  {
+    "text": "YANG MENAUNGI DELAPAN",
+    "startFrame": 1153,
+    "endFrame": 1178,
+    "emphasis": true
+  },
+  {
+    "text": "JALUR REL",
+    "startFrame": 1178,
+    "endFrame": 1190,
+    "emphasis": true
+  },
+  {
+    "text": "SEKALIGUS",
+    "startFrame": 1190,
+    "endFrame": 1214,
+    "emphasis": false
+  },
+  {
+    "text": "SEKALIGUS MENJADI SAKSI",
+    "startFrame": 1220,
+    "endFrame": 1253,
+    "emphasis": false
+  },
+  {
+    "text": "MELAJUNYA KERETA LISTRIK",
+    "startFrame": 1253,
+    "endFrame": 1284,
+    "emphasis": true
+  },
+  {
+    "text": "PERTAMA",
+    "startFrame": 1284,
+    "endFrame": 1295,
+    "emphasis": true
+  },
+  {
+    "text": "DI INDONESIA PADA TAHUN",
+    "startFrame": 1295,
+    "endFrame": 1326,
+    "emphasis": false
+  },
+  {
+    "text": "1925",
+    "startFrame": 1326,
+    "endFrame": 1378,
+    "emphasis": true
+  },
+  {
+    "text": "LEBIH MENGEJUTKAN LAGI",
+    "startFrame": 1401,
+    "endFrame": 1440,
+    "emphasis": false
+  },
+  {
+    "text": "TEPAT",
+    "startFrame": 1445,
+    "endFrame": 1452,
+    "emphasis": false
+  },
+  {
+    "text": "DI BAWAH LANTAI",
+    "startFrame": 1452,
+    "endFrame": 1468,
+    "emphasis": false
+  },
+  {
+    "text": "UTAMANYA TERSEMBUNYI RUANG",
+    "startFrame": 1468,
+    "endFrame": 1503,
+    "emphasis": false
+  },
+  {
+    "text": "BUNKER BETON BERTULANG",
+    "startFrame": 1503,
+    "endFrame": 1531,
+    "emphasis": true
+  },
+  {
+    "text": "YANG DULUNYA BERFUNGSI",
+    "startFrame": 1531,
+    "endFrame": 1560,
+    "emphasis": false
+  },
+  {
+    "text": "SEBAGAI GUDANG LOGISTIK",
+    "startFrame": 1560,
+    "endFrame": 1592,
+    "emphasis": true
+  },
+  {
+    "text": "DARURAT",
+    "startFrame": 1592,
+    "endFrame": 1603,
+    "emphasis": false
+  },
+  {
+    "text": "SEKALIGUS TEMPAT PERLINDUNGAN",
+    "startFrame": 1603,
+    "endFrame": 1638,
+    "emphasis": true
+  },
+  {
+    "text": "RAHASIA",
+    "startFrame": 1638,
+    "endFrame": 1653,
+    "emphasis": true
+  },
+  {
+    "text": "DI DEKAT KAWASAN",
+    "startFrame": 1653,
+    "endFrame": 1676,
+    "emphasis": false
+  },
+  {
+    "text": "PELABUHAN",
+    "startFrame": 1676,
+    "endFrame": 1699,
+    "emphasis": true
+  },
+  {
+    "text": "SETELAH SEMPAT TERBENGKALAI",
+    "startFrame": 1722,
+    "endFrame": 1764,
+    "emphasis": true
+  },
+  {
+    "text": "PT KAI MELAKUKAN",
+    "startFrame": 1769,
+    "endFrame": 1800,
+    "emphasis": true
+  },
+  {
+    "text": "PEMUGARAN BESAR-BESARAN",
+    "startFrame": 1800,
+    "endFrame": 1832,
+    "emphasis": true
+  },
+  {
+    "text": "SEBAGAI BANGUNAN CAGAR",
+    "startFrame": 1832,
+    "endFrame": 1860,
+    "emphasis": true
+  },
+  {
+    "text": "BUDAYA",
+    "startFrame": 1860,
+    "endFrame": 1874,
+    "emphasis": true
+  },
+  {
+    "text": "HINGGA KEMBALI MEGAH",
+    "startFrame": 1874,
+    "endFrame": 1900,
+    "emphasis": false
+  },
+  {
+    "text": "MELAYANI PENUMPANG KRL",
+    "startFrame": 1900,
+    "endFrame": 1937,
+    "emphasis": true
+  },
+  {
+    "text": "MASA KINI",
+    "startFrame": 1937,
+    "endFrame": 1961,
+    "emphasis": false
+  },
+  {
+    "text": "MENURUTMU STASIUN ATAU",
+    "startFrame": 1983,
+    "endFrame": 2031,
+    "emphasis": true
+  },
+  {
+    "text": "BANGUNAN BERSEJARAH MANA",
+    "startFrame": 2031,
+    "endFrame": 2061,
+    "emphasis": false
+  },
+  {
+    "text": "LAGI",
+    "startFrame": 2061,
+    "endFrame": 2070,
+    "emphasis": false
+  },
+  {
+    "text": "YANG WAJIB DIBEDAH",
+    "startFrame": 2070,
+    "endFrame": 2093,
+    "emphasis": false
+  },
+  {
+    "text": "ARCHITALES",
+    "startFrame": 2093,
+    "endFrame": 2118,
+    "emphasis": true
+  }
+]
