@@ -1,0 +1,2214 @@
+{
+  "project": "biarkan-waktu-menang",
+  "version": 1,
+  "format": "kamu (remake, faithful translation)",
+  "composition": {
+    "id": "BiarkanWaktuMenang",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 4873,
+    "endCardFrames": 120
+  },
+  "style": {
+    "preset": "faceless-2d-cutout",
+    "texture": "storybook-paper",
+    "stage": "DepthStage (k planes)",
+    "tokens": ".motion/style-tokens.json"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "cover": {
+    "badge": "AKAL DAN OTAK",
+    "title": "Gimana Kalau Kamu Bisa Hentikan Waktu?",
+    "stillFrame": 30
+  },
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "endsAtFrame": 4753,
+      "volume": 1
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start"
+  },
+  "freezes": [
+    [
+      52,
+      486
+    ],
+    [
+      1063,
+      1113
+    ],
+    [
+      1372,
+      1443
+    ],
+    [
+      1633,
+      1694
+    ],
+    [
+      2261,
+      2363
+    ],
+    [
+      2899,
+      3224
+    ],
+    [
+      3440,
+      3864
+    ]
+  ],
+  "humorOverride": "Faithful remake (remake-reel) in format kamu: the translation contract overrides the channel's required joke; tone is a quiet what-if story, no jokes added.",
+  "jokeBeats": [],
+  "texture": {
+    "surfaces": [
+      {
+        "target": "walls (shops, home, hospital, stairs, library)",
+        "layers": [
+          "plaster",
+          "slab"
+        ]
+      },
+      {
+        "target": "road, sidewalk, stair steps, hospital floor",
+        "layers": [
+          "stone",
+          "patches"
+        ]
+      },
+      {
+        "target": "wood floors, shelves, counters, stall, bench",
+        "layers": [
+          "wood",
+          "woodV"
+        ]
+      },
+      {
+        "target": "awnings, curtains, sofa, rug, blanket, casino carpet",
+        "layers": [
+          "fabric"
+        ]
+      },
+      {
+        "target": "fair ground",
+        "layers": [
+          "sand",
+          "patches"
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Gedung",
+      "set": "city",
+      "startFrame": 0,
+      "durationInFrames": 232,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 0,
+          "cx": 560,
+          "cy": 900,
+          "zoom": 1
+        },
+        {
+          "at": 52,
+          "cx": 560,
+          "cy": 960,
+          "zoom": 1.14,
+          "ease": "snap"
+        },
+        {
+          "at": 111,
+          "cx": 690,
+          "cy": 760,
+          "zoom": 0.94,
+          "ease": "settle"
+        },
+        {
+          "at": 209,
+          "cx": 690,
+          "cy": 800,
+          "zoom": 0.96,
+          "ease": "linear"
+        },
+        {
+          "at": 229,
+          "cx": 640,
+          "cy": 980,
+          "zoom": 1.3,
+          "ease": "snap"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 51,
+            "mood": "day"
+          },
+          {
+            "at": 60,
+            "mood": "cold"
+          },
+          {
+            "at": 9999,
+            "mood": "cold"
+          },
+          {
+            "at": 10013,
+            "mood": "day"
+          }
+        ],
+        "lights": [
+          {
+            "x": 160,
+            "y": 260,
+            "radius": 200,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "sun"
+          },
+          {
+            "x": -560,
+            "y": 760,
+            "radius": 260,
+            "color": "#D8ECFF",
+            "kind": "glow",
+            "source": "warung TV"
+          },
+          {
+            "x": 431,
+            "y": 600,
+            "radius": 90,
+            "color": "#FFE6A3",
+            "kind": "glow",
+            "source": "street lamp"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 52,
+            "kind": "flash",
+            "color": "#DDF0FF",
+            "length": 14
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "sky",
+          "k": 9
+        },
+        {
+          "id": "skyline",
+          "k": 3
+        },
+        {
+          "id": "tower",
+          "k": 2.2
+        },
+        {
+          "id": "shops+warung",
+          "k": 1.25
+        },
+        {
+          "id": "street+people",
+          "k": 1
+        },
+        {
+          "id": "lamps+bushes",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "clouds drift",
+        "birds",
+        "pigeons",
+        "blinking windows",
+        "motes"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "atWord": "satu gedung",
+          "seconds": 1.5,
+          "beat": "tilt up to the hanging tower",
+          "at": 85
+        }
+      ],
+      "impacts": [],
+      "rings": [
+        {
+          "at": 52,
+          "x": 560,
+          "y": 900
+        }
+      ]
+    },
+    {
+      "id": "S02_Tangga",
+      "set": "stairs",
+      "startFrame": 232,
+      "durationInFrames": 236,
+      "anchor": {
+        "x": 540,
+        "y": 1200
+      },
+      "cameraKeys": [
+        {
+          "at": 232,
+          "cx": 672,
+          "cy": 540,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 262,
+          "cx": 614.6905448888367,
+          "cy": 617.1473434188738,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 292,
+          "cx": 430.4166371850879,
+          "cy": 865.2083730200741,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 322,
+          "cx": 561.9449171570213,
+          "cy": 1231.848926942144,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 352,
+          "cx": 460.4155442368017,
+          "cy": 1664.8252289119978,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 382,
+          "cx": 592.5441099394259,
+          "cy": 2113.040147995381,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 412,
+          "cx": 444.93992623776796,
+          "cy": 2525.6577916030046,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 442,
+          "cx": 516.9142752199198,
+          "cy": 2851.230755103738,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 472,
+          "cx": 654.7639697247398,
+          "cy": 3036.7976515525343,
+          "zoom": 1.12,
+          "ease": "linear"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          }
+        ],
+        "lights": [],
+        "rays": [],
+        "beats": []
+      },
+      "planes": [
+        {
+          "id": "frozen city",
+          "k": 1.8
+        },
+        {
+          "id": "stair wall",
+          "k": 1.12
+        },
+        {
+          "id": "flights+people",
+          "k": 1
+        },
+        {
+          "id": "rail posts",
+          "k": 0.66
+        }
+      ],
+      "ambient": [
+        "KAMU step bob",
+        "day note changes"
+      ],
+      "namedMoves": [
+        {
+          "move": "crane",
+          "atWord": "empat ratus orang",
+          "seconds": 2.5,
+          "beat": "follow KAMU down (one of three linked crane legs)",
+          "at": 236
+        }
+      ],
+      "impacts": [],
+      "rings": []
+    },
+    {
+      "id": "S03_Selamat",
+      "set": "city",
+      "startFrame": 468,
+      "durationInFrames": 466,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 468,
+          "cx": 700,
+          "cy": 980,
+          "zoom": 1.3
+        },
+        {
+          "at": 496,
+          "cx": 700,
+          "cy": 960,
+          "zoom": 1.24,
+          "ease": "glide"
+        },
+        {
+          "at": 561,
+          "cx": 820,
+          "cy": 800,
+          "zoom": 0.82,
+          "ease": "settle"
+        },
+        {
+          "at": 627,
+          "cx": 840,
+          "cy": 820,
+          "zoom": 0.86,
+          "ease": "linear"
+        },
+        {
+          "at": 703,
+          "cx": -420,
+          "cy": 960,
+          "zoom": 1.04,
+          "ease": "whip"
+        },
+        {
+          "at": 769,
+          "cx": -470,
+          "cy": 980,
+          "zoom": 1.2,
+          "ease": "glide"
+        },
+        {
+          "at": 813,
+          "cx": -540,
+          "cy": 880,
+          "zoom": 1.32,
+          "ease": "snap"
+        },
+        {
+          "at": 882,
+          "cx": -200,
+          "cy": 1000,
+          "zoom": 1.34,
+          "ease": "glide"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 468,
+            "mood": "cold"
+          },
+          {
+            "at": 500,
+            "mood": "day"
+          },
+          {
+            "at": 549,
+            "mood": "tension"
+          },
+          {
+            "at": 685,
+            "mood": "day"
+          },
+          {
+            "at": 870,
+            "mood": "dream"
+          }
+        ],
+        "lights": [
+          {
+            "x": 160,
+            "y": 260,
+            "radius": 200,
+            "color": "#FFF3C8",
+            "kind": "glow",
+            "source": "sun"
+          },
+          {
+            "x": -560,
+            "y": 760,
+            "radius": 260,
+            "color": "#D8ECFF",
+            "kind": "glow",
+            "source": "warung TV"
+          },
+          {
+            "x": 431,
+            "y": 600,
+            "radius": 90,
+            "color": "#FFE6A3",
+            "kind": "glow",
+            "source": "street lamp"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 486,
+            "kind": "sweep",
+            "color": "#FFF4D6",
+            "length": 20
+          },
+          {
+            "at": 549,
+            "kind": "flash",
+            "color": "#FFF1D0",
+            "length": 16
+          },
+          {
+            "at": 880,
+            "kind": "pulse",
+            "length": 30
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "sky",
+          "k": 9
+        },
+        {
+          "id": "skyline",
+          "k": 3
+        },
+        {
+          "id": "tower",
+          "k": 2.2
+        },
+        {
+          "id": "shops+warung",
+          "k": 1.25
+        },
+        {
+          "id": "street+people",
+          "k": 1
+        },
+        {
+          "id": "lamps+bushes",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "clouds drift",
+        "birds",
+        "pigeons",
+        "blinking windows",
+        "motes"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "atWord": "menghantam",
+          "seconds": 1.8,
+          "beat": "the tower hits, wide street",
+          "at": 549
+        },
+        {
+          "move": "truck",
+          "atWord": "di balik tikungan",
+          "seconds": 1.2,
+          "beat": "whip to the corner crowd",
+          "at": 685
+        }
+      ],
+      "impacts": [
+        551,
+        563
+      ],
+      "rings": [
+        {
+          "at": 486,
+          "x": 700,
+          "y": 900,
+          "reverse": true
+        }
+      ]
+    },
+    {
+      "id": "S04_Menang",
+      "set": "hall",
+      "startFrame": 934,
+      "durationInFrames": 911,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 934,
+          "cx": 540,
+          "cy": 960,
+          "zoom": 0.96
+        },
+        {
+          "at": 1030,
+          "cx": 560,
+          "cy": 1000,
+          "zoom": 1.08,
+          "ease": "glide"
+        },
+        {
+          "at": 1059,
+          "cx": 860,
+          "cy": 1020,
+          "zoom": 1.45,
+          "ease": "snap"
+        },
+        {
+          "at": 1111,
+          "cx": 850,
+          "cy": 1020,
+          "zoom": 1.42,
+          "ease": "linear"
+        },
+        {
+          "at": 1151,
+          "cx": 520,
+          "cy": 980,
+          "zoom": 1.02,
+          "ease": "settle"
+        },
+        {
+          "at": 1198,
+          "cx": 400,
+          "cy": 900,
+          "zoom": 1.16,
+          "ease": "glide"
+        },
+        {
+          "at": 1267,
+          "cx": 2260,
+          "cy": 900,
+          "zoom": 1,
+          "ease": "whip"
+        },
+        {
+          "at": 1372,
+          "cx": 2640,
+          "cy": 780,
+          "zoom": 1.7,
+          "ease": "snap"
+        },
+        {
+          "at": 1443,
+          "cx": 2620,
+          "cy": 800,
+          "zoom": 1.6,
+          "ease": "linear"
+        },
+        {
+          "at": 1483,
+          "cx": 2300,
+          "cy": 860,
+          "zoom": 0.9,
+          "ease": "settle"
+        },
+        {
+          "at": 1547,
+          "cx": 4050,
+          "cy": 1020,
+          "zoom": 1.1,
+          "ease": "whip"
+        },
+        {
+          "at": 1576,
+          "cx": 4200,
+          "cy": 1080,
+          "zoom": 1.5,
+          "ease": "glide"
+        },
+        {
+          "at": 1631,
+          "cx": 3880,
+          "cy": 1110,
+          "zoom": 1.8,
+          "ease": "snap"
+        },
+        {
+          "at": 1698,
+          "cx": 3900,
+          "cy": 1100,
+          "zoom": 1.75,
+          "ease": "linear"
+        },
+        {
+          "at": 1733,
+          "cx": 4100,
+          "cy": 1000,
+          "zoom": 1.1,
+          "ease": "settle"
+        },
+        {
+          "at": 1788,
+          "cx": 4100,
+          "cy": 900,
+          "zoom": 1.24,
+          "ease": "settle"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 1062,
+            "mood": "night"
+          },
+          {
+            "at": 1071,
+            "mood": "cold"
+          },
+          {
+            "at": 1113,
+            "mood": "cold"
+          },
+          {
+            "at": 1127,
+            "mood": "night"
+          },
+          {
+            "at": 1145,
+            "mood": "aha"
+          },
+          {
+            "at": 1257,
+            "mood": "night"
+          },
+          {
+            "at": 1371,
+            "mood": "night"
+          },
+          {
+            "at": 1380,
+            "mood": "cold"
+          },
+          {
+            "at": 1443,
+            "mood": "cold"
+          },
+          {
+            "at": 1457,
+            "mood": "night"
+          },
+          {
+            "at": 1471,
+            "mood": "aha"
+          },
+          {
+            "at": 1537,
+            "mood": "night"
+          },
+          {
+            "at": 1632,
+            "mood": "night"
+          },
+          {
+            "at": 1641,
+            "mood": "cold"
+          },
+          {
+            "at": 1694,
+            "mood": "cold"
+          },
+          {
+            "at": 1708,
+            "mood": "night"
+          },
+          {
+            "at": 1723,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 3560,
+            "y": 420,
+            "radius": 300,
+            "color": "#FFE0A0",
+            "kind": "glow",
+            "source": "chandelier"
+          },
+          {
+            "x": 3473,
+            "y": 300,
+            "radius": 500,
+            "color": "#FFF1C9",
+            "kind": "glow",
+            "source": "court light"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 1145,
+            "kind": "flash",
+            "color": "#FFE7B0",
+            "length": 14
+          },
+          {
+            "at": 1471,
+            "kind": "sweep",
+            "length": 24
+          },
+          {
+            "at": 1778,
+            "kind": "flash",
+            "color": "#FFE7B0",
+            "length": 14
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "neon wall+stands+banner",
+          "k": 2.6
+        },
+        {
+          "id": "scoreboard+drapes",
+          "k": 1.3
+        },
+        {
+          "id": "lane/court/table",
+          "k": 1
+        },
+        {
+          "id": "seats+stools",
+          "k": 0.6
+        }
+      ],
+      "ambient": [
+        "neon flicker",
+        "cheering heads",
+        "dust motes"
+      ],
+      "namedMoves": [],
+      "impacts": [
+        1145
+      ],
+      "rings": [
+        {
+          "at": 1063,
+          "x": 820,
+          "y": 1000
+        },
+        {
+          "at": 1113,
+          "x": 820,
+          "y": 1000,
+          "reverse": true
+        },
+        {
+          "at": 1372,
+          "x": 2560,
+          "y": 900
+        },
+        {
+          "at": 1443,
+          "x": 2560,
+          "y": 900,
+          "reverse": true
+        },
+        {
+          "at": 1633,
+          "x": 3900,
+          "y": 1000
+        },
+        {
+          "at": 1694,
+          "x": 3900,
+          "y": 1000,
+          "reverse": true
+        }
+      ]
+    },
+    {
+      "id": "S05_Piala",
+      "set": "home-night",
+      "startFrame": 1845,
+      "durationInFrames": 225,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 1845,
+          "cx": 220,
+          "cy": 760,
+          "zoom": 1.5
+        },
+        {
+          "at": 1948,
+          "cx": 260,
+          "cy": 760,
+          "zoom": 1.42,
+          "ease": "linear"
+        },
+        {
+          "at": 1994,
+          "cx": 520,
+          "cy": 960,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 2070,
+          "cx": 540,
+          "cy": 980,
+          "zoom": 1.04,
+          "ease": "linear"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": 780,
+            "y": 620,
+            "radius": 320,
+            "color": "#BFD4FF",
+            "kind": "glow",
+            "source": "window (moon)"
+          },
+          {
+            "x": -180,
+            "y": 860,
+            "radius": 260,
+            "color": "#FFD27A",
+            "kind": "glow",
+            "source": "floor lamp"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 1988,
+            "kind": "pulse",
+            "length": 40
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "street through window",
+          "k": 3
+        },
+        {
+          "id": "wall+trophy shelf",
+          "k": 1.15
+        },
+        {
+          "id": "sofa+people",
+          "k": 1
+        },
+        {
+          "id": "table+lamp+plant",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "twinkling windows",
+        "trophy glints",
+        "plant sway"
+      ],
+      "namedMoves": [],
+      "impacts": [],
+      "rings": []
+    },
+    {
+      "id": "S06_PasarMalam",
+      "set": "fair-night",
+      "startFrame": 2070,
+      "durationInFrames": 395,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 2070,
+          "cx": 620,
+          "cy": 820,
+          "zoom": 1.5
+        },
+        {
+          "at": 2134,
+          "cx": 560,
+          "cy": 900,
+          "zoom": 0.95,
+          "ease": "settle"
+        },
+        {
+          "at": 2223,
+          "cx": 480,
+          "cy": 980,
+          "zoom": 1.32,
+          "ease": "glide"
+        },
+        {
+          "at": 2267,
+          "cx": 500,
+          "cy": 960,
+          "zoom": 1.28,
+          "ease": "linear"
+        },
+        {
+          "at": 2325,
+          "cx": 780,
+          "cy": 880,
+          "zoom": 1.6,
+          "ease": "glide"
+        },
+        {
+          "at": 2371,
+          "cx": 470,
+          "cy": 960,
+          "zoom": 1.18,
+          "ease": "snap"
+        },
+        {
+          "at": 2409,
+          "cx": 470,
+          "cy": 960,
+          "zoom": 1.12,
+          "ease": "linear"
+        },
+        {
+          "at": 2465,
+          "cx": 1050,
+          "cy": 980,
+          "zoom": 1,
+          "ease": "glide"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 2260,
+            "mood": "night"
+          },
+          {
+            "at": 2269,
+            "mood": "cold"
+          },
+          {
+            "at": 2363,
+            "mood": "cold"
+          },
+          {
+            "at": 2377,
+            "mood": "night"
+          }
+        ],
+        "lights": [
+          {
+            "x": -488,
+            "y": 500,
+            "radius": 220,
+            "color": "#FFC86B",
+            "kind": "glow",
+            "source": "lantern post"
+          },
+          {
+            "x": 1512,
+            "y": 500,
+            "radius": 220,
+            "color": "#FFC86B",
+            "kind": "glow",
+            "source": "lantern post"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 2367,
+            "kind": "flash",
+            "color": "#FFE7B0",
+            "length": 12
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "sky",
+          "k": 9
+        },
+        {
+          "id": "ferris wheel+far stalls",
+          "k": 3
+        },
+        {
+          "id": "lantern strings+stall row",
+          "k": 1.4
+        },
+        {
+          "id": "ring-toss stall+people",
+          "k": 1
+        },
+        {
+          "id": "lantern posts+grass",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "ferris wheel turns",
+        "lanterns sway and flicker",
+        "motes",
+        "grass sway"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "atWord": "di pasar malam",
+          "seconds": 2,
+          "beat": "lanterns to the whole fair",
+          "at": 2074
+        }
+      ],
+      "impacts": [],
+      "rings": [
+        {
+          "at": 2261,
+          "x": 160,
+          "y": 960
+        },
+        {
+          "at": 2363,
+          "x": 330,
+          "y": 960,
+          "reverse": true
+        }
+      ]
+    },
+    {
+      "id": "S07_Rumah",
+      "set": "home-day",
+      "startFrame": 2465,
+      "durationInFrames": 327,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 2465,
+          "cx": 1120,
+          "cy": 640,
+          "zoom": 1.7
+        },
+        {
+          "at": 2499,
+          "cx": 1110,
+          "cy": 650,
+          "zoom": 1.62,
+          "ease": "linear"
+        },
+        {
+          "at": 2524,
+          "cx": 760,
+          "cy": 960,
+          "zoom": 1.1,
+          "ease": "settle"
+        },
+        {
+          "at": 2621,
+          "cx": 720,
+          "cy": 960,
+          "zoom": 1.18,
+          "ease": "glide"
+        },
+        {
+          "at": 2748,
+          "cx": 700,
+          "cy": 960,
+          "zoom": 1.2,
+          "ease": "linear"
+        },
+        {
+          "at": 2792,
+          "cx": 600,
+          "cy": 1000,
+          "zoom": 1.42,
+          "ease": "glide"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 2601,
+            "mood": "gold"
+          },
+          {
+            "at": 2750,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 780,
+            "y": 620,
+            "radius": 320,
+            "color": "#FFE6A3",
+            "kind": "glow",
+            "source": "window"
+          }
+        ],
+        "rays": [
+          {
+            "x": 780,
+            "y": 520,
+            "angle": 120,
+            "length": 900,
+            "spread": 30,
+            "color": "#FFF1C9",
+            "source": "window"
+          }
+        ],
+        "beats": [
+          {
+            "at": 2752,
+            "kind": "pulse",
+            "length": 30
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "street through window",
+          "k": 3
+        },
+        {
+          "id": "wall+photo",
+          "k": 1.15
+        },
+        {
+          "id": "sofa+people+bear",
+          "k": 1
+        },
+        {
+          "id": "table+lamp+plant",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "plant sway",
+        "dust in window rays"
+      ],
+      "namedMoves": [],
+      "impacts": [],
+      "rings": []
+    },
+    {
+      "id": "S08_Dokter",
+      "set": "hospital-consult",
+      "startFrame": 2792,
+      "durationInFrames": 195,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 2792,
+          "cx": 760,
+          "cy": 960,
+          "zoom": 1
+        },
+        {
+          "at": 2821,
+          "cx": 760,
+          "cy": 940,
+          "zoom": 1.1,
+          "ease": "glide",
+          "lens": 1
+        },
+        {
+          "at": 2867,
+          "cx": 760,
+          "cy": 940,
+          "zoom": 1.1,
+          "ease": "glide",
+          "lens": 2.1
+        },
+        {
+          "at": 2899,
+          "cx": 300,
+          "cy": 900,
+          "zoom": 1.3,
+          "ease": "snap",
+          "lens": 1.3
+        },
+        {
+          "at": 2965,
+          "cx": 600,
+          "cy": 900,
+          "zoom": 0.96,
+          "ease": "settle",
+          "lens": 1
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "day"
+          },
+          {
+            "at": 2823,
+            "mood": "tension"
+          },
+          {
+            "at": 2898,
+            "mood": "tension"
+          },
+          {
+            "at": 2907,
+            "mood": "cold"
+          },
+          {
+            "at": 9999,
+            "mood": "cold"
+          },
+          {
+            "at": 10013,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 780,
+            "y": 600,
+            "radius": 300,
+            "color": "#FFFFFF",
+            "kind": "glow",
+            "source": "window"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 2823,
+            "kind": "pulse",
+            "length": 40
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "city through window",
+          "k": 3.2
+        },
+        {
+          "id": "wall+door+calendar+monitor",
+          "k": 1.15
+        },
+        {
+          "id": "bed+people",
+          "k": 1
+        },
+        {
+          "id": "IV pole+bedside table",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "monitor line",
+        "IV drip",
+        "nurse in the corridor"
+      ],
+      "namedMoves": [
+        {
+          "move": "dolly-zoom",
+          "atWord": "setahun",
+          "seconds": 1.5,
+          "beat": "bed keeps its size, window and wall swell",
+          "at": 2823
+        }
+      ],
+      "impacts": [],
+      "rings": [
+        {
+          "at": 2899,
+          "x": 300,
+          "y": 760
+        }
+      ]
+    },
+    {
+      "id": "S09_Perpustakaan",
+      "set": "library",
+      "startFrame": 2987,
+      "durationInFrames": 225,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 2987,
+          "cx": 260,
+          "cy": 960,
+          "zoom": 1.18
+        },
+        {
+          "at": 3041,
+          "cx": 360,
+          "cy": 1000,
+          "zoom": 1.25,
+          "ease": "glide"
+        },
+        {
+          "at": 3107,
+          "cx": 420,
+          "cy": 1010,
+          "zoom": 1.5,
+          "ease": "glide"
+        },
+        {
+          "at": 3191,
+          "cx": 540,
+          "cy": 960,
+          "zoom": 0.98,
+          "ease": "settle"
+        },
+        {
+          "at": 3212,
+          "cx": 540,
+          "cy": 960,
+          "zoom": 1,
+          "ease": "linear"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 440,
+            "y": 960,
+            "radius": 260,
+            "color": "#FFD27A",
+            "kind": "glow",
+            "source": "reading lamp"
+          }
+        ],
+        "rays": [
+          {
+            "x": 560,
+            "y": 360,
+            "angle": 100,
+            "length": 1000,
+            "spread": 26,
+            "color": "#E6F2FF",
+            "source": "tall window"
+          }
+        ],
+        "beats": []
+      },
+      "planes": [
+        {
+          "id": "far shelves",
+          "k": 2.6
+        },
+        {
+          "id": "shelf wall+window",
+          "k": 1.2
+        },
+        {
+          "id": "table+lab bench+stacks",
+          "k": 1
+        },
+        {
+          "id": "book piles",
+          "k": 0.6
+        }
+      ],
+      "ambient": [
+        "dust motes",
+        "page turning"
+      ],
+      "namedMoves": [],
+      "impacts": [],
+      "rings": []
+    },
+    {
+      "id": "S10_Diam",
+      "set": "hospital-frozen",
+      "startFrame": 3212,
+      "durationInFrames": 640,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 3212,
+          "cx": 480,
+          "cy": 980,
+          "zoom": 1.16
+        },
+        {
+          "at": 3305,
+          "cx": 600,
+          "cy": 900,
+          "zoom": 1.5,
+          "ease": "snap"
+        },
+        {
+          "at": 3354,
+          "cx": 460,
+          "cy": 980,
+          "zoom": 1.08,
+          "ease": "settle"
+        },
+        {
+          "at": 3556,
+          "cx": 520,
+          "cy": 980,
+          "zoom": 1.32,
+          "ease": "glide"
+        },
+        {
+          "at": 3651,
+          "cx": 600,
+          "cy": 920,
+          "zoom": 1.58,
+          "ease": "glide"
+        },
+        {
+          "at": 3737,
+          "cx": 500,
+          "cy": 940,
+          "zoom": 1.44,
+          "ease": "whip"
+        },
+        {
+          "at": 3796,
+          "cx": 500,
+          "cy": 1010,
+          "zoom": 1.9,
+          "ease": "snap"
+        },
+        {
+          "at": 3852,
+          "cx": 500,
+          "cy": 1010,
+          "zoom": 1.95,
+          "ease": "linear"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 3230,
+            "mood": "day"
+          },
+          {
+            "at": 3334,
+            "mood": "tension"
+          },
+          {
+            "at": 3439,
+            "mood": "tension"
+          },
+          {
+            "at": 3448,
+            "mood": "cold"
+          },
+          {
+            "at": 9999,
+            "mood": "cold"
+          },
+          {
+            "at": 10013,
+            "mood": "tension"
+          }
+        ],
+        "lights": [
+          {
+            "x": 780,
+            "y": 600,
+            "radius": 300,
+            "color": "#FFFFFF",
+            "kind": "glow",
+            "source": "window"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 3344,
+            "kind": "pulse",
+            "length": 30
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "city through window",
+          "k": 3.2
+        },
+        {
+          "id": "wall+door+monitor",
+          "k": 1.15
+        },
+        {
+          "id": "bed+people+books",
+          "k": 1
+        },
+        {
+          "id": "IV pole+bedside flowers",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "monitor line",
+        "flowers wilt over the frozen weeks"
+      ],
+      "namedMoves": [],
+      "impacts": [],
+      "rings": [
+        {
+          "at": 3224,
+          "x": 300,
+          "y": 900,
+          "reverse": true
+        },
+        {
+          "at": 3440,
+          "x": 330,
+          "y": 900
+        }
+      ]
+    },
+    {
+      "id": "S11_Kalah",
+      "set": "fair-late",
+      "startFrame": 3852,
+      "durationInFrames": 406,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 3852,
+          "cx": 560,
+          "cy": 900,
+          "zoom": 1.36
+        },
+        {
+          "at": 3932,
+          "cx": 500,
+          "cy": 960,
+          "zoom": 1,
+          "ease": "settle"
+        },
+        {
+          "at": 4008,
+          "cx": 680,
+          "cy": 920,
+          "zoom": 1.3,
+          "ease": "glide"
+        },
+        {
+          "at": 4067,
+          "cx": 160,
+          "cy": 980,
+          "zoom": 1.36,
+          "ease": "whip"
+        },
+        {
+          "at": 4180,
+          "cx": 500,
+          "cy": 880,
+          "zoom": 0.86,
+          "ease": "settle"
+        },
+        {
+          "at": 4258,
+          "cx": 500,
+          "cy": 880,
+          "zoom": 0.88,
+          "ease": "linear"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "cold"
+          },
+          {
+            "at": 3872,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": -488,
+            "y": 500,
+            "radius": 220,
+            "color": "#FFC86B",
+            "kind": "glow",
+            "source": "lantern post"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 3864,
+            "kind": "sweep",
+            "color": "#FFE0A0",
+            "length": 24
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "sky",
+          "k": 9
+        },
+        {
+          "id": "ferris wheel+far stalls",
+          "k": 3
+        },
+        {
+          "id": "lantern strings+stall row",
+          "k": 1.4
+        },
+        {
+          "id": "stall+bench+people",
+          "k": 1
+        },
+        {
+          "id": "lantern posts+grass",
+          "k": 0.62
+        }
+      ],
+      "ambient": [
+        "ferris wheel turns",
+        "lanterns sway",
+        "motes"
+      ],
+      "namedMoves": [],
+      "impacts": [],
+      "rings": [
+        {
+          "at": 3864,
+          "x": 420,
+          "y": 960,
+          "reverse": true
+        }
+      ]
+    },
+    {
+      "id": "S12_MalamTerakhir",
+      "set": "hospital-last",
+      "startFrame": 4258,
+      "durationInFrames": 615,
+      "anchor": {
+        "x": 540,
+        "y": 1000
+      },
+      "cameraKeys": [
+        {
+          "at": 4258,
+          "cx": 640,
+          "cy": 960,
+          "zoom": 1.12
+        },
+        {
+          "at": 4345,
+          "cx": 620,
+          "cy": 900,
+          "zoom": 1.44,
+          "ease": "glide"
+        },
+        {
+          "at": 4405,
+          "cx": 380,
+          "cy": 820,
+          "zoom": 1.5,
+          "ease": "snap"
+        },
+        {
+          "at": 4519,
+          "cx": 460,
+          "cy": 900,
+          "zoom": 1.5,
+          "ease": "glide"
+        },
+        {
+          "at": 4555,
+          "cx": 560,
+          "cy": 880,
+          "zoom": 1.72,
+          "ease": "glide"
+        },
+        {
+          "at": 4632,
+          "cx": 560,
+          "cy": 880,
+          "zoom": 1.7,
+          "ease": "linear"
+        },
+        {
+          "at": 4724,
+          "cx": 780,
+          "cy": 640,
+          "zoom": 1,
+          "ease": "glide"
+        },
+        {
+          "at": 4749,
+          "cx": 780,
+          "cy": 610,
+          "zoom": 1.12,
+          "ease": "settle"
+        },
+        {
+          "at": 4873,
+          "cx": 780,
+          "cy": 600,
+          "zoom": 1.16,
+          "ease": "linear"
+        }
+      ],
+      "lighting": {
+        "mood": [
+          {
+            "at": 0,
+            "mood": "night"
+          },
+          {
+            "at": 4632,
+            "mood": "night"
+          },
+          {
+            "at": 4753,
+            "mood": "gold"
+          }
+        ],
+        "lights": [
+          {
+            "x": 700,
+            "y": 1000,
+            "radius": 360,
+            "color": "#FFE0A0",
+            "kind": "glow",
+            "source": "bedside lamp"
+          },
+          {
+            "x": -120,
+            "y": 1260,
+            "radius": 300,
+            "color": "#FFC86B",
+            "kind": "pool",
+            "source": "bedside table lamp"
+          }
+        ],
+        "rays": [],
+        "beats": [
+          {
+            "at": 4749,
+            "kind": "flash",
+            "color": "#FFE7B0",
+            "length": 20
+          }
+        ]
+      },
+      "planes": [
+        {
+          "id": "night-to-dawn city through window",
+          "k": 3.2
+        },
+        {
+          "id": "wall+monitor",
+          "k": 1.15
+        },
+        {
+          "id": "bed+people+bear",
+          "k": 1
+        },
+        {
+          "id": "IV pole+bedside lamp",
+          "k": 0.64
+        }
+      ],
+      "ambient": [
+        "monitor line",
+        "IV drip",
+        "twinkling windows",
+        "dawn rising"
+      ],
+      "namedMoves": [
+        {
+          "move": "pull-back",
+          "atWord": "jadi untuk pertama",
+          "seconds": 2.7,
+          "beat": "from the hands to the dawn window",
+          "at": 4632
+        },
+        {
+          "move": "land",
+          "atWord": "menang",
+          "seconds": 1,
+          "beat": "bloom on the last word",
+          "at": 4351
+        }
+      ],
+      "impacts": [],
+      "rings": [
+        {
+          "at": 4397,
+          "x": 330,
+          "y": 760,
+          "len": 90,
+          "stopAt": 4455
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "name": "whoosh",
+      "atFrame": 6,
+      "volume": 0.16
+    },
+    {
+      "name": "freeze",
+      "atFrame": 52,
+      "volume": 0.3
+    },
+    {
+      "name": "cloth",
+      "atFrame": 215,
+      "volume": 0.2
+    },
+    {
+      "name": "page",
+      "atFrame": 350,
+      "volume": 0.2
+    },
+    {
+      "name": "pop",
+      "atFrame": 400,
+      "volume": 0.24
+    },
+    {
+      "name": "thaw",
+      "atFrame": 486,
+      "volume": 0.26
+    },
+    {
+      "name": "crash",
+      "atFrame": 549,
+      "volume": 0.34
+    },
+    {
+      "name": "thud",
+      "atFrame": 587,
+      "volume": 0.2
+    },
+    {
+      "name": "pop",
+      "atFrame": 745,
+      "volume": 0.22
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 934,
+      "volume": 0.16
+    },
+    {
+      "name": "freeze",
+      "atFrame": 1063,
+      "volume": 0.24
+    },
+    {
+      "name": "thaw",
+      "atFrame": 1113,
+      "volume": 0.2
+    },
+    {
+      "name": "pins",
+      "atFrame": 1141,
+      "volume": 0.32
+    },
+    {
+      "name": "cheer",
+      "atFrame": 1178,
+      "volume": 0.2
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1257,
+      "volume": 0.17
+    },
+    {
+      "name": "freeze",
+      "atFrame": 1372,
+      "volume": 0.24
+    },
+    {
+      "name": "thaw",
+      "atFrame": 1443,
+      "volume": 0.2
+    },
+    {
+      "name": "swish",
+      "atFrame": 1445,
+      "volume": 0.3
+    },
+    {
+      "name": "cheer",
+      "atFrame": 1471,
+      "volume": 0.26
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1537,
+      "volume": 0.17
+    },
+    {
+      "name": "rattle",
+      "atFrame": 1543,
+      "volume": 0.24
+    },
+    {
+      "name": "chips",
+      "atFrame": 1572,
+      "volume": 0.26
+    },
+    {
+      "name": "freeze",
+      "atFrame": 1633,
+      "volume": 0.24
+    },
+    {
+      "name": "thaw",
+      "atFrame": 1694,
+      "volume": 0.2
+    },
+    {
+      "name": "chips",
+      "atFrame": 1723,
+      "volume": 0.28
+    },
+    {
+      "name": "chips",
+      "atFrame": 1747,
+      "volume": 0.26
+    },
+    {
+      "name": "ding",
+      "atFrame": 1778,
+      "volume": 0.32
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1859,
+      "volume": 0.24
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 2070,
+      "volume": 0.15
+    },
+    {
+      "name": "freeze",
+      "atFrame": 2261,
+      "volume": 0.28
+    },
+    {
+      "name": "clink",
+      "atFrame": 2317,
+      "volume": 0.32
+    },
+    {
+      "name": "thaw",
+      "atFrame": 2363,
+      "volume": 0.22
+    },
+    {
+      "name": "pop",
+      "atFrame": 2367,
+      "volume": 0.26
+    },
+    {
+      "name": "pop",
+      "atFrame": 2473,
+      "volume": 0.24
+    },
+    {
+      "name": "heartbeat",
+      "atFrame": 2752,
+      "volume": 0.3
+    },
+    {
+      "name": "freeze",
+      "atFrame": 2899,
+      "volume": 0.32
+    },
+    {
+      "name": "page",
+      "atFrame": 3097,
+      "volume": 0.22
+    },
+    {
+      "name": "page",
+      "atFrame": 3127,
+      "volume": 0.22
+    },
+    {
+      "name": "page",
+      "atFrame": 3161,
+      "volume": 0.22
+    },
+    {
+      "name": "thaw",
+      "atFrame": 3224,
+      "volume": 0.22
+    },
+    {
+      "name": "thud",
+      "atFrame": 3344,
+      "volume": 0.24
+    },
+    {
+      "name": "freeze",
+      "atFrame": 3440,
+      "volume": 0.28
+    },
+    {
+      "name": "cloth",
+      "atFrame": 3546,
+      "volume": 0.2
+    },
+    {
+      "name": "thaw",
+      "atFrame": 3864,
+      "volume": 0.26
+    },
+    {
+      "name": "clink",
+      "atFrame": 4014,
+      "volume": 0.2
+    },
+    {
+      "name": "clink",
+      "atFrame": 4038,
+      "volume": 0.2
+    },
+    {
+      "name": "cloth",
+      "atFrame": 4455,
+      "volume": 0.2
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 4749,
+      "volume": 0.26
+    }
+  ],
+  "cameraCheck": {
+    "keys": 89,
+    "seconds": 162.4,
+    "biggestPanPx": 1860,
+    "problems": []
+  },
+  "approval": {
+    "gate": 5,
+    "status": "APPROVED",
+    "note": "Auto-approved with channel defaults (overnight batch 8-9 Dec 2026, Randy asleep)",
+    "date": "2026-12-09"
+  }
+}

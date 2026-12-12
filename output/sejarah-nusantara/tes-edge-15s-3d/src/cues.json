@@ -1,0 +1,119 @@
+{
+ "sfx": [
+  {
+   "name": "whoosh",
+   "atFrame": 14,
+   "volume": 0.17
+  },
+  {
+   "name": "pop",
+   "atFrame": 17,
+   "volume": 0.24
+  },
+  {
+   "name": "pop",
+   "atFrame": 37,
+   "volume": 0.24
+  },
+  {
+   "name": "slide",
+   "atFrame": 56,
+   "volume": 0.18
+  },
+  {
+   "name": "whoosh",
+   "atFrame": 68,
+   "volume": 0.16
+  },
+  {
+   "name": "cloth",
+   "atFrame": 82,
+   "volume": 0.2
+  },
+  {
+   "name": "ding",
+   "atFrame": 118,
+   "volume": 0.3
+  },
+  {
+   "name": "clunk",
+   "atFrame": 158,
+   "volume": 0.3
+  },
+  {
+   "name": "sparkle",
+   "atFrame": 162,
+   "volume": 0.26
+  },
+  {
+   "name": "whoosh",
+   "atFrame": 200,
+   "volume": 0.17
+  },
+  {
+   "name": "flutter",
+   "atFrame": 215,
+   "volume": 0.18
+  },
+  {
+   "name": "pop",
+   "atFrame": 236,
+   "volume": 0.24
+  },
+  {
+   "name": "pop",
+   "atFrame": 259,
+   "volume": 0.24
+  },
+  {
+   "name": "slide",
+   "atFrame": 332,
+   "volume": 0.18
+  },
+  {
+   "name": "ping",
+   "atFrame": 381,
+   "volume": 0.28
+  },
+  {
+   "name": "ping",
+   "atFrame": 411,
+   "volume": 0.28
+  },
+  {
+   "name": "whoosh",
+   "atFrame": 422,
+   "volume": 0.16
+  },
+  {
+   "name": "sparkle",
+   "atFrame": 432,
+   "volume": 0.26
+  }
+ ],
+ "replacements": [
+  {
+   "words": [
+    "tiga",
+    "kilometer"
+   ],
+   "text": "3 km"
+  },
+  {
+   "words": [
+    "dua",
+    "belas",
+    "gerbang"
+   ],
+   "text": "12 gerbang"
+  },
+  {
+   "words": [
+    "enam",
+    "belas",
+    "bastion"
+   ],
+   "text": "16 bastion"
+  }
+ ]
+}

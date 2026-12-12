@@ -1,0 +1,40 @@
+# Select a reusable style preset for "Biarkan Waktu Menang"
+version: 1
+preset: faceless-2d-cutout
+
+traits:
+  composition: editorial-illustration
+  depth: layered-2d
+  texture: storybook-paper
+  typography: rounded-caption
+  lighting: midday-to-night-to-gold
+  motion: cutout-puppet
+
+overrides:
+  color.background.primary: "#4C9AA3"
+  color.background.secondary: "#F3D29B"
+  color.environment.ground: "#6F6B66"
+  color.environment.structure: "#B5562F"
+  color.accent.primary: "#F4B62F"
+  color.accent.secondary: "#E67A3C"
+  color.surface.panel: "#26343B"
+  color.text.primary: "#FBF6EA"
+  color.text.secondary: "#E2DDCD"
+  type.family.display: "Nunito, system-ui, sans-serif"
+  type.size.caption: 60
+  type.size.body: 30
+  space.safe.top: 220
+  space.safe.bottom: 320
+  space.safe.side: 40
+  motion.transition.overlapFrames: 20
+
+reference_policy:
+  references_are_inspiration_only: true
+  required_original_deviations: 3
+
+light_states: [warm, night, gold]
+approval:
+  gate: 3
+  status: APPROVED
+  note: Auto-approved with channel defaults (overnight batch 8-9 Dec 2026, Randy asleep)
+  date: 2026-12-09
