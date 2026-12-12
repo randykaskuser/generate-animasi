@@ -307,9 +307,18 @@ export const ButonScene: React.FC = () => {
   const w = s.set === "study" ? studyWorld(cs, f) : fortWorld(cs, f);
   const env = s.set === "study" ? ROOM : SUN;
   const km = kamuAt(f);
-  const kn = figure(cs, km.pos, km.face, { kind: "kamu", walk: km.walk, handL: km.handL, handR: km.handR, look: km.look }, "kamu");
-  if (kn) w.nodes.push(kn);
   const shadows = [feetShadow(cs, env, v(km.pos.x, 0, km.pos.z), "kms", 0.6)];
+  const kn = figure(cs, km.pos, km.face, { kind: "kamu", costume: "buton-adat", walk: km.walk, handL: km.handL, handR: km.handR, look: km.look }, "kamu");
+  if (kn) w.nodes.push(kn);
+  // Buton guards at the three gates (buton-prajurit: kampurui, sarung, keris, tombak, shield)
+  if (s.set === "fort") {
+    GATES.forEach((gx, j) => {
+      const pos = v(FORT_X + gx + 1.3, 0, WALL_Z - 1.0);
+      const g = figure(cs, pos, { x: 0, z: -1 }, { kind: "crowd", costume: "buton-prajurit", handL: { x: -110, y: -330 }, handR: { x: 100, y: -300 }, bob: Math.sin((f + j * 13) / 22) * 3 }, `guard${j}`);
+      if (g) w.nodes.push(g);
+      shadows.push(feetShadow(cs, env, pos, `gs${j}`, 0.6));
+    });
+  }
   w.nodes.sort((a, b) => b.d - a.d);
 
   const lights: GlowLight[] = [];

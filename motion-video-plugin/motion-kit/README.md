@@ -250,6 +250,16 @@ File warisan; format yang dulu memakainya sudah dihapus. Bagian yang masih umum:
 - **`art/Kit.tsx`:** disalin ke `src/art/Kit.tsx`, sumber tunggal rig tokoh untuk 3D POV dan panggung 2D. Satu gambar dengan dua pintu: `Person` membaca tema global `T` (3D POV), `Figure` menerima tema lewat prop `t` (panggung 2D, dengan `toLocal`, `Chip`, `Mark`, `Outlined`). Keduanya menerima `sit`, `legs`, `flip`, `opacity`, `frost`, `fingerL/R` dan `pin`. Jangan salin rig dari video lain; prop khusus video masuk ke salinan project, dan perbaikan rig ikut masuk ke file kit.
 - **`cast/GwiPerson.tsx`:** disalin ke `src/cast/GwiPerson.tsx`, sumber tunggal tokoh tanpa wajah (`Person`, `PersonSpec`, `handAt`; berdiri, duduk, berlutut; warna lewat prop, `ground` dan `ink` kalau dunianya berbeda dari `GWI_GROUND`/`GWI_INK`). Aturan yang sama: jangan salin dari video lain, dan perbaikan rig ikut masuk ke file kit.
 
+## Kostum daerah dan zaman (`art/costumes.ts`, semua channel)
+
+Kostum digambar oleh satu gambar tokoh di `art/Kit.tsx`, jadi `Person` (3D POV) dan `Figure` (panggung 2D) memakai kostum yang sama. Video 2D dan 3D dari cerita yang sama punya tokoh yang sama.
+
+- Salin `art/costumes.ts` di samping `src/art/Kit.tsx`, lalu beri prop `costume="<id>"` (atau objek `Costume`) ke `Person`, `Figure` atau `figure()`.
+- Bagian: penutup kepala (`kampurui`), warna baju dan kerah, sarung bergaris (`lutut`/`betis`), ikat pinggang, keris, tombak di tangan kanan, perisai di tangan kiri. Senjata hanya digambar kalau tangan itu tidak memegang benda lain (`holdL`/`holdR` menang).
+- Tampak belakang (`pov/Figure.tsx`): kepala tertutup warna penutup kepala, kerah tokoh kamu disembunyikan.
+- Setiap kostum mencatat `region`, `era`, `sources` dan `status`. `rekonstruksi` berarti ada bagian yang disimpulkan; tulis itu di `Fakta & Sumber`. Kostum baru wajib punya sumber.
+- Isi sekarang: `buton-adat` (terverifikasi) dan `buton-prajurit` (rekonstruksi: tombak dan perisai). Contoh: `output/sejarah-nusantara/tes-edge-15s` (2D) dan `tes-edge-15s-3d` (3D).
+
 ## 3D POV: kamera di dalam dunia (`pov/`, semua channel)
 
 Satu dari dua cara panggung (`staging` di `channel-defaults.json`). Agen memilih `stage-2d` atau `pov-3d` per video di Gate 1, memakai panduan `skills/motion-brainstorming/references/staging.md`. Dunia dibangun dalam meter, dan kamera pinhole SVG berdiri di dalamnya. Tidak memakai Three.js: semuanya tetap SVG di dalam Remotion.

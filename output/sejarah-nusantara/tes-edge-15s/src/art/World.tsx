@@ -3,7 +3,7 @@ import { CineScene, type LightBeat, type MoodKey, type GlowLight, type RayLight 
 import { Birds, DepthPlane, DepthStage, Sway, type Anchor, type DepthKey } from "../components/DepthStage";
 import { Foliage, GrassTuft, TexOver } from "../components/Texture";
 import type { Theme } from "../theme";
-import { GROUND_Y } from "./Kit";
+import { GROUND_Y } from "./Labels";
 
 export const textProps = (t: Theme, size: number, fill: string) => ({
   textAnchor: "middle" as const,

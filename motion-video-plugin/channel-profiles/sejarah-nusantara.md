@@ -20,6 +20,7 @@ Data ukur channel lama (TimeForge, Dedaun Sore) di `references/channel-profiles/
 - Tradisi lisan disebut dengan penanda ("konon", "menurut tradisi setempat").
 - Rekor ditulis sesuai lembaga yang benar-benar mencatatnya (contoh: MURI, bukan Guinness, untuk Benteng Buton).
 - Peta perkamen atau kartu lokasi muncul sekali di awal agar penonton tahu di mana kisah terjadi.
+- **Kostum sesuai daerah dan zaman.** Tokoh memakai pakaian daerah dan zaman kisahnya; adegan perang memakai pakaian perang daerah itu. Pakai `motion-kit/art/costumes.ts` (`costume="<id>"`, sama di 2D dan 3D). Daerah yang belum ada: tambah kostum dengan sumber dulu. Kostum berstatus `rekonstruksi` dicatat di `Fakta & Sumber`.
 - Badge: `SEJARAH NUSANTARA` (`cover.badge`).
 
 ## Dilarang

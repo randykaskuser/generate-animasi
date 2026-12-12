@@ -4,6 +4,7 @@
 import React from "react";
 import { Easing, interpolate } from "remotion";
 import * as themeModule from "../theme";
+import { costumeOf, type Costume } from "./costumes";
 
 /** The global theme of a 3D POV project (`export const T` in src/theme.ts). Person, Tag and Bear read it. */
 export interface GlobalTheme {
@@ -136,6 +137,8 @@ export interface PoseProps {
   /** Overall tint toward the freeze colour, 0..1 (frozen people turn pale blue). */
   frost?: number;
   opacity?: number;
+  /** Period or regional costume (id from art/costumes.ts or a Costume). Same look in 2D and 3D. */
+  costume?: string | Costume;
 }
 
 /** Resolved colours and parts of one figure; Person and Figure each build it from their own theme. */
@@ -159,7 +162,32 @@ interface Look {
   scope?: string;
   /** Trouser legs sit this many units further out from the hip pivot. */
   legOut: number;
+  costume?: Costume;
 }
+
+/** Costume colours override the figure's own: shirt, trousers, collar; a head cloth replaces hair. */
+const dress = (k: Look, c?: Costume): Look =>
+  c ? { ...k, costume: c, shirt: c.shirt, trousers: c.trousers, collar: c.collar ?? undefined, hair: c.head ? undefined : k.hair, skirted: false, legOut: k.legOut } : k;
+
+const Tombak: React.FC<{ outline: string }> = ({ outline }) => (
+  <g>
+    <line x1={0} y1={180} x2={0} y2={-430} stroke={outline} strokeWidth={16} strokeLinecap="round" />
+    <line x1={0} y1={180} x2={0} y2={-430} stroke="#8A5A2E" strokeWidth={9} strokeLinecap="round" />
+    <path d="M0 -500 L18 -430 L0 -412 L-18 -430 Z" fill="#C9CED6" stroke={outline} strokeWidth={4} strokeLinejoin="round" />
+    <rect x={-10} y={-418} width={20} height={14} fill="#B8333C" stroke={outline} strokeWidth={3} />
+  </g>
+);
+
+/** Kampurui: a woven head cloth wrapped like a destar, with a folded peak; `back` hides the face side. */
+const Kampurui: React.FC<{ c: NonNullable<Costume["head"]>; outline: string; stroke: number }> = ({ c, outline, stroke }) => (
+  <g>
+    <path d={`M-62 -6 Q-66 -66 0 -72 Q66 -66 62 -6 Q32 -22 0 -22 Q-32 -22 -62 -6 Z`} fill={c.color} stroke={outline} strokeWidth={stroke} strokeLinejoin="round" />
+    <path d="M-58 -16 Q0 -34 58 -16" fill="none" stroke={c.accent} strokeWidth={7} />
+    <path d="M-50 -40 Q0 -56 50 -40" fill="none" stroke={c.accent} strokeWidth={4} opacity={0.8} />
+    <path d="M22 -66 L48 -102 L54 -58 Z" fill={c.color} stroke={outline} strokeWidth={stroke} strokeLinejoin="round" />
+    <path d="M30 -70 L46 -92" stroke={c.accent} strokeWidth={4} />
+  </g>
+);
 
 /** The one drawing. Faceless flat figure (channel cutout grammar): plain round head, no facial marks; emotion by pose only. */
 const Body: React.FC<PoseProps & { k: Look }> = ({
@@ -233,10 +261,33 @@ const Body: React.FC<PoseProps & { k: Look }> = ({
           {leg(1)}
         </>
       )}
+      {k.costume?.sarung && legs && sit < 0.01 && (
+        <g>
+          <path
+            d={`M-70 ${RIG.hip - 16} L70 ${RIG.hip - 16} L${78 + Math.abs(swing) * 0.6} ${k.costume.sarung.length === "lutut" ? -120 : -60} L${-78 - Math.abs(swing) * 0.6} ${k.costume.sarung.length === "lutut" ? -120 : -60} Z`}
+            fill={k.costume.sarung.color}
+            stroke={k.outline}
+            strokeWidth={k.stroke}
+            strokeLinejoin="round"
+          />
+          {[0.25, 0.5, 0.75].map((u) => {
+            const yy = RIG.hip - 16 + u * ((k.costume!.sarung!.length === "lutut" ? -120 : -60) - RIG.hip + 16);
+            return <line key={u} x1={-72 - u * 6} y1={yy} x2={72 + u * 6} y2={yy} stroke={k.costume!.sarung!.stripe} strokeWidth={u === 0.5 ? 9 : 5} />;
+          })}
+          <line x1={34} y1={RIG.hip - 14} x2={46} y2={k.costume.sarung.length === "lutut" ? -122 : -62} stroke={k.outline} strokeWidth={3} opacity={0.6} />
+        </g>
+      )}
       <g transform={`translate(0 ${hipDrop})`}>
         {behindR && arm(1, handR, fingerR, holdR)}
         <rect x={-66} y={RIG.torsoTop} width={132} height={-RIG.torsoTop + RIG.hip + 16} rx={44} fill={k.shirt} stroke={k.outline} strokeWidth={k.stroke} />
         {k.collar && <path d={`M-30 ${RIG.torsoTop + 2} L0 ${RIG.torsoTop + 40} L30 ${RIG.torsoTop + 2} Z`} fill={k.collar} stroke={k.outline} strokeWidth={3} strokeLinejoin="round" />}
+        {k.costume?.sash && <rect x={-68} y={RIG.hip - 6} width={136} height={30} rx={10} fill={k.costume.sash} stroke={k.outline} strokeWidth={3} />}
+        {k.costume?.keris && (
+          <g transform={`translate(-30 ${RIG.hip + 6}) rotate(-28)`}>
+            <path d="M-8 -8 Q-16 -40 0 -54 Q14 -40 8 -8 Z" fill="#6B3E1F" stroke={k.outline} strokeWidth={3} strokeLinejoin="round" />
+            <rect x={-12} y={-10} width={24} height={50} rx={8} fill="#8A5A2E" stroke={k.outline} strokeWidth={3} />
+          </g>
+        )}
         {k.scope && (
           <>
             <line x1={0} y1={RIG.torsoTop + 10} x2={0} y2={RIG.hip + 10} stroke={k.outline} strokeWidth={3} />
@@ -253,12 +304,25 @@ const Body: React.FC<PoseProps & { k: Look }> = ({
           ) : (
             <>
               <circle r={RIG.headR} fill={k.skin} stroke={k.outline} strokeWidth={k.stroke} />
+              {k.costume?.head?.kind === "kampurui" && <Kampurui c={k.costume.head} outline={k.outline} stroke={k.stroke} />}
               {k.hair && <path d={`M${-RIG.headR + 4} -10 Q -50 -70 0 -62 Q 50 -70 ${RIG.headR - 4} -10 Q 40 -40 0 -44 Q -40 -40 ${-RIG.headR + 4} -10 Z`} fill={k.hair} stroke={k.outline} strokeWidth={3} />}
             </>
           )}
         </g>
-        {arm(-1, handL, fingerL, holdL)}
-        {!behindR && arm(1, handR, fingerR, holdR)}
+        {arm(
+          -1,
+          handL,
+          fingerL,
+          holdL ??
+            (k.costume?.shield ? (
+              <g>
+                <ellipse rx={78} ry={96} fill={k.costume.shield.color} stroke={k.outline} strokeWidth={k.stroke} />
+                <ellipse rx={54} ry={68} fill="none" stroke={k.costume.shield.rim} strokeWidth={8} />
+                <circle r={12} fill={k.costume.shield.rim} stroke={k.outline} strokeWidth={3} />
+              </g>
+            ) : undefined),
+        )}
+        {!behindR && arm(1, handR, fingerR, holdR ?? (k.costume?.tombak ? <Tombak outline={k.outline} /> : undefined))}
       </g>
     </g>
   );
@@ -275,7 +339,7 @@ export interface PersonProps extends PoseProps {
 }
 
 /** 3D POV videos: the figure in the colours of the global theme T (T.c.*). */
-export const Person: React.FC<PersonProps> = ({ kind, shirt: shirtIn, dress, frost = 0, flip = false, opacity = 1, ...p }) => {
+export const Person: React.FC<PersonProps> = ({ kind, shirt: shirtIn, dress: dressed, frost = 0, flip = false, opacity = 1, costume, ...p }) => {
   const C = T.c;
   const fr = (col: string) => frostMix(col, frost, C.freeze);
   const wife = kind === "istri";
@@ -287,14 +351,14 @@ export const Person: React.FC<PersonProps> = ({ kind, shirt: shirtIn, dress, fro
     trousers: fr(C.trousers),
     shoe: fr(C.shoe),
     skirt: fr(wife ? C.skirt : shirtIn ?? C.skirt),
-    skirted: wife || !!dress,
+    skirted: wife || !!dressed,
     collar: kind === "kamu" ? fr(C.kamuCollar) : undefined,
     hair: kind === "kamu" ? fr(C.shoe) : undefined,
     hijab: wife ? fr(C.wifeHijab) : undefined,
     scope: kind === "dokter" ? fr(C.monitor) : undefined,
     legOut: 0,
   };
-  return <Body {...p} k={k} flip={flip} opacity={opacity} />;
+  return <Body {...p} k={dress(k, costumeOf(costume))} flip={flip} opacity={opacity} />;
 };
 
 export interface FigureProps extends PoseProps {
@@ -303,7 +367,7 @@ export interface FigureProps extends PoseProps {
 }
 
 /** 2D stage videos: the channel's couple (front view at eye level) in the colours of the theme passed as `t`. */
-export const Figure: React.FC<FigureProps> = ({ t, kind, frost = 0, ...p }) => {
+export const Figure: React.FC<FigureProps> = ({ t, kind, frost = 0, costume, ...p }) => {
   const fr = (col: string) => frostMix(col, frost, t.freeze);
   const wife = kind === "wife";
   const k: Look = {
@@ -319,7 +383,7 @@ export const Figure: React.FC<FigureProps> = ({ t, kind, frost = 0, ...p }) => {
     hijab: wife ? fr(t.wifeHijab) : undefined,
     legOut: 1,
   };
-  return <Body {...p} k={k} />;
+  return <Body {...p} k={dress(k, costumeOf(costume))} />;
 };
 
 interface ChipBase {

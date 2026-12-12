@@ -65,6 +65,12 @@ export const getTheme = (light: LightState, toward?: LightState, mix = 0) => {
     skin: color("color.character.skin"),
     danger: color("color.status.danger"),
     ...PROPS,
+    // art/Kit.tsx Figure (2D door of the shared rig)
+    masShirt: PROPS.shirtA,
+    masCollar: color("color.accent.primary"),
+    wifeShirt: PROPS.shirtA,
+    wifeHijab: PROPS.paper,
+    skirt: PROPS.trousers,
     strokeCharacter: Number(get("stroke.width.character")),
     strokeEnvironment: Number(get("stroke.width.environment")),
     fontDisplay: color("type.family.display"),
