@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "renderers": [
+    {
+      "id": "svg",
+      "title": "SVG",
+      "description": "Vector paths, shapes, diagrams, labels and scalable 2D illustration.",
+      "sourceFormats": [
+        "svg",
+        "react-svg"
+      ],
+      "capabilities": [
+        "vector",
+        "paths",
+        "text",
+        "groups",
+        "masking"
+      ]
+    },
+    {
+      "id": "html-css",
+      "title": "HTML/CSS",
+      "description": "Interface panels, typography, layout and product interaction simulation.",
+      "sourceFormats": [
+        "html",
+        "css",
+        "tsx",
+        "svg",
+        "png",
+        "jpg"
+      ],
+      "capabilities": [
+        "layout",
+        "typography",
+        "ui-state",
+        "clipping",
+        "raster-image"
+      ]
+    },
+    {
+      "id": "canvas",
+      "title": "Canvas",
+      "description": "Procedural 2D effects, particles and texture-heavy raster drawing.",
+      "sourceFormats": [
+        "canvas",
+        "javascript",
+        "svg"
+      ],
+      "capabilities": [
+        "raster-2d",
+        "particles",
+        "procedural-texture"
+      ]
+    },
+    {
+      "id": "threejs",
+      "title": "Three.js",
+      "description": "Spatial 3D geometry, camera movement, materials and lighting.",
+      "sourceFormats": [
+        "threejs",
+        "gltf",
+        "glb"
+      ],
+      "capabilities": [
+        "geometry-3d",
+        "camera-3d",
+        "lighting-3d",
+        "materials-3d"
+      ]
+    }
+  ]
+}

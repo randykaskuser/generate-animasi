@@ -1,0 +1,15 @@
+{
+  "id": "watercolor-flat",
+  "tokens": {
+    "color.background.primary": "#F5EBDD",
+    "color.background.secondary": "#DDE9E2",
+    "color.environment.ground": "#D8C49A",
+    "color.environment.structure": "#E6D6B8",
+    "color.accent.primary": "#D18C55",
+    "color.accent.secondary": "#7C9B83",
+    "color.surface.panel": "#FFF9EF",
+    "color.text.primary": "#3D4038",
+    "color.text.secondary": "#6F7468"
+  },
+  "notes": "Preset-specific semantic token overrides. Missing values resolve from style-library/default-tokens.json."
+}

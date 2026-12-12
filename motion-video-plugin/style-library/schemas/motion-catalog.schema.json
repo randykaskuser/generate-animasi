@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://animation-video.local/schemas/motion-catalog.schema.json",
+  "title": "Motion Catalog Schema",
+  "type": "object",
+  "required": ["version", "motionPackages", "cameraPresets", "objectMotionPresets"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "motionPackages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "description",
+          "defaultCameraPreset",
+          "cameraPresets",
+          "objectMotionPresets",
+          "recommendedStyles"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "defaultCameraPreset": { "type": "string", "minLength": 1 },
+          "cameraPresets": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string" }
+          },
+          "objectMotionPresets": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string" }
+          },
+          "recommendedStyles": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "cameraPresets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "description", "defaultParams", "compatibleArchetypes"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "defaultParams": {
+            "type": "object",
+            "required": ["startScale", "endScale", "panX", "panY"],
+            "additionalProperties": false,
+            "properties": {
+              "startScale": { "type": "number" },
+              "endScale": { "type": "number" },
+              "panX": { "type": "number" },
+              "panY": { "type": "number" },
+              "shakeAmplitude": { "type": "number" },
+              "shakeFrequency": { "type": "number" },
+              "parallaxFactors": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "background": { "type": "number" },
+                  "midground": { "type": "number" },
+                  "foreground": { "type": "number" },
+                  "lens": { "type": "number" }
+                }
+              }
+            }
+          },
+          "compatibleArchetypes": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "objectMotionPresets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "description", "category", "defaultParams"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "category": {
+            "type": "string",
+            "enum": ["entrance", "idle", "character-rig", "transition", "emphasis"]
+          },
+          "defaultParams": {
+            "type": "object",
+            "minProperties": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "id": "faceless-2d-cutout",
+      "family": "storytelling",
+      "title": "Faceless 2D Cutout",
+      "description": "Faceless 2D Cutout visual preset.",
+      "presetPath": "presets/faceless-2d-cutout/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "html-css"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "cutaway",
+        "comparison",
+        "split-screen",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "watercolor-flat",
+      "family": "storytelling",
+      "title": "Watercolor Flat",
+      "description": "Watercolor Flat visual preset.",
+      "presetPath": "presets/storytelling/watercolor-flat/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "canvas"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "timeline",
+        "split-screen",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "night-cinematic",
+      "family": "storytelling",
+      "title": "Night Cinematic",
+      "description": "Night Cinematic visual preset.",
+      "presetPath": "presets/storytelling/night-cinematic/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "html-css",
+        "canvas"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "cutaway",
+        "timeline",
+        "split-screen",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "paper-collage",
+      "family": "storytelling",
+      "title": "Paper Collage",
+      "description": "Paper Collage visual preset.",
+      "presetPath": "presets/storytelling/paper-collage/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "canvas"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "timeline",
+        "comparison",
+        "split-screen",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "minimal-line",
+      "family": "storytelling",
+      "title": "Minimal Line",
+      "description": "Minimal Line visual preset.",
+      "presetPath": "presets/storytelling/minimal-line/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "html-css"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "process-flow",
+        "timeline",
+        "comparison",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "painted-ai-layers",
+      "family": "storytelling",
+      "title": "Painted AI Layers",
+      "description": "Dark painted storybook layers from an image model, animated in Remotion.",
+      "presetPath": "presets/storytelling/painted-ai-layers/preset.json",
+      "supportedRenderers": [
+        "html-css",
+        "svg"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "split-screen",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "clean-motion-graphics",
+      "family": "technical",
+      "title": "Clean Motion Graphics",
+      "description": "Clean Motion Graphics visual preset.",
+      "presetPath": "presets/technical/clean-motion-graphics/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "html-css"
+      ],
+      "archetypes": [
+        "process-flow",
+        "timeline",
+        "comparison",
+        "split-screen",
+        "data-reveal",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "blueprint-engineering",
+      "family": "technical",
+      "title": "Blueprint Engineering",
+      "description": "Blueprint Engineering visual preset.",
+      "presetPath": "presets/technical/blueprint-engineering/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "html-css"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "cutaway",
+        "exploded-view",
+        "process-flow",
+        "comparison"
+      ]
+    },
+    {
+      "id": "ui-product-demo",
+      "family": "technical",
+      "title": "UI Product Demo",
+      "description": "UI Product Demo visual preset.",
+      "presetPath": "presets/technical/ui-product-demo/preset.json",
+      "supportedRenderers": [
+        "html-css",
+        "svg"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "comparison",
+        "split-screen",
+        "ui-walkthrough",
+        "data-reveal",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "data-visualization",
+      "family": "technical",
+      "title": "Data Visualization",
+      "description": "Data Visualization visual preset.",
+      "presetPath": "presets/technical/data-visualization/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "html-css",
+        "canvas"
+      ],
+      "archetypes": [
+        "data-reveal",
+        "comparison",
+        "timeline",
+        "split-screen",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "architectural-cutaway",
+      "family": "technical",
+      "title": "Architectural Cutaway",
+      "description": "Architectural Cutaway visual preset.",
+      "presetPath": "presets/technical/architectural-cutaway/preset.json",
+      "supportedRenderers": [
+        "svg",
+        "html-css"
+      ],
+      "archetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "cutaway",
+        "exploded-view",
+        "comparison",
+        "split-screen",
+        "kinetic-interlude"
+      ]
+    }
+  ],
+  "archetypes": [
+    "establishing-shot",
+    "close-up-detail",
+    "cutaway",
+    "exploded-view",
+    "process-flow",
+    "timeline",
+    "comparison",
+    "split-screen",
+    "data-reveal",
+    "ui-walkthrough",
+    "kinetic-interlude"
+  ],
+  "renderers": [
+    "svg",
+    "html-css",
+    "canvas",
+    "threejs"
+  ]
+}

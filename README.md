@@ -1,54 +1,39 @@
-# Remotion video
+# Sejarah Nusantara
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+Produksi video animasi sejarah & edukasi Nusantara berbasis kode (Remotion, React, Dual-Engine TTS ElevenLabs/OmniRoute + Edge-TTS), format vertikal 9:16. Sistem produksinya sama dengan repo Animation Video: enam gate persetujuan, style library modular, `motion-kit`, dan skill `motion-*`.
 
-Welcome to your Remotion project!
+## Struktur
 
-## Commands
-
-**Install Dependencies**
-
-```console
-npm i --loglevel=error
+```text
+diaz/
+├── CLAUDE.md / AGENTS.md          # Aturan kerja agen (AGENTS.md -> CLAUDE.md)
+├── feature_list.json              # Checkpoint lintas PC (active_context) + tracker fitur
+├── init.sh                        # Gerbang verifikasi
+├── .claude/skills/                # Skill motion-*, remotion-*, harness-creator
+├── motion-video-plugin/
+│   ├── skills/                    # Sumber skill motion-* (disalin ke .claude/skills/)
+│   ├── style-library/             # Preset, token, archetype, channel-defaults.json
+│   ├── motion-kit/                # Komponen bersama: CoverBadge, NarrationCaptions, cinema/, pov/ (3D)
+│   ├── channel-profiles/          # _base.md + sejarah-nusantara.md
+│   ├── templates/                 # Template artefak .motion/
+│   └── scripts/, tests/           # TTS, gate kamera, validasi
+├── references/channel-profiles/   # Data ukur channel referensi (TimeForge, Dedaun Sore)
+└── output/sejarah-nusantara/      # Satu project Remotion per video + README status unggah
 ```
 
-**Start Preview**
+## Mulai
 
-```console
-npm run dev
+```bash
+./init.sh
 ```
 
-**Render video**
+Video baru: minta agen membuat video (skill `motion-director` → `motion-new-video`). Project dibuat di `output/sejarah-nusantara/<slug>/` dan melewati Gate 1–6. Di Gate 1 agen merekomendasikan panggung `stage-2d` atau `pov-3d`. Tampilan channel disalin dari Akal dan Otak; pilihan akhir di tanganmu.
 
-```console
-npx remotion render
+Per project:
+
+```bash
+cd output/sejarah-nusantara/<slug>
+npm i
+npx remotion studio
+npx remotion render <CompositionId> out/<slug>.mp4
 ```
-
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).

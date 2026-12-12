@@ -1,0 +1,18 @@
+{
+  "id": "kinetic-interlude",
+  "purpose": "Use typography and motion to emphasize a key phrase, number or transition.",
+  "requiredInputs": [
+    "message"
+  ],
+  "optionalInputs": [
+    "emphasisHierarchy"
+  ],
+  "compositionRules": [
+    "Keep one primary message per beat.",
+    "Respect subtitle safe zones and reading time."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "html-css"
+  ]
+}

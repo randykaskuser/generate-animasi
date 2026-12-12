@@ -1,0 +1,35 @@
+{
+  "id": "clean-motion-graphics",
+  "family": "technical",
+  "visualIntent": "Precise geometric forms, connectors, icons and labels for explaining abstract systems and processes.",
+  "rendererCapabilities": [
+    "svg",
+    "html-css"
+  ],
+  "compatibleArchetypes": [
+    "process-flow",
+    "timeline",
+    "comparison",
+    "split-screen",
+    "data-reveal",
+    "kinetic-interlude"
+  ],
+  "requiredTokens": [
+    "color.background.primary",
+    "color.surface.panel",
+    "color.text.primary",
+    "color.accent.primary",
+    "type.family.display",
+    "type.family.body",
+    "motion.easing.enter",
+    "motion.easing.steady",
+    "motion.easing.exit"
+  ],
+  "constraints": [
+    "Keep visual language consistent while varying composition to serve information.",
+    "Use semantic tokens; do not hardcode palette values in scene components.",
+    "Respect declared renderer capabilities; do not silently substitute a renderer.",
+    "Keep typography readable at target aspect ratio and within safe zones."
+  ],
+  "preview": "previews/clean-motion-graphics.svg"
+}

@@ -1,0 +1,450 @@
+{
+  "project": "Kopi Lalu Tidur",
+  "version": "1.0.0",
+  "composition": {
+    "id": "KopiLaluTidur",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 1895
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-captions",
+    "remotion-render"
+  ],
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "durationFrames": 1870,
+      "startFrame": 0,
+      "volume": 1
+    },
+    "music": {
+      "file": "public/sfx/bed.mp3",
+      "volume": 0.2
+    },
+    "sfxDir": "public/sfx"
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "dua",
+          "gelas"
+        ],
+        "text": "2 gelas"
+      },
+      {
+        "words": [
+          "dua",
+          "siang"
+        ],
+        "text": "2 siang"
+      },
+      {
+        "words": [
+          "dua",
+          "jam"
+        ],
+        "text": "2 jam"
+      },
+      {
+        "words": [
+          "hape"
+        ],
+        "text": "HP"
+      },
+      {
+        "words": [
+          "lima",
+          "belas",
+          "menit"
+        ],
+        "text": "15 menit"
+      },
+      {
+        "words": [
+          "menit",
+          "kelima"
+        ],
+        "text": "Menit 5"
+      },
+      {
+        "words": [
+          "menit",
+          "kesepuluh"
+        ],
+        "text": "Menit 10"
+      },
+      {
+        "words": [
+          "empat",
+          "puluh",
+          "menit"
+        ],
+        "text": "40 menit"
+      },
+      {
+        "words": [
+          "sembilan",
+          "persen"
+        ],
+        "text": "9%"
+      },
+      {
+        "words": [
+          "tiga",
+          "puluh",
+          "empat"
+        ],
+        "text": "34%"
+      },
+      {
+        "words": [
+          "rice",
+          "cooker"
+        ],
+        "text": "rice cooker"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "slow-push-in",
+      "light": "warm",
+      "startFrame": 0,
+      "durationInFrames": 121,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S02_Konteks",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "parallax-2-5d",
+      "light": "warm",
+      "startFrame": 101,
+      "durationInFrames": 173,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S03_Peragu",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "slow-push-in",
+      "light": "warm",
+      "startFrame": 254,
+      "durationInFrames": 200,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S04_Menit5",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "parallax-2-5d",
+      "light": "warm",
+      "startFrame": 434,
+      "durationInFrames": 308,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S05_Menit10",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "slow-push-in",
+      "light": "warm",
+      "startFrame": 722,
+      "durationInFrames": 179,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S06_Balik",
+      "archetypeId": "close-up-detail",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "slow-push-in",
+      "light": "warm",
+      "startFrame": 881,
+      "durationInFrames": 248,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S07_Kafein",
+      "archetypeId": "cutaway",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "focus-dive",
+      "light": "night",
+      "startFrame": 1109,
+      "durationInFrames": 167,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S08_RiceCooker",
+      "archetypeId": "split-screen",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "static-locked",
+      "light": "night",
+      "startFrame": 1256,
+      "durationInFrames": 254,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S09_Data",
+      "archetypeId": "comparison",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "static-locked",
+      "light": "night",
+      "startFrame": 1490,
+      "durationInFrames": 182,
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 20
+      }
+    },
+    {
+      "id": "S10_Payoff",
+      "archetypeId": "establishing-shot",
+      "rendererRequirements": [
+        "svg",
+        "html-css"
+      ],
+      "cameraPreset": "parallax-2-5d",
+      "light": "gold",
+      "startFrame": 1652,
+      "durationInFrames": 243
+    }
+  ],
+  "sfx": [
+    {
+      "name": "cup-clink",
+      "atFrame": 28,
+      "volume": 0.285
+    },
+    {
+      "name": "cup-clink",
+      "atFrame": 54,
+      "volume": 0.285
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 90,
+      "volume": 0.168
+    },
+    {
+      "name": "pop",
+      "atFrame": 189,
+      "volume": 0.237
+    },
+    {
+      "name": "pop",
+      "atFrame": 279,
+      "volume": 0.237
+    },
+    {
+      "name": "tap",
+      "atFrame": 411,
+      "volume": 0.324
+    },
+    {
+      "name": "pop",
+      "atFrame": 426,
+      "volume": 0.237
+    },
+    {
+      "name": "seat",
+      "atFrame": 483,
+      "volume": 0.266
+    },
+    {
+      "name": "snore",
+      "atFrame": 507,
+      "volume": 0.028
+    },
+    {
+      "name": "radio",
+      "atFrame": 591,
+      "volume": 0.193
+    },
+    {
+      "name": "car-go",
+      "atFrame": 636,
+      "volume": 0.127
+    },
+    {
+      "name": "pop",
+      "atFrame": 669,
+      "volume": 0.237
+    },
+    {
+      "name": "snore",
+      "atFrame": 756,
+      "volume": 0.028
+    },
+    {
+      "name": "pop",
+      "atFrame": 810,
+      "volume": 0.237
+    },
+    {
+      "name": "pop",
+      "atFrame": 840,
+      "volume": 0.237
+    },
+    {
+      "name": "alarm",
+      "atFrame": 906,
+      "volume": 0.176
+    },
+    {
+      "name": "pop",
+      "atFrame": 930,
+      "volume": 0.237
+    },
+    {
+      "name": "engine",
+      "atFrame": 963,
+      "volume": 0.042
+    },
+    {
+      "name": "pop",
+      "atFrame": 999,
+      "volume": 0.237
+    },
+    {
+      "name": "pop",
+      "atFrame": 1029,
+      "volume": 0.237
+    },
+    {
+      "name": "pop",
+      "atFrame": 1056,
+      "volume": 0.237
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1089,
+      "volume": 0.257
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1119,
+      "volume": 0.168
+    },
+    {
+      "name": "pop",
+      "atFrame": 1236,
+      "volume": 0.237
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1347,
+      "volume": 0.257
+    },
+    {
+      "name": "ding",
+      "atFrame": 1383,
+      "volume": 0.355
+    },
+    {
+      "name": "pop",
+      "atFrame": 1455,
+      "volume": 0.237
+    },
+    {
+      "name": "pop",
+      "atFrame": 1524,
+      "volume": 0.237
+    },
+    {
+      "name": "pop",
+      "atFrame": 1584,
+      "volume": 0.237
+    },
+    {
+      "name": "pop",
+      "atFrame": 1614,
+      "volume": 0.237
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 1659,
+      "volume": 0.168
+    },
+    {
+      "name": "sparkle",
+      "atFrame": 1746,
+      "volume": 0.257
+    },
+    {
+      "name": "snore-short",
+      "atFrame": 1868,
+      "volume": 0.11
+    }
+  ]
+}

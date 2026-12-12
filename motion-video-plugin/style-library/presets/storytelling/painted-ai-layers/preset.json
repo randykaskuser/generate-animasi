@@ -1,0 +1,37 @@
+{
+  "id": "painted-ai-layers",
+  "family": "storytelling",
+  "visualIntent": "Dark hand-painted storybook illustration made with an image model, split into background plates and keyed character layers, then moved in Remotion with parallax, fog, light and weather.",
+  "rendererCapabilities": [
+    "html-css",
+    "svg"
+  ],
+  "compatibleArchetypes": [
+    "establishing-shot",
+    "close-up-detail",
+    "split-screen",
+    "kinetic-interlude"
+  ],
+  "requiredTokens": [
+    "color.background.primary",
+    "color.background.secondary",
+    "color.surface.panel",
+    "color.text.primary",
+    "color.accent.primary",
+    "type.family.display",
+    "type.family.body",
+    "type.size.caption",
+    "motion.easing.enter",
+    "motion.easing.steady",
+    "motion.easing.exit",
+    "texture.grain.opacity"
+  ],
+  "constraints": [
+    "Every painted image comes from the series or project image style prompt, so all layers share one palette and brush texture.",
+    "Paint carries the identity; text, cards and captions stay in HTML/CSS with semantic tokens.",
+    "Faces of people stay hidden or turned away unless the brief allows faces. Figures that must not be drawn are never drawn, in any layer.",
+    "Do not use the image model for text, logos, maps with labels or religious symbols.",
+    "Use semantic tokens; do not hardcode palette values in scene components."
+  ],
+  "preview": "previews/painted-ai-layers.svg"
+}

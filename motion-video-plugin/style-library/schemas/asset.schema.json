@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "asset.schema.json",
+  "title": "Composable Visual Asset",
+  "type": "object",
+  "required": ["id", "category", "sourceFormat", "tokenDependencies", "supportedRenderers", "purpose"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "category": { "enum": ["character", "environment", "technical", "ui", "data", "effect"] },
+    "sourceFormat": { "type": "string", "minLength": 1 },
+    "tokenDependencies": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+    "supportedRenderers": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["svg", "html-css", "canvas", "threejs"] }
+    },
+    "purpose": { "type": "string", "minLength": 1 },
+    "rig": {
+      "type": "object",
+      "required": ["pivots"],
+      "additionalProperties": false,
+      "properties": { "pivots": { "type": "array", "items": { "type": "string" } } }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "project": "{{TITLE}}",
+  "version": "1.0.0",
+  "composition": {
+    "id": "{{COMPOSITION_ID}}",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 800
+  },
+  "style": {
+    "selectionPath": ".motion/style-selection.yaml",
+    "directionPath": ".motion/style-direction.md",
+    "tokensPath": ".motion/style-tokens.json",
+    "motionPackage": "explorer-2-5d"
+  },
+  "requiredRemotionSkills": [
+    "remotion-best-practices",
+    "remotion-markup",
+    "remotion-render"
+  ],
+  "jokeBeats": [],
+  "scenes": [
+    {
+      "id": "Scene01_Hook",
+      "componentPath": "src/scenes/Hook.tsx",
+      "startFrame": 0,
+      "durationInFrames": 150,
+      "cameraPreset": "focus-dive",
+      "cameraKeys": [
+        { "at": 0, "cx": 540, "cy": 960, "zoom": 1 },
+        { "at": 120, "cx": 540, "cy": 1400, "zoom": 1.3 }
+      ],
+      "focusPulls": [],
+      "objectMotionPresets": ["spring-pop", "pulse-ripple"],
+      "hasAudio": true,
+      "audio": {
+        "file": "public/audio/scene_1.mp3",
+        "durationFrames": 135,
+        "offsetFrames": 6
+      },
+      "transition": {
+        "type": "fade",
+        "durationInFrames": 15,
+        "move": "Kamera terus turun, menyatu ke scene berikutnya."
+      }
+    }
+  ],
+  "render": {
+    "outputTarget": "out/{{OUTPUT_FILENAME}}.mp4",
+    "qaStills": [0, 45, 90, 200, 400, 600, 750]
+  }
+}

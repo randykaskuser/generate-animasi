@@ -1,0 +1,20 @@
+{
+  "id": "close-up-detail",
+  "purpose": "Direct attention to a specific component, gesture, interface control or data point.",
+  "requiredInputs": [
+    "targetElement"
+  ],
+  "optionalInputs": [
+    "detailPurpose"
+  ],
+  "compositionRules": [
+    "The target must be identifiable in the wider scene.",
+    "Use callouts or magnification only when they improve comprehension."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "html-css",
+    "canvas",
+    "threejs"
+  ]
+}

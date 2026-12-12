@@ -1,0 +1,15 @@
+{
+  "id": "night-cinematic",
+  "tokens": {
+    "color.background.primary": "#101A31",
+    "color.background.secondary": "#243858",
+    "color.environment.ground": "#26364B",
+    "color.environment.structure": "#3D4B62",
+    "color.accent.primary": "#F3A64A",
+    "color.accent.secondary": "#7FA6C7",
+    "color.surface.panel": "#18263D",
+    "color.text.primary": "#F5F1E8",
+    "color.text.secondary": "#B9C5D4"
+  },
+  "notes": "Preset-specific semantic token overrides. Missing values resolve from style-library/default-tokens.json."
+}

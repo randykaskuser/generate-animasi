@@ -1,0 +1,35 @@
+{
+  "id": "paper-collage",
+  "family": "storytelling",
+  "visualIntent": "Layered cut-paper illustration with tactile fibers, torn edges, depth from overlap and handcrafted shapes.",
+  "rendererCapabilities": [
+    "svg",
+    "canvas"
+  ],
+  "compatibleArchetypes": [
+    "establishing-shot",
+    "close-up-detail",
+    "timeline",
+    "comparison",
+    "split-screen",
+    "kinetic-interlude"
+  ],
+  "requiredTokens": [
+    "color.background.primary",
+    "color.surface.panel",
+    "color.text.primary",
+    "color.accent.primary",
+    "type.family.display",
+    "type.family.body",
+    "motion.easing.enter",
+    "motion.easing.steady",
+    "motion.easing.exit"
+  ],
+  "constraints": [
+    "Keep the visual language consistent across scenes while varying composition to serve the information.",
+    "Use semantic tokens; do not hardcode palette values in scene components.",
+    "Respect renderer capabilities declared by this preset; do not silently substitute an unsupported renderer.",
+    "Keep typography readable at the target aspect ratio and within safe zones."
+  ],
+  "preview": "previews/paper-collage.svg"
+}

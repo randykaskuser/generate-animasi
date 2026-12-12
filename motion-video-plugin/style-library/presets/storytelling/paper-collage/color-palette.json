@@ -1,0 +1,15 @@
+{
+  "id": "paper-collage",
+  "tokens": {
+    "color.background.primary": "#E9D8B8",
+    "color.background.secondary": "#C8B28E",
+    "color.environment.ground": "#B88A5D",
+    "color.environment.structure": "#D7B78A",
+    "color.accent.primary": "#E5A93C",
+    "color.accent.secondary": "#55745E",
+    "color.surface.panel": "#F4E8D2",
+    "color.text.primary": "#342C24",
+    "color.text.secondary": "#68594A"
+  },
+  "notes": "Preset-specific semantic token overrides. Missing values resolve from style-library/default-tokens.json."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "painted-ai-layers",
+  "tokens": {
+    "color.background.primary": "#0A0D16",
+    "color.background.secondary": "#1E1F2A",
+    "color.environment.ground": "#14131A",
+    "color.environment.structure": "#2A2A33",
+    "color.accent.primary": "#F59A3E",
+    "color.accent.secondary": "#C9A27A",
+    "color.surface.panel": "#050609",
+    "color.text.primary": "#FBF5E9",
+    "color.text.secondary": "#E7DCC8",
+    "type.family.display": "Nunito, system-ui, sans-serif",
+    "type.size.caption": 64,
+    "type.size.body": 30,
+    "motion.easing.steady": "Easing.bezier(0.33, 0, 0.67, 1)",
+    "motion.duration.slowFrames": 48,
+    "motion.transition.overlapFrames": 24,
+    "texture.grain.opacity": 0.3
+  },
+  "notes": "Base colours for overlays, fog and vignette. The painting itself sets the scene colour; light states in the series bible or project override these per scene."
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "style.schema.json",
+  "title": "Visual Style Preset",
+  "type": "object",
+  "required": ["id", "family", "visualIntent", "rendererCapabilities", "compatibleArchetypes", "requiredTokens", "constraints"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "family": { "enum": ["storytelling", "technical"] },
+    "visualIntent": { "type": "string", "minLength": 1 },
+    "rendererCapabilities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["svg", "html-css", "canvas", "threejs"] }
+    },
+    "compatibleArchetypes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+    },
+    "requiredTokens": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "constraints": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "preview": { "type": "string", "minLength": 1 }
+  }
+}

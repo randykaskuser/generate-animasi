@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# SessionStart hook for motion-video-production plugin
+
+set -euo pipefail
+
+case "$0" in
+  */*|*\\*) SCRIPT_DIR="$(cd "${0%[/\\]*}" && pwd)" ;;
+  *) SCRIPT_DIR="$(pwd)" ;;
+esac
+PLUGIN_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+
+skill_md="${PLUGIN_ROOT}/skills/motion-director/SKILL.md"
+if [ -r "$skill_md" ]; then
+  motion_director_content="$(<"$skill_md")"
+else
+  motion_director_content="Error reading motion-director skill"
+fi
+
+escape_for_json() {
+    local s="$1"
+    s="${s//\\/\\\\}"
+    s="${s//\"/\\\"}"
+    s="${s//$'\n'/\\n}"
+    s="${s//$'\r'/\\r}"
+    s="${s//$'\t'/\\t}"
+    printf '%s' "$s"
+}
+
+motion_director_escaped=$(escape_for_json "$motion_director_content")
+session_context="<EXTREMELY_IMPORTANT>\nYou have the Motion Video Production Plugin.\n\n**Below is the full content of 'motion-director' - your guide to orchestrating animated video productions with Remotion:**\n\n${motion_director_escaped}\n</EXTREMELY_IMPORTANT>"
+
+emit_json() {
+  if command -v cat >/dev/null 2>&1; then
+    printf "$@" | cat
+  else
+    printf "$@"
+  fi
+}
+
+if [ -n "${CURSOR_PLUGIN_ROOT:-}" ]; then
+  emit_json '{\n  "additional_context": "%s"\n}\n' "$session_context"
+elif [ -n "${CLAUDE_PLUGIN_ROOT:-}" ] && [ -z "${COPILOT_CLI:-}" ] && [ -z "${MUSE_PLUGIN_ROOT:-}" ]; then
+  emit_json '{\n  "hookSpecificOutput": {\n    "hookEventName": "SessionStart",\n    "additionalContext": "%s"\n  }\n}\n' "$session_context"
+else
+  emit_json '{\n  "additionalContext": "%s"\n}\n' "$session_context"
+fi
+
+exit 0

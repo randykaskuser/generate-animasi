@@ -1,0 +1,20 @@
+{
+  "id": "establishing-shot",
+  "purpose": "Establish the environment, context and spatial relationships before detail.",
+  "requiredInputs": [
+    "environmentOrSubject"
+  ],
+  "optionalInputs": [
+    "cameraFraming"
+  ],
+  "compositionRules": [
+    "Show enough context to orient the viewer.",
+    "Keep secondary detail subordinate to the main subject."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "html-css",
+    "canvas",
+    "threejs"
+  ]
+}
