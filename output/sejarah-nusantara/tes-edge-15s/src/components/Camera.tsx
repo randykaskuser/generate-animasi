@@ -12,16 +12,16 @@ export interface LayerProps {
   keys: ShotKey[];
   depth?: number;
   blur?: number;
+  creep?: number;
   style?: React.CSSProperties;
   children: React.ReactNode;
 }
 
 const STAGE_WIDTH = 1080;
 const STAGE_HEIGHT = 1920;
-const CREEP_PER_FRAME = 0.0005;
 
 /** One parallax plane of the virtual camera. Each key says where the camera looks at a frame. */
-export const Layer: React.FC<LayerProps> = ({ keys, depth = 1, blur = 0, style, children }) => {
+export const Layer: React.FC<LayerProps> = ({ keys, depth = 1, blur = 0, creep = 0, style, children }) => {
   const frame = useCurrentFrame();
   const ats = keys.map((key) => key.at);
   const curve = (values: number[]) =>
@@ -32,7 +32,7 @@ export const Layer: React.FC<LayerProps> = ({ keys, depth = 1, blur = 0, style, 
     });
   const cx = STAGE_WIDTH / 2 + (curve(keys.map((key) => key.cx)) - STAGE_WIDTH / 2) * depth;
   const cy = STAGE_HEIGHT / 2 + (curve(keys.map((key) => key.cy)) - STAGE_HEIGHT / 2) * depth;
-  const zoom = (1 + (curve(keys.map((key) => key.zoom)) - 1) * depth) * (1 + frame * CREEP_PER_FRAME * depth);
+  const zoom = (1 + (curve(keys.map((key) => key.zoom)) - 1) * depth) * (1 + frame * creep * depth);
 
   return (
     <AbsoluteFill

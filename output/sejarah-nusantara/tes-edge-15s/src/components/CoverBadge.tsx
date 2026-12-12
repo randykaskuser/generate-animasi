@@ -3,7 +3,7 @@ import { Easing, interpolate, useCurrentFrame } from "remotion";
 
 export interface CoverBadgeProps {
   /** Badge text, shown in capitals: the channel's `cover.badge` from channel-defaults.json, or a series label
-   *  such as "SERIES MAJAPAHIT · BAGIAN 2 DARI 7". */
+   *  such as "SERIES DAJJAL · BAGIAN 2 DARI 7". */
   label: string;
   /** Cover title, shown over the hook from frame 0. Omit to show only the badge. */
   title?: string;

@@ -1,7 +1,7 @@
 {
   "name": "tes-edge-15s",
   "version": "1.0.0",
-  "description": "Animasi Faceless 2D Cutout: minum kopi lalu tidur",
+  "description": "Animasi Faceless 2D Cutout: kelamaan di rumah",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -16,7 +16,8 @@
     "dotenv": "^18.0.9",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.540"
+    "remotion": "4.0.540",
+    "@remotion/captions": "4.0.540"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.540",
