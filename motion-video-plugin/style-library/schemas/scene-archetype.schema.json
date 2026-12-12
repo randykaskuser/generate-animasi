@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "scene-archetype.schema.json",
+  "title": "Scene Archetype",
+  "type": "object",
+  "required": ["id", "purpose", "requiredInputs", "optionalInputs", "compositionRules", "rendererCapabilities"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "purpose": { "type": "string", "minLength": 1 },
+    "requiredInputs": { "type": "array", "items": { "type": "string" } },
+    "optionalInputs": { "type": "array", "items": { "type": "string" } },
+    "compositionRules": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "rendererCapabilities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["svg", "html-css", "canvas", "threejs"] }
+    }
+  }
+}

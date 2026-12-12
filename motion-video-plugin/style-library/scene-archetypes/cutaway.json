@@ -1,0 +1,19 @@
+{
+  "id": "cutaway",
+  "purpose": "Reveal internal structure by removing or sectioning an outer surface.",
+  "requiredInputs": [
+    "objectModel"
+  ],
+  "optionalInputs": [
+    "sectionPlaneOrRevealBoundary"
+  ],
+  "compositionRules": [
+    "Maintain continuity between exterior and exposed interior.",
+    "Use consistent material and section conventions."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "canvas",
+    "threejs"
+  ]
+}

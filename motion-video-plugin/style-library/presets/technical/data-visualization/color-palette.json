@@ -1,0 +1,19 @@
+{
+  "id": "data-visualization",
+  "tokens": {
+    "color.background.primary": "#101827",
+    "color.background.secondary": "#1B2A41",
+    "color.environment.ground": "#26364F",
+    "color.environment.structure": "#354761",
+    "color.accent.primary": "#38BDF8",
+    "color.accent.secondary": "#A78BFA",
+    "color.surface.panel": "#1B2A41",
+    "color.text.primary": "#F8FAFC",
+    "color.text.secondary": "#AAB8CA",
+    "color.data.series.1": "#38BDF8",
+    "color.data.series.2": "#A78BFA",
+    "color.data.series.3": "#34D399",
+    "color.data.series.4": "#FBBF24"
+  },
+  "notes": "Preset-specific semantic token overrides. Missing values resolve from style-library/default-tokens.json."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "data-reveal",
+  "purpose": "Reveal a metric, chart or evidence sequence in controlled stages.",
+  "requiredInputs": [
+    "dataset"
+  ],
+  "optionalInputs": [
+    "chartTypeAndEncoding"
+  ],
+  "compositionRules": [
+    "Preserve units, labels, source meaning and scale.",
+    "Never imply a causal relationship unsupported by the data."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "html-css",
+    "canvas"
+  ]
+}

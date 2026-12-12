@@ -1,10 +1,52 @@
+# Dependencies
 node_modules
-dist
-.DS_Store
-.env
-.env*.local
+**/node_modules
 
-# Ignore the output video from Git but not videos you import into src/.
-out
+# OS Metadata
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Secrets & Environment Files
+.env
+.env.local
+**/.env.local
+*.local
+
+# Build & Render Outputs
+dist/
+**/dist/
+.cache/
+*.mp4
+**/*.mp4
+**/out/*
+!**/out/cover.png
+
+# Local .motion render/TTS scratch files (already-tracked files remain tracked)
+**/.motion/*.log
+**/.motion/qa/
+**/.motion/v1/
+**/.motion/gap-cuts.json
+**/.motion/narration-orig.mp3
+**/.motion/narration-words-orig.json
+**/.motion/tts-report.json
+
+# Local sample/photo-post intermediates (final image.jpg is tracked)
+output/*/_sample-suara/
+output/*/facebook-photos-*/**/image.png
+output/*/facebook-photos-*/_src/art/
+output/*/facebook-photos-*/_src/html/
+
+# Temporary / Scratch files
+tmp/
+temp/
+
 .venv
 __pycache__
+
+# Old root renders from before the per-project layout (local only)
+/out/
+
+# Remotion bundle output (remotion bundle)
+build/
+**/build/

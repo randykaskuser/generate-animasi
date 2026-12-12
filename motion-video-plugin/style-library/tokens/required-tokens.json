@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "required": [
+    "color.background.primary",
+    "color.surface.panel",
+    "color.text.primary",
+    "color.accent.primary",
+    "type.family.display",
+    "type.family.body",
+    "motion.easing.enter",
+    "motion.easing.steady",
+    "motion.easing.exit"
+  ]
+}

@@ -1,0 +1,47 @@
+name: Style Library Validation
+
+on:
+  pull_request:
+    paths:
+      - "motion-video-plugin/style-library/**"
+      - "motion-video-plugin/scripts/**"
+      - "motion-video-plugin/tests/**"
+      - "motion-video-plugin/package.json"
+      - ".github/workflows/style-library-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "motion-video-plugin/style-library/**"
+      - "motion-video-plugin/scripts/**"
+      - "motion-video-plugin/tests/**"
+      - "motion-video-plugin/package.json"
+      - ".github/workflows/style-library-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-style-library:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: motion-video-plugin
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: pip install pillow numpy
+      - name: Install validation dependencies
+        run: npm install --no-audit --no-fund
+      - name: Run unit tests
+        run: npm test
+      - name: Validate style library
+        run: npm run validate

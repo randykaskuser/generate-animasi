@@ -1,0 +1,36 @@
+{
+  "id": "architectural-cutaway",
+  "family": "technical",
+  "visualIntent": "2D vector building and interior cross-sections with structural layers, room modules, material callouts and spatial labels.",
+  "rendererCapabilities": [
+    "svg",
+    "html-css"
+  ],
+  "compatibleArchetypes": [
+    "establishing-shot",
+    "close-up-detail",
+    "cutaway",
+    "exploded-view",
+    "comparison",
+    "split-screen",
+    "kinetic-interlude"
+  ],
+  "requiredTokens": [
+    "color.background.primary",
+    "color.surface.panel",
+    "color.text.primary",
+    "color.accent.primary",
+    "type.family.display",
+    "type.family.body",
+    "motion.easing.enter",
+    "motion.easing.steady",
+    "motion.easing.exit"
+  ],
+  "constraints": [
+    "Keep visual language consistent while varying composition to serve information.",
+    "Use semantic tokens; do not hardcode palette values in scene components.",
+    "Respect declared renderer capabilities; do not silently substitute a renderer.",
+    "Keep typography readable at target aspect ratio and within safe zones."
+  ],
+  "preview": "previews/architectural-cutaway.svg"
+}

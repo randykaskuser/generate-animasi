@@ -1,0 +1,19 @@
+{
+  "id": "split-screen",
+  "purpose": "Show multiple synchronized perspectives or states in parallel.",
+  "requiredInputs": [
+    "panels"
+  ],
+  "optionalInputs": [
+    "synchronizationRule"
+  ],
+  "compositionRules": [
+    "Give each panel a clear label and consistent visual hierarchy.",
+    "Synchronize only dimensions that are meaningfully comparable."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "html-css",
+    "canvas"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ui-product-demo",
+  "tokens": {
+    "color.background.primary": "#111827",
+    "color.background.secondary": "#1F2937",
+    "color.environment.ground": "#374151",
+    "color.environment.structure": "#4B5563",
+    "color.accent.primary": "#6366F1",
+    "color.accent.secondary": "#22D3EE",
+    "color.surface.panel": "#FFFFFF",
+    "color.text.primary": "#F9FAFB",
+    "color.text.secondary": "#D1D5DB"
+  },
+  "notes": "Preset-specific semantic token overrides. Missing values resolve from style-library/default-tokens.json."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "faceless-2d-cutout",
+  "family": "storytelling",
+  "visualIntent": "Modular faceless characters and layered 2D environments for approachable human storytelling.",
+  "rendererCapabilities": [
+    "svg",
+    "html-css"
+  ],
+  "compatibleArchetypes": [
+    "establishing-shot",
+    "close-up-detail",
+    "cutaway",
+    "comparison",
+    "split-screen",
+    "kinetic-interlude"
+  ],
+  "requiredTokens": [
+    "color.background.primary",
+    "color.surface.panel",
+    "color.text.primary",
+    "color.accent.primary",
+    "type.family.display",
+    "type.family.body",
+    "motion.easing.enter",
+    "motion.easing.steady",
+    "motion.easing.exit"
+  ],
+  "constraints": [
+    "Keep the visual language consistent across scenes while varying composition to serve the information.",
+    "Use semantic tokens; do not hardcode palette values in scene components.",
+    "Respect renderer capabilities declared by this preset; do not silently substitute an unsupported renderer.",
+    "Keep typography readable at the target aspect ratio and within safe zones."
+  ],
+  "preview": "previews/faceless-2d-cutout.svg"
+}

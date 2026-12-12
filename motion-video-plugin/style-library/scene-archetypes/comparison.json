@@ -1,0 +1,19 @@
+{
+  "id": "comparison",
+  "purpose": "Compare two or more alternatives, states or outcomes.",
+  "requiredInputs": [
+    "comparisonItems"
+  ],
+  "optionalInputs": [
+    "comparisonDimensions"
+  ],
+  "compositionRules": [
+    "Use equivalent scales and framing when comparing quantities or geometry.",
+    "Make the comparison criteria explicit."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "html-css",
+    "canvas"
+  ]
+}

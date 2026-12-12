@@ -1,0 +1,44 @@
+{
+  "note": "Scene transitions the kit can build from production-spec.json (scene.transition.type). check-camera-plan.mjs validates these ids; any other type (fade, cut, continuous-camera, ...) keeps its old meaning. Keep the ids in step with KitTransitionId in Transitions.tsx; tests/kit-transitions.test.mjs checks it. Every id also works as a shot cut (`shot.transition` in a pov-3d spec, built by ShotCuts.tsx): a screen-space move around a hard cut that changes no timing.",
+  "transitions": {
+    "whip": {
+      "kind": "transition",
+      "shortensTimeline": true,
+      "useFor": "A change of place or of person. Both scenes slide the same way with motion blur.",
+      "requires": [],
+      "options": {
+        "direction": [
+          "left",
+          "right",
+          "up",
+          "down"
+        ]
+      }
+    },
+    "iris": {
+      "kind": "transition",
+      "shortensTimeline": true,
+      "useFor": "A reveal. The next scene opens from the object being talked about.",
+      "requires": [
+        "origin"
+      ],
+      "options": {}
+    },
+    "match-zoom": {
+      "kind": "transition",
+      "shortensTimeline": true,
+      "useFor": "A match cut. The same object sits at `origin` in both scenes; the camera pushes into it, swaps and pulls back.",
+      "requires": [
+        "origin"
+      ],
+      "options": {}
+    },
+    "light-leak": {
+      "kind": "overlay",
+      "shortensTimeline": false,
+      "useFor": "Time passing or a payoff. Warm light crosses a hard cut; the timeline keeps its length.",
+      "requires": [],
+      "options": {}
+    }
+  }
+}

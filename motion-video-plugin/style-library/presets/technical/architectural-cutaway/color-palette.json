@@ -1,0 +1,18 @@
+{
+  "id": "architectural-cutaway",
+  "tokens": {
+    "color.background.primary": "#F2F4F5",
+    "color.background.secondary": "#DCE3E8",
+    "color.environment.ground": "#B8A28B",
+    "color.environment.structure": "#E4D6C4",
+    "color.accent.primary": "#F0B429",
+    "color.accent.secondary": "#287C92",
+    "color.surface.panel": "#FFFFFF",
+    "color.text.primary": "#202B36",
+    "color.text.secondary": "#5D6B78",
+    "color.architecture.wall": "#E8E0D4",
+    "color.architecture.roof": "#485765",
+    "color.architecture.floor": "#B28A63"
+  },
+  "notes": "Preset-specific semantic token overrides. Missing values resolve from style-library/default-tokens.json."
+}

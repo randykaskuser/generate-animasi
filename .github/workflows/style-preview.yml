@@ -1,0 +1,48 @@
+name: Style Preview Render Checks
+
+on:
+  pull_request:
+    paths:
+      - "motion-video-plugin/examples/style-preview/**"
+      - "motion-video-plugin/style-library/previews/**"
+      - "motion-video-plugin/style-library/catalog.json"
+      - ".github/workflows/style-preview.yml"
+  push:
+    branches: [main]
+    paths:
+      - "motion-video-plugin/examples/style-preview/**"
+      - "motion-video-plugin/style-library/previews/**"
+      - "motion-video-plugin/style-library/catalog.json"
+      - ".github/workflows/style-preview.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: motion-video-plugin/examples/style-preview
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Verify preview manifest
+        run: npm test
+      - name: Type-check preview compositions
+        run: npm run typecheck
+      - name: Render style overview
+        run: npm run render:overview
+      - name: Render storytelling and technical demos
+        run: npm run render:demos
+      - name: Upload preview renders
+        uses: actions/upload-artifact@v4
+        with:
+          name: style-library-preview-renders
+          path: motion-video-plugin/examples/style-preview/out/*.mp4
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,28 @@
+{
+  "name": "motion-style-library-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "kit": "node ../../scripts/sync-motion-kit.mjs . --to src/kit",
+    "postinstall": "npm run kit",
+    "studio": "remotion studio src/index.ts",
+    "test": "node --test tests/*.test.mjs",
+    "render:overview": "remotion render src/index.ts StyleLibraryOverview out/style-library-overview.mp4",
+    "render:demos": "remotion render src/index.ts StorytellingDemo out/storytelling-demo.mp4 && remotion render src/index.ts TechnicalDemo out/technical-demo.mp4",
+    "render:kit": "remotion render src/index.ts KitShowcase out/kit-showcase.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "@remotion/fonts": "4.0.540",
+    "@remotion/transitions": "4.0.540",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

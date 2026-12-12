@@ -1,0 +1,14 @@
+{
+  "name": "animation-video-style-library",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Validation and tooling for the Remotion visual style library",
+  "scripts": {
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/*.test.mjs",
+    "validate": "node scripts/validate-style-library.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1"
+  }
+}

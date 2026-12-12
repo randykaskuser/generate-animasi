@@ -1,0 +1,18 @@
+{
+  "id": "ui-walkthrough",
+  "purpose": "Demonstrate a product interface through ordered interaction states.",
+  "requiredInputs": [
+    "interfaceState"
+  ],
+  "optionalInputs": [
+    "interactionSequence"
+  ],
+  "compositionRules": [
+    "Keep interface states internally consistent.",
+    "Cursor movement and focus must correspond to the described action."
+  ],
+  "rendererCapabilities": [
+    "html-css",
+    "svg"
+  ]
+}

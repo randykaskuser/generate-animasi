@@ -1,0 +1,19 @@
+{
+  "id": "timeline",
+  "purpose": "Explain events, milestones or state changes over time.",
+  "requiredInputs": [
+    "events"
+  ],
+  "optionalInputs": [
+    "timeScaleOrOrdering"
+  ],
+  "compositionRules": [
+    "Represent chronology truthfully.",
+    "Distinguish duration from point-in-time events."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "html-css",
+    "canvas"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "active_context": {
+    "current_feature_id": "feat-002",
+    "last_updated": "2026-12-12",
+    "summary": "12 Dec (feat-001): repo ported to the Animation Video production system (motion-video-plugin, motion-* skills, 6 gates, style library, motion-kit with 2D stage and 3D POV, regional costumes). Merged Diaz's main (8ca0a74, 163 videos) and split into two channels, the-architales and negeri-dongeng, both with the Akal dan Otak look; the old videos live unchanged in output/<channel>/_legacy/. Branch feat/motion-system-port, PR to Diaznaufal/generate-animasi.",
+    "blockers": [
+      "Channel handles @thearchitales and @negeridongeng are placeholders until Randy confirms them."
+    ],
+    "next_step": "feat-002: make the first gated video (Gate 1-6) for each channel; the first approved one replaces _look-reference as that channel's referenceVideo."
+  },
+  "features": [
+    {
+      "id": "feat-001",
+      "name": "Port Animation Video production system",
+      "description": "Copy motion-video-plugin, motion-* skills and harness from Animation Video; set up the-architales and negeri-dongeng with the Akal dan Otak look; move old videos to per-channel legacy projects; remove contradicting TimeForge/Dedaun rules",
+      "dependencies": [],
+      "status": "done",
+      "evidence": "2026-12-12: npm test 278/278, validate passed, skills in sync; tsc --noEmit clean in both _legacy projects and both tests; stills render from both legacy projects; check-render-motion 0 errors (2D and 3D tests)"
+    },
+    {
+      "id": "feat-002",
+      "name": "First gated video per channel",
+      "description": "New video through Gates 1-6 with motion-kit (CoverBadge, NarrationCaptions), UPLOAD.md and QA report",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "todo",
+      "evidence": ""
+    },
+    {
+      "id": "feat-003",
+      "name": "First pov-3d pilot",
+      "description": "One video staged pov-3d (motion-kit/pov), approved, then set as staging.pov-3d.reference",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "todo",
+      "evidence": ""
+    }
+  ]
+}

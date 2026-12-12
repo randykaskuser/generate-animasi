@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "building-shell-basic",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "tokenDependencies": [
+        "color.architecture.wall",
+        "color.architecture.roof",
+        "color.environment.structure",
+        "stroke.width.environment"
+      ],
+      "supportedRenderers": [
+        "svg"
+      ],
+      "purpose": "Reusable outer building silhouette for architectural establishing and cutaway scenes."
+    },
+    {
+      "id": "room-module-basic",
+      "category": "environment",
+      "sourceFormat": "svg",
+      "tokenDependencies": [
+        "color.architecture.floor",
+        "color.architecture.wall",
+        "color.surface.panel"
+      ],
+      "supportedRenderers": [
+        "svg"
+      ],
+      "purpose": "Reusable room section module with floor, wall and opening boundaries."
+    },
+    {
+      "id": "flow-arrow-connector",
+      "category": "technical",
+      "sourceFormat": "svg",
+      "tokenDependencies": [
+        "color.accent.primary",
+        "color.text.secondary",
+        "stroke.width.panel"
+      ],
+      "supportedRenderers": [
+        "svg",
+        "html-css"
+      ],
+      "purpose": "Directional connector for process flows and system diagrams."
+    },
+    {
+      "id": "product-ui-panel",
+      "category": "ui",
+      "sourceFormat": "tsx",
+      "tokenDependencies": [
+        "color.surface.panel",
+        "color.text.primary",
+        "color.accent.primary",
+        "space.panel.padding",
+        "space.panel.radius"
+      ],
+      "supportedRenderers": [
+        "html-css"
+      ],
+      "purpose": "Reusable product window and panel container for interface walkthroughs."
+    },
+    {
+      "id": "chart-axis-series",
+      "category": "data",
+      "sourceFormat": "svg",
+      "tokenDependencies": [
+        "color.data.series.1",
+        "color.text.secondary",
+        "stroke.width.panel"
+      ],
+      "supportedRenderers": [
+        "svg",
+        "canvas"
+      ],
+      "purpose": "Chart axis and series primitive with semantic data color mapping."
+    },
+    {
+      "id": "exploded-assembly-node",
+      "category": "technical",
+      "sourceFormat": "gltf",
+      "tokenDependencies": [
+        "color.accent.primary"
+      ],
+      "supportedRenderers": [
+        "threejs"
+      ],
+      "purpose": "3D assembly component intended for a spatial exploded-view composition."
+    },
+    {
+      "id": "painted-backdrop-plate",
+      "category": "environment",
+      "sourceFormat": "jpg",
+      "tokenDependencies": [],
+      "supportedRenderers": [
+        "html-css"
+      ],
+      "purpose": "Full-canvas painted background plate from the image model, larger than the frame so the camera can move."
+    },
+    {
+      "id": "painted-cutout-layer",
+      "category": "character",
+      "sourceFormat": "png",
+      "tokenDependencies": [],
+      "supportedRenderers": [
+        "html-css"
+      ],
+      "purpose": "Character or prop painted on chroma green and keyed to a transparent PNG, moved as its own layer."
+    },
+    {
+      "id": "painted-atmosphere",
+      "category": "effect",
+      "sourceFormat": "react-svg",
+      "tokenDependencies": [
+        "color.background.secondary",
+        "color.surface.panel",
+        "texture.grain.opacity"
+      ],
+      "supportedRenderers": [
+        "svg"
+      ],
+      "purpose": "Screen-fixed fog bands, vignette and grain that unify painted layers."
+    }
+  ]
+}

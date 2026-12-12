@@ -1,0 +1,21 @@
+# Select a reusable style preset; do not put scene-specific layout here.
+version: 1
+preset: faceless-2d-cutout
+
+# Optional composable traits. Omit traits that are not needed.
+traits:
+  composition: editorial-illustration
+  depth: layered-2d
+  texture: subtle-paper-grain
+  typography: editorial
+  lighting: soft-atmospheric
+  motion: cutout-puppet
+
+# Semantic token overrides only. Do not hardcode values in scene components.
+overrides:
+  color.background.primary: "#263F46"
+  color.accent.primary: "#E8894B"
+
+reference_policy:
+  references_are_inspiration_only: true
+  required_original_deviations: 3

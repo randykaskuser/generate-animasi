@@ -1,0 +1,19 @@
+{
+  "id": "exploded-view",
+  "purpose": "Separate an assembly into ordered components while preserving assembly relationships.",
+  "requiredInputs": [
+    "componentAssembly"
+  ],
+  "optionalInputs": [
+    "separationOrder"
+  ],
+  "compositionRules": [
+    "Keep components aligned to their assembly axis or logical grouping.",
+    "Use labels and connector guides to preserve part identity."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "canvas",
+    "threejs"
+  ]
+}

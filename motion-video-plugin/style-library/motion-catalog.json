@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "motionPackages": [
+    {
+      "id": "calm-documentary",
+      "title": "Paket A · Calm Documentary",
+      "description": "Gerakan kamera push-in perlahan, kartu muncul berurutan, dan sendi karakter berayun halus. Cocok untuk edukasi, sejarah, dan dalil.",
+      "defaultCameraPreset": "slow-push-in",
+      "cameraPresets": ["slow-push-in", "static-locked"],
+      "objectMotionPresets": ["staggered-cascade", "puppet-sway", "pulse-ripple"],
+      "recommendedStyles": ["faceless-2d-cutout", "watercolor-flat", "minimal-line", "painted-ai-layers"]
+    },
+    {
+      "id": "explorer-2-5d",
+      "title": "Paket B · 2.5D Explorer (Cutaway & Parallax)",
+      "description": "Kamera menukik dari permukaan ke bawah tanah/interior dengan kedalaman parallax 2.5D dan objek muncul membal (spring).",
+      "defaultCameraPreset": "focus-dive",
+      "cameraPresets": ["focus-dive", "parallax-2-5d", "slow-push-in"],
+      "objectMotionPresets": ["spring-pop", "puppet-sway", "pulse-ripple"],
+      "recommendedStyles": ["faceless-2d-cutout", "architectural-cutaway", "paper-collage", "blueprint-engineering"]
+    },
+    {
+      "id": "dramatic-cinematic",
+      "title": "Paket C · Dramatic Cinematic",
+      "description": "Kamera push-in dengan getaran handheld/seismik, transisi geser cepat, dan gelombang cahaya dramatis.",
+      "defaultCameraPreset": "seismic-handheld",
+      "cameraPresets": ["seismic-handheld", "focus-dive", "parallax-2-5d"],
+      "objectMotionPresets": ["kinetic-whip", "pulse-ripple", "puppet-sway"],
+      "recommendedStyles": ["night-cinematic", "faceless-2d-cutout", "paper-collage", "painted-ai-layers"]
+    },
+    {
+      "id": "clean-technical",
+      "title": "Paket D · Clean Technical",
+      "description": "Kamera terkunci stabil agar fokus penuh pada diagram alur, UI interaktif, dan grafik data bertahap.",
+      "defaultCameraPreset": "static-locked",
+      "cameraPresets": ["static-locked", "slow-push-in"],
+      "objectMotionPresets": ["staggered-cascade", "spring-pop"],
+      "recommendedStyles": ["clean-motion-graphics", "blueprint-engineering", "ui-product-demo", "data-visualization"]
+    }
+  ],
+  "cameraPresets": [
+    {
+      "id": "static-locked",
+      "title": "Static Locked Camera",
+      "description": "Kamera terkunci diam (1.0x) untuk menjaga keterbacaan tabel, grafik, dan antarmuka UI.",
+      "defaultParams": {
+        "startScale": 1.0,
+        "endScale": 1.0,
+        "panX": 0,
+        "panY": 0,
+        "shakeAmplitude": 0,
+        "shakeFrequency": 0
+      },
+      "compatibleArchetypes": [
+        "comparison",
+        "split-screen",
+        "process-flow",
+        "timeline",
+        "data-reveal",
+        "ui-walkthrough"
+      ]
+    },
+    {
+      "id": "slow-push-in",
+      "title": "Slow Documentary Push-In",
+      "description": "Zoom-in perlahan (1.0x -> 1.14x) dengan drift vertikal lembut untuk membangun fokus naratif.",
+      "defaultParams": {
+        "startScale": 1.0,
+        "endScale": 1.14,
+        "panX": 0,
+        "panY": -24,
+        "shakeAmplitude": 0,
+        "shakeFrequency": 0
+      },
+      "compatibleArchetypes": [
+        "establishing-shot",
+        "close-up-detail",
+        "cutaway",
+        "comparison",
+        "split-screen",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "focus-dive",
+      "title": "Subterranean / Detail Focus Dive",
+      "description": "Kamera menukik dari pandangan luas ke titik fokus mikro/bawah tanah (1.0x -> 1.32x + pan Y).",
+      "defaultParams": {
+        "startScale": 1.0,
+        "endScale": 1.32,
+        "panX": 0,
+        "panY": -110,
+        "shakeAmplitude": 0,
+        "shakeFrequency": 0
+      },
+      "compatibleArchetypes": [
+        "cutaway",
+        "close-up-detail",
+        "exploded-view",
+        "establishing-shot"
+      ]
+    },
+    {
+      "id": "parallax-2-5d",
+      "title": "Multi-Plane 2.5D Parallax Pan",
+      "description": "Pergeseran kamera horizontal/vertikal dengan kecepatan berbeda antar layer (Background 0.2x, Midground 0.55x, Foreground 1.0x, Lens 1.35x).",
+      "defaultParams": {
+        "startScale": 1.04,
+        "endScale": 1.16,
+        "panX": -64,
+        "panY": -28,
+        "shakeAmplitude": 0,
+        "shakeFrequency": 0,
+        "parallaxFactors": {
+          "background": 0.2,
+          "midground": 0.55,
+          "foreground": 1.0,
+          "lens": 1.35
+        }
+      },
+      "compatibleArchetypes": [
+        "establishing-shot",
+        "cutaway",
+        "timeline",
+        "kinetic-interlude"
+      ]
+    },
+    {
+      "id": "seismic-handheld",
+      "title": "Seismic / Handheld Camera Shake",
+      "description": "Push-in sinematik disertai osilasi getaran halus untuk adegan guncangan, tiupan sangkakala, atau klimaks.",
+      "defaultParams": {
+        "startScale": 1.02,
+        "endScale": 1.18,
+        "panX": 0,
+        "panY": -18,
+        "shakeAmplitude": 7,
+        "shakeFrequency": 0.22
+      },
+      "compatibleArchetypes": [
+        "kinetic-interlude",
+        "establishing-shot",
+        "close-up-detail",
+        "cutaway"
+      ]
+    }
+  ],
+  "objectMotionPresets": [
+    {
+      "id": "spring-pop",
+      "title": "Spring Pop with Overshoot",
+      "description": "Elemen muncul membal alami menggunakan fisika pegas (damping 14, stiffness 140, mass 0.8).",
+      "category": "entrance",
+      "defaultParams": {
+        "damping": 14,
+        "stiffness": 140,
+        "mass": 0.8,
+        "fromScale": 0.82,
+        "toScale": 1.0,
+        "fromTranslateY": 28
+      }
+    },
+    {
+      "id": "staggered-cascade",
+      "title": "Staggered Card Cascade",
+      "description": "Kartu, daftar bukti, atau bar grafik muncul berurutan dengan jeda 16 frame antar item.",
+      "category": "entrance",
+      "defaultParams": {
+        "staggerFrames": 16,
+        "durationFrames": 24,
+        "fromTranslateY": 32,
+        "damping": 180
+      }
+    },
+    {
+      "id": "puppet-sway",
+      "title": "Multi-Joint Cutout Puppet Sway",
+      "description": "Sendi kepala, lengan, dan langkah kaki berayun pada fase sinus berbeda agar karakter hidup dan tidak kaku.",
+      "category": "character-rig",
+      "defaultParams": {
+        "swaySpeed": 0.09,
+        "headAmplitudeDeg": 4.5,
+        "armAmplitudeDeg": 8.0,
+        "legAmplitudeDeg": 5.0,
+        "bobAmplitudePx": 3.5,
+        "breatheScale": 0.025
+      }
+    },
+    {
+      "id": "kinetic-whip",
+      "title": "Kinetic Whip-Slide",
+      "description": "Akselerasi cepat di awal dan pengereman presisi (bezier 0.16, 1, 0.3, 1) untuk teks hero dan callout.",
+      "category": "transition",
+      "defaultParams": {
+        "durationFrames": 22,
+        "fromTranslateX": -72,
+        "bezier": [0.16, 1.0, 0.3, 1.0]
+      }
+    },
+    {
+      "id": "pulse-ripple",
+      "title": "Periodic Shockwave & Glow Ripple",
+      "description": "Cincin gelombang konsentris yang memancar periodik dari titik fokus (tulang ekor, suara sandal, atau node aktif).",
+      "category": "emphasis",
+      "defaultParams": {
+        "periodFrames": 75,
+        "minRadius": 24,
+        "maxRadius": 130,
+        "maxOpacity": 0.78
+      }
+    }
+  ]
+}

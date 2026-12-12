@@ -1,0 +1,18 @@
+{
+  "name": "motion-video-production",
+  "description": "Modular motion video production plugin powered by official Remotion agent skills",
+  "version": "1.0.0",
+  "author": {
+    "name": "Randy Maulana"
+  },
+  "license": "MIT",
+  "keywords": [
+    "remotion",
+    "motion-graphics",
+    "video-production",
+    "storytelling",
+    "voiceover",
+    "animation",
+    "video-director"
+  ]
+}

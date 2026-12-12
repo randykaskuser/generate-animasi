@@ -1,0 +1,15 @@
+{
+  "id": "clean-motion-graphics",
+  "tokens": {
+    "color.background.primary": "#F5F8FC",
+    "color.background.secondary": "#E8EEF7",
+    "color.environment.ground": "#DCE5F0",
+    "color.environment.structure": "#C7D5E7",
+    "color.accent.primary": "#2563EB",
+    "color.accent.secondary": "#F97316",
+    "color.surface.panel": "#FFFFFF",
+    "color.text.primary": "#142033",
+    "color.text.secondary": "#53647B"
+  },
+  "notes": "Preset-specific semantic token overrides. Missing values resolve from style-library/default-tokens.json."
+}

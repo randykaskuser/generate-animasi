@@ -1,0 +1,180 @@
+{
+  "skill_name": "motion-video-production",
+  "evals": [
+    {
+      "id": 1,
+      "scenario": "New video from raw idea",
+      "prompt": "Saya mau buat video animasi pendek tentang kenapa laut warnanya biru.",
+      "expected_flow": [
+        "motion-director",
+        "motion-new-video",
+        "motion-brainstorming"
+      ],
+      "expected_checkpoint": "Stops at <HARD-GATE 1> with creative-brief.md"
+    },
+    {
+      "id": 2,
+      "scenario": "Existing script to production",
+      "prompt": "Saya sudah punya naskah untuk video 30 detik tentang inflasi. Langsung buat storyboard dan animasinya.",
+      "expected_flow": [
+        "motion-director",
+        "motion-style-direction",
+        "motion-storyboarding",
+        "motion-production-planning"
+      ],
+      "expected_checkpoint": "Skips brainstorming, resolves style direction before storyboarding and spec"
+    },
+    {
+      "id": 3,
+      "scenario": "Video without narration",
+      "prompt": "Buat animasi infografik siklus air tanpa suara/narasi, murni musik dan tipografi dinamis.",
+      "expected_flow": [
+        "motion-new-video",
+        "skips motion-voice-production",
+        "motion-production-planning"
+      ],
+      "expected_checkpoint": "Bypasses voice production, allocates visual hold frames directly"
+    },
+    {
+      "id": 4,
+      "scenario": "Revision to existing hook",
+      "prompt": "Hook di scene 1 terlalu membosankan. Ubah pertanyaannya jadi lebih mengejutkan.",
+      "expected_flow": [
+        "motion-revision",
+        "invalidates creative-brief hook and scene 1",
+        "preserves scenes 2-6"
+      ],
+      "expected_checkpoint": "Runs downstream revision only on Scene 1"
+    },
+    {
+      "id": 5,
+      "scenario": "Aspect ratio change",
+      "prompt": "Ubah format video ini dari 16:9 landscape ke 9:16 portrait untuk Instagram Reels.",
+      "expected_flow": [
+        "motion-revision",
+        "motion-storyboarding (re-layout)",
+        "motion-production-planning",
+        "motion-remotion-bridge"
+      ],
+      "expected_checkpoint": "Re-layouts composition, keeps script and audio intact"
+    },
+    {
+      "id": 6,
+      "scenario": "Render failure and recovery",
+      "prompt": "Render Remotion gagal karena syntax error di Scene3_Kondensasi.tsx.",
+      "expected_flow": [
+        "motion-remotion-bridge",
+        "motion-render-and-qa"
+      ],
+      "expected_checkpoint": "Isolates component error without rewriting script or storyboard"
+    },
+    {
+      "id": 7,
+      "scenario": "QA finding requiring implementation changes",
+      "prompt": "Hasil render teks di Scene 2 terpotong di tepi layar pada resolusi 1080p.",
+      "expected_flow": [
+        "motion-video-qa",
+        "logs defect in qa-report.md",
+        "hands back to motion-remotion-bridge"
+      ],
+      "expected_checkpoint": "Adjusts margin/safe zone in code and re-renders for QA"
+    },
+    {
+      "id": 8,
+      "scenario": "Technical explainer selects compatible preset and archetypes",
+      "prompt": "Buat video technical explainer tentang alur request dari client ke API dan database.",
+      "expected_flow": [
+        "motion-style-direction",
+        "select clean-motion-graphics",
+        "motion-storyboarding",
+        "select process-flow archetype",
+        "validate preset-archetype compatibility"
+      ],
+      "expected_checkpoint": "Style preset, scene archetype and renderer are recorded as separate decisions; SVG/HTML is selected without adding Three.js."
+    },
+    {
+      "id": 9,
+      "scenario": "Architectural cutaway explainer",
+      "prompt": "Buat video yang membedah struktur rumah dari atap sampai interior dan instalasi.",
+      "expected_flow": [
+        "motion-style-direction",
+        "select architectural-cutaway",
+        "motion-storyboarding",
+        "select cutaway and close-up-detail archetypes",
+        "motion-asset-production"
+      ],
+      "expected_checkpoint": "Uses SVG cutaway composition and asset contracts; does not assume Three.js is required."
+    },
+    {
+      "id": 10,
+      "scenario": "Reject unsupported archetype or renderer combination",
+      "prompt": "Gunakan preset minimal-line untuk membuat 3D exploded view memakai Three.js.",
+      "expected_flow": [
+        "motion-style-direction",
+        "read preset metadata",
+        "motion-storyboarding",
+        "validate archetype and renderer compatibility"
+      ],
+      "expected_checkpoint": "Rejects or requests a compatible preset/renderer; does not silently bypass compatibility constraints."
+    },
+    {
+      "id": 11,
+      "scenario": "Legacy faceless project compatibility",
+      "prompt": "Lanjutkan project lama yang hanya memiliki .motion/style-selection.yaml versi 1 dengan preset faceless-2d-cutout.",
+      "expected_flow": [
+        "motion-style-direction",
+        "resolve legacy preset ID",
+        "resolve tokens using existing defaults",
+        "motion-storyboarding"
+      ],
+      "expected_checkpoint": "Existing selection remains valid and missing optional tokens fall back to library defaults."
+    },
+    {
+      "id": 12,
+      "scenario": "Upload text for a finished video",
+      "prompt": "Videonya sudah jadi. Buatkan judul dan deskripsi Instagram serta caption TikTok.",
+      "expected_flow": [
+        "motion-director",
+        "motion-upload-copy"
+      ],
+      "expected_checkpoint": "Reads the no-ai-tells and platform-limits references before writing, records them on the Skill dipakai line, writes UPLOAD.md from the approved script, adds no new claims and publishes nothing."
+    },
+    {
+      "id": 13,
+      "scenario": "Captioned narration video",
+      "prompt": "Lanjutkan implementasi video dengan production-spec.json yang punya blok captions.",
+      "expected_flow": [
+        "motion-remotion-bridge",
+        "remotion-best-practices",
+        "remotion-markup",
+        "remotion-captions",
+        "motion-video-qa"
+      ],
+      "expected_checkpoint": "Invokes remotion-captions before writing code, uses NarrationCaptions from the motion kit, and records the skill audit in qa-report.md."
+    },
+    {
+      "id": 14,
+      "scenario": "New cliffhanger series",
+      "prompt": "Saya mau buat series video sejarah yang gantung, biar penonton penasaran nonton part selanjutnya. Tentang runtuhnya Majapahit.",
+      "expected_flow": [
+        "motion-director",
+        "motion-series",
+        "motion-brainstorming (once for the series)",
+        "motion-style-direction (shared style)"
+      ],
+      "expected_checkpoint": "Stops at <HARD-GATE S> with series.md and shared style files before episode 1"
+    },
+    {
+      "id": 15,
+      "scenario": "Next episode of an existing series",
+      "prompt": "Lanjut buat episode 4 series Majapahit.",
+      "expected_flow": [
+        "motion-director",
+        "motion-series",
+        "motion-new-video",
+        "inherits Gate 3 from the series bible"
+      ],
+      "expected_checkpoint": "Writes a short brief from the bible row and does not ask for style or characters again"
+    }
+  ]
+}

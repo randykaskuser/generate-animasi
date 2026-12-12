@@ -1,0 +1,28 @@
+{
+  "id": "faceless-2d-cutout",
+  "tokens": {
+    "color.background.primary": "#263F46",
+    "color.background.secondary": "#49636A",
+    "color.environment.ground": "#D6AE78",
+    "color.environment.structure": "#E8BE88",
+    "color.character.outline": "#292522",
+    "color.character.skin": "#E8D2B4",
+    "color.accent.primary": "#E8894B",
+    "color.accent.secondary": "#A8B7A1",
+    "color.surface.panel": "#20383D",
+    "color.text.primary": "#F7F0E5",
+    "color.text.secondary": "#D8D5C9",
+    "type.family.display": "Inter, system-ui, sans-serif",
+    "type.family.body": "Inter, system-ui, sans-serif",
+    "type.family.mono": "JetBrains Mono, monospace",
+    "stroke.width.character": 4.5,
+    "stroke.width.environment": 4,
+    "stroke.width.panel": 4,
+    "space.panel.padding": 24,
+    "space.panel.radius": 20,
+    "motion.easing.enter": "Easing.spring({ damping: 200 })",
+    "motion.easing.steady": "Easing.bezier(0.25, 0.1, 0.25, 1)",
+    "motion.transition.overlapFrames": 15
+  },
+  "notes": "Starter preset tokens for faceless-2d-cutout. Unspecified tokens fall back to style-library/default-tokens.json; override semantic tokens in .motion/style-selection.yaml."
+}

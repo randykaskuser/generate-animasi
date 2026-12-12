@@ -1,0 +1,19 @@
+{
+  "id": "process-flow",
+  "purpose": "Explain a sequence or causal process through connected steps.",
+  "requiredInputs": [
+    "steps"
+  ],
+  "optionalInputs": [
+    "directionAndConnections"
+  ],
+  "compositionRules": [
+    "Make direction and step order unambiguous.",
+    "Avoid crossing connectors where possible."
+  ],
+  "rendererCapabilities": [
+    "svg",
+    "html-css",
+    "canvas"
+  ]
+}

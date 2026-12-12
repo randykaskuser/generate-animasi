@@ -1,0 +1,15 @@
+{
+  "id": "minimal-line",
+  "tokens": {
+    "color.background.primary": "#F7F2E8",
+    "color.background.secondary": "#E9E0D2",
+    "color.environment.ground": "#D8D0C2",
+    "color.environment.structure": "#EEE7DC",
+    "color.accent.primary": "#D98B52",
+    "color.accent.secondary": "#81968B",
+    "color.surface.panel": "#FFFCF6",
+    "color.text.primary": "#242321",
+    "color.text.secondary": "#68645D"
+  },
+  "notes": "Preset-specific semantic token overrides. Missing values resolve from style-library/default-tokens.json."
+}
