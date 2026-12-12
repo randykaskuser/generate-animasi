@@ -5,7 +5,7 @@ import { channelLook, loadChannelLook } from "../scripts/channel-look.mjs";
 import { checkCameraPlan } from "../scripts/check-camera-plan.mjs";
 
 const { channels } = JSON.parse(fs.readFileSync(new URL("../style-library/channel-defaults.json", import.meta.url), "utf8"));
-const slug = "sejarah-nusantara";
+const slug = "the-architales";
 const sn = channels[slug];
 
 // A format with its own look (formatOverrides): no shipped channel uses one right now, so the merge rules are
@@ -40,7 +40,7 @@ test("a format override merges style key by key, replaces camera and sound, and 
   assert.ok(fs.existsSync(new URL(`../${look.components}`, import.meta.url)));
 });
 
-test("every sejarah-nusantara format, series formats and no format keep the channel's own look", () => {
+test("every the-architales format, series formats and no format keep the channel's own look", () => {
   for (const format of [...sn.formats.allowed, undefined]) {
     const look = channelLook(sn, format);
     assert.deepEqual(look.style, sn.style, `${format}: style`);
@@ -118,7 +118,7 @@ test("visual theme: base by default, a limited theme only for its formats, switc
   assert.equal(channelLook(switched, "cerita").style.overrides["color.background.primary"], "#F5EBE1");
 });
 
-test("sejarah-nusantara carries the cinema kit for every format", () => {
+test("the-architales carries the cinema kit for every format", () => {
   for (const format of [...sn.formats.allowed, undefined]) {
     const look = loadChannelLook(slug, format);
     assert.equal(look.components, "motion-kit/cinema/Cinema.tsx");
@@ -127,7 +127,7 @@ test("sejarah-nusantara carries the cinema kit for every format", () => {
   }
 });
 
-test("sejarah-nusantara carries its depth and texture kits for every format", () => {
+test("the-architales carries its depth and texture kits for every format", () => {
   for (const format of [...sn.formats.allowed, undefined]) {
     const look = loadChannelLook(slug, format);
     for (const kit of [look.depth.kit, look.texture.kit]) assert.ok(fs.existsSync(new URL(`../${kit}`, import.meta.url)), `${format}: ${kit}`);

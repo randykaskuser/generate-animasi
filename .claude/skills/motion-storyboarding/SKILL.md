@@ -30,7 +30,7 @@ Translates narrative scripts into scene-by-scene visual blueprints. Uses the app
 
 ## Depth Stage (all channels)
 
-The one place for the depth stack; `motion-style-direction` records it per set and points here. Reference: `output/sejarah-nusantara/benteng-buton`. A flat wall plus a floor turns every zoom into zooming a picture.
+The one place for the depth stack; `motion-style-direction` records it per set and points here. Reference: `output/the-architales/benteng-buton`. A flat wall plus a floor turns every zoom into zooming a picture.
 
 **Two depth scales, never mixed:**
 
@@ -47,7 +47,7 @@ The channel `depth` block in `channel-defaults.json` is the setting for the `k` 
 4. **`ambient`:** at least one thing that keeps moving (birds, sway, dust, flicker, blinking windows).
 5. **Fill 9:16:** the foreground plane holds the lower third. Check it against the caption band and the card zone at the closest and the widest framing.
 
-Channel tone wins: follow the channel's `camera` block (whip only between sets when `whipBetweenSets` is set, shakes only where the camera rule allows them) and a theme that asks for calm (`dongeng`) drops the whip and the shake. Far land and buildings match the period: no anachronisms (`channel-profiles/sejarah-nusantara.md`, Dilarang).
+Channel tone wins: follow the channel's `camera` block (whip only between sets when `whipBetweenSets` is set, shakes only where the camera rule allows them) and a theme that asks for calm (`dongeng`) drops the whip and the shake. Far land and buildings match the period: no anachronisms (`channel-profiles/the-architales.md`, Dilarang).
 
 **Texture (all channels, `texture` block):** per set, list the textured surfaces and their kit layers (wall, ground or floor, wood, cloth, plants), at least the channel's `texture.minSurfaces`. Mark what stays untextured: text, cards, badges, characters and faces.
 

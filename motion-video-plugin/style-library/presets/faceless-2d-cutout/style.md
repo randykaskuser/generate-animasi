@@ -47,6 +47,6 @@ Do not default to centered characters or a fixed title card. Choose framing per 
 ## Characters
 
 - **Ordinary people:** always drawn when they act in the story, with the faceless rig. A head is a plain circle. Never swap them for objects (a ledger, a bag, a sandal): the scene then feels empty.
-- **Real historical figures:** follow the channel profile. In `sejarah-nusantara` a ruler or national hero is never a caricature face; show them by clothing and a title card or `NameTag`.
+- **Real historical figures:** follow the channel profile. In `the-architales` a ruler or national hero is never a caricature face; show them by clothing and a title card or `NameTag`.
 - **Use a physical trait** (height, build, clothing, headwear) only when the script's source table records where it comes from. An infographic is not a source. Keep traits dignified, never a caricature.
 - Check wide shots for shapes that read as a face, such as two round hands side by side on a body. Use sleeves or move the hands.

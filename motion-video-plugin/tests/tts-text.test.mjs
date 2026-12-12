@@ -52,7 +52,7 @@ test("captions keep PHK: tags leave the caption text without a stray space", () 
   assert.equal(removePhoneticTags("ngumumin PHK [Phonetic: pe-ha-ka]."), "ngumumin PHK.");
   assert.equal(stripTags("[serious] ngumumin PHK [Phonetic: pe-ha-ka]. Dia tahu."), "ngumumin PHK. Dia tahu.");
   const md = "## 3a. Naskah Suara v3\n\nvoiceMode: solo\n\nNARATOR: [serious] Suatu hari Jumat, bosnya ngumumin PHK.\nNARATOR: [quietly] Dia tahu.\n";
-  const cfg = resolveVoice(channels["sejarah-nusantara"], { v3: true });
+  const cfg = resolveVoice(channels["the-architales"], { v3: true });
   const { requests, edge } = buildTtsRequests({ markdown: md, cfg, rules: ID });
   assert.equal(requests.length, 1);
   assert.equal(requests[0].input, "[serious] Suatu hari Jumat, bosnya ngumumin pe-ha-ka. [quietly] Dia tahu.");
@@ -111,7 +111,7 @@ test("guard: an all-caps word left in the final text refuses the request", async
 
 test("language: every channel is Indonesian; English text is untouched and the guard is off", () => {
   for (const [slug, channel] of Object.entries(channels)) assert.equal(channel.language, "id", slug);
-  assert.equal(channelLanguage("sejarah-nusantara", channels), "id");
+  assert.equal(channelLanguage("the-architales", channels), "id");
   assert.equal(channelLanguage("no-such-channel", channels), "id");
   assert.equal(channelLanguage("hidden", { hidden: { language: "en" } }), "en");
   const EN = pronunciationRules("", { language: "en" });
@@ -122,14 +122,14 @@ test("language: every channel is Indonesian; English text is untouched and the g
 
 test("CLI prints the TTS-ready text of a project, and fails on a bad acronym", () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "tts-text-"));
-  const project = path.join(root, "sejarah-nusantara", "contoh");
+  const project = path.join(root, "the-architales", "contoh");
   fs.mkdirSync(path.join(project, ".motion"), { recursive: true });
   fs.writeFileSync(path.join(project, ".motion", "script.md"), "## 3a. Naskah Suara v3\n\nvoiceMode: solo\n\nNARATOR: [serious] Bosnya ngumumin PHK.\n");
   // v3 is on for the channel, so section 3a is read with the v3 narrator.
   assert.equal(execFileSync("node", [TTS_TEXT, project], { encoding: "utf8" }).trim(), "[serious] Bosnya ngumumin pe-ha-ka.");
   const json = JSON.parse(execFileSync("node", [TTS_TEXT, project, "--json"], { encoding: "utf8" }));
   assert.equal(json.language, "id");
-  const { voice } = channels["sejarah-nusantara"];
+  const { voice } = channels["the-architales"];
   assert.equal(voice.v3.enabled, true);
   assert.equal(json.requests[0].voiceId, voice.voices.harry);
   fs.writeFileSync(path.join(project, ".motion", "script.md"), "## 3a. Naskah Suara v3\n\nvoiceMode: solo\n\nNARATOR: Pokoknya JANGAN.\n");

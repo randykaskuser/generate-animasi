@@ -11,7 +11,7 @@ const posixStubs = process.platform === "win32" ? "stubs are POSIX shell scripts
 
 const SCRIPT = fileURLToPath(new URL("../scripts/generate-omniroute-tts.mjs", import.meta.url));
 const { channels } = JSON.parse(fs.readFileSync(new URL("../style-library/channel-defaults.json", import.meta.url), "utf8"));
-const CHANNEL = "sejarah-nusantara";
+const CHANNEL = "the-architales";
 const VOICES = channels[CHANNEL].voice.voices;
 const hasFfmpeg = spawnSync("ffmpeg", ["-version"]).status === 0;
 

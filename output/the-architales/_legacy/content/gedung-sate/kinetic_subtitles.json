@@ -1,0 +1,376 @@
+{
+  "phrases": [
+    {
+      "text": "DI JANTUNG KOTA BANDUNG",
+      "startFrame": 3,
+      "endFrame": 40,
+      "emphasis": true
+    },
+    {
+      "text": "BERDIRI",
+      "startFrame": 49,
+      "endFrame": 61,
+      "emphasis": false
+    },
+    {
+      "text": "SEBUAH MAHAKARYA ARSITEKTUR TERMEGAH",
+      "startFrame": 61,
+      "endFrame": 115,
+      "emphasis": false
+    },
+    {
+      "text": "YANG MENJADI IKON KEBANGGAAN",
+      "startFrame": 115,
+      "endFrame": 151,
+      "emphasis": true
+    },
+    {
+      "text": "JAWA BARAT",
+      "startFrame": 151,
+      "endFrame": 173,
+      "emphasis": false
+    },
+    {
+      "text": "GEDUNG SATE",
+      "startFrame": 179,
+      "endFrame": 207,
+      "emphasis": true
+    },
+    {
+      "text": "DIBANGUN PADA TAHUN 1920",
+      "startFrame": 234,
+      "endFrame": 299,
+      "emphasis": true
+    },
+    {
+      "text": "DI ERA HINDIA BELANDA",
+      "startFrame": 299,
+      "endFrame": 333,
+      "emphasis": true
+    },
+    {
+      "text": "MAHAKARYA RANCANGAN ARSITEK IR",
+      "startFrame": 343,
+      "endFrame": 395,
+      "emphasis": false
+    },
+    {
+      "text": "J GERBER INI AWALNYA",
+      "startFrame": 395,
+      "endFrame": 434,
+      "emphasis": true
+    },
+    {
+      "text": "DIPERSIAPKAN SEBAGAI PUSAT PEMERINTAHAN",
+      "startFrame": 434,
+      "endFrame": 486,
+      "emphasis": false
+    },
+    {
+      "text": "KOLONIAL SAAT RENCANA PEMINDAHAN",
+      "startFrame": 486,
+      "endFrame": 532,
+      "emphasis": true
+    },
+    {
+      "text": "IBU KOTA DARI BATAVIA",
+      "startFrame": 532,
+      "endFrame": 566,
+      "emphasis": true
+    },
+    {
+      "text": "KE BANDUNG",
+      "startFrame": 566,
+      "endFrame": 587,
+      "emphasis": true
+    },
+    {
+      "text": "NAMUN YANG MEMBUATNYA BEGITU",
+      "startFrame": 613,
+      "endFrame": 651,
+      "emphasis": false
+    },
+    {
+      "text": "ISTIMEWA ADALAH KEJENIUSAN DESAINNYA",
+      "startFrame": 651,
+      "endFrame": 718,
+      "emphasis": false
+    },
+    {
+      "text": "GEDUNG SATE",
+      "startFrame": 745,
+      "endFrame": 764,
+      "emphasis": true
+    },
+    {
+      "text": "BUKAN SEKADAR BANGUNAN BERGAYA",
+      "startFrame": 764,
+      "endFrame": 804,
+      "emphasis": false
+    },
+    {
+      "text": "BARAT MELAINKAN PELEBURAN MAHAKARYA",
+      "startFrame": 804,
+      "endFrame": 869,
+      "emphasis": false
+    },
+    {
+      "text": "ANTARA KEMEGAHAN NEOKLASIK RENAISSANCE",
+      "startFrame": 869,
+      "endFrame": 923,
+      "emphasis": true
+    },
+    {
+      "text": "ITALIA DENGAN KEARIFAN LOKAL NUSANTARA",
+      "startFrame": 923,
+      "endFrame": 991,
+      "emphasis": true
+    },
+    {
+      "text": "FASAD SIMETRISNYA BERPADU DENGAN LENGKUNGAN",
+      "startFrame": 1017,
+      "endFrame": 1075,
+      "emphasis": false
+    },
+    {
+      "text": "MOOR SPANYOL",
+      "startFrame": 1075,
+      "endFrame": 1098,
+      "emphasis": true
+    },
+    {
+      "text": "SEMENTARA ATAP TUMPANG BERTINGKATNYA",
+      "startFrame": 1107,
+      "endFrame": 1153,
+      "emphasis": false
+    },
+    {
+      "text": "MENGADOPSI FILOSOFI PURA MERU",
+      "startFrame": 1153,
+      "endFrame": 1196,
+      "emphasis": true
+    },
+    {
+      "text": "DI BALI SERTA PUNCAK",
+      "startFrame": 1196,
+      "endFrame": 1227,
+      "emphasis": true
+    },
+    {
+      "text": "MENARA BERORNAMEN STUPA CANDI",
+      "startFrame": 1227,
+      "endFrame": 1271,
+      "emphasis": true
+    },
+    {
+      "text": "BOROBUDUR YANG SAKRAL",
+      "startFrame": 1271,
+      "endFrame": 1312,
+      "emphasis": true
+    },
+    {
+      "text": "DAYA TARIK PALING LEGENDARIS",
+      "startFrame": 1330,
+      "endFrame": 1369,
+      "emphasis": false
+    },
+    {
+      "text": "TENTU BERADA TEPAT DI PUNCAK",
+      "startFrame": 1369,
+      "endFrame": 1407,
+      "emphasis": false
+    },
+    {
+      "text": "MENARA UTAMANYA",
+      "startFrame": 1407,
+      "endFrame": 1438,
+      "emphasis": true
+    },
+    {
+      "text": "SEBUAH TIANG LOGAM DENGAN ENAM",
+      "startFrame": 1464,
+      "endFrame": 1506,
+      "emphasis": true
+    },
+    {
+      "text": "BULATAN ORNAMEN JAMBANGAN BUNGA",
+      "startFrame": 1506,
+      "endFrame": 1548,
+      "emphasis": true
+    },
+    {
+      "text": "MELATI YANG SEKILAS MENYERUPAI",
+      "startFrame": 1548,
+      "endFrame": 1591,
+      "emphasis": true
+    },
+    {
+      "text": "TUSUK SATE",
+      "startFrame": 1591,
+      "endFrame": 1616,
+      "emphasis": true
+    },
+    {
+      "text": "BUKAN SEKADAR HIASAN PUNCAK",
+      "startFrame": 1643,
+      "endFrame": 1690,
+      "emphasis": false
+    },
+    {
+      "text": "ENAM BULATAN INI DIPASANG",
+      "startFrame": 1699,
+      "endFrame": 1736,
+      "emphasis": true
+    },
+    {
+      "text": "SEBAGAI SIMBOL PENANDA SEJARAH",
+      "startFrame": 1736,
+      "endFrame": 1778,
+      "emphasis": false
+    },
+    {
+      "text": "DARI TOTAL BIAYA PEMBANGUNANNYA",
+      "startFrame": 1778,
+      "endFrame": 1822,
+      "emphasis": false
+    },
+    {
+      "text": "YANG MENELAN DANA FANTASTIS",
+      "startFrame": 1822,
+      "endFrame": 1866,
+      "emphasis": false
+    },
+    {
+      "text": "ENAM JUTA GULDEN",
+      "startFrame": 1873,
+      "endFrame": 1909,
+      "emphasis": true
+    },
+    {
+      "text": "PEMASANGANNYA DI ERA 1920",
+      "startFrame": 1935,
+      "endFrame": 2004,
+      "emphasis": true
+    },
+    {
+      "text": "MENUNTUT KEBERANIAN DAN PRESISI",
+      "startFrame": 2004,
+      "endFrame": 2046,
+      "emphasis": false
+    },
+    {
+      "text": "TINGGI DI ATAS KETINGGIAN",
+      "startFrame": 2046,
+      "endFrame": 2085,
+      "emphasis": false
+    },
+    {
+      "text": "ATAP SIRAP KAYU ULIN",
+      "startFrame": 2085,
+      "endFrame": 2116,
+      "emphasis": true
+    },
+    {
+      "text": "YANG SANGAT CURAM",
+      "startFrame": 2116,
+      "endFrame": 2145,
+      "emphasis": false
+    },
+    {
+      "text": "KEKUATAN SEJATI",
+      "startFrame": 2172,
+      "endFrame": 2196,
+      "emphasis": true
+    },
+    {
+      "text": "GEDUNG SATE TERTANAM PADA PONDASI",
+      "startFrame": 2196,
+      "endFrame": 2244,
+      "emphasis": true
+    },
+    {
+      "text": "BATU KALI RAKSASA YANG ELASTIS",
+      "startFrame": 2244,
+      "endFrame": 2288,
+      "emphasis": true
+    },
+    {
+      "text": "MENAHAN GEMPA TEKTONIK",
+      "startFrame": 2288,
+      "endFrame": 2324,
+      "emphasis": true
+    },
+    {
+      "text": "SERTA STRUKTUR KUDA-KUDA BALOK",
+      "startFrame": 2333,
+      "endFrame": 2374,
+      "emphasis": false
+    },
+    {
+      "text": "KAYU JATI SOLID YANG DIRAKIT",
+      "startFrame": 2374,
+      "endFrame": 2413,
+      "emphasis": true
+    },
+    {
+      "text": "DENGAN TEKNIK SAMBUNGAN PASAK",
+      "startFrame": 2413,
+      "endFrame": 2451,
+      "emphasis": true
+    },
+    {
+      "text": "KAYU TANPA PAKU LOGAM",
+      "startFrame": 2451,
+      "endFrame": 2494,
+      "emphasis": true
+    },
+    {
+      "text": "HINGGA ERA MODERN",
+      "startFrame": 2520,
+      "endFrame": 2550,
+      "emphasis": false
+    },
+    {
+      "text": "PEMUGARAN PELESTARIAN CAGAR BUDAYA",
+      "startFrame": 2557,
+      "endFrame": 2605,
+      "emphasis": true
+    },
+    {
+      "text": "TERUS DILAKUKAN DEMI MENJAGA",
+      "startFrame": 2605,
+      "endFrame": 2645,
+      "emphasis": false
+    },
+    {
+      "text": "KEASLIAN BATU ANDESIT DAN KEINDAHAN",
+      "startFrame": 2645,
+      "endFrame": 2698,
+      "emphasis": true
+    },
+    {
+      "text": "SERAT KAYU JATINYA",
+      "startFrame": 2698,
+      "endFrame": 2732,
+      "emphasis": true
+    },
+    {
+      "text": "MENJADIKAN",
+      "startFrame": 2741,
+      "endFrame": 2755,
+      "emphasis": false
+    },
+    {
+      "text": "GEDUNG SATE TETAP TEGAK",
+      "startFrame": 2755,
+      "endFrame": 2789,
+      "emphasis": true
+    },
+    {
+      "text": "ABADI MELINTASI ZAMAN",
+      "startFrame": 2789,
+      "endFrame": 2831,
+      "emphasis": false
+    }
+  ]
+}

@@ -8,11 +8,11 @@
   "rule": "Sama untuk semua channel. YouTube dan TikTok menurunkan video di atas sekitar -14 LUFS, tapi tidak menaikkan video yang lebih pelan."
  },
  "channels": {
-  "sejarah-nusantara": {
-   "name": "Sejarah Nusantara",
-   "handle": "@sejarahnusantara",
+  "the-architales": {
+   "name": "The Architales",
+   "handle": "@thearchitales",
    "language": "id",
-   "referenceVideo": "output/sejarah-nusantara/_look-reference",
+   "referenceVideo": "output/the-architales/_look-reference",
    "lookNote": "Look copied verbatim from Animation Video channel Akal dan Otak (Randy, 2026-12-12): brief, style, sound, camera, components, cinema, voice, depth, texture and staging rules. _look-reference is that channel's reference video (kopi-lalu-tidur), kept as the look and tempo reference only; its topic is not this channel's niche. Old TimeForge/Dedaun looks are measurements only (references/channel-profiles/).",
    "formula": {
     "id": "paradox-reveal",
@@ -28,9 +28,9 @@
      "series-tahap"
     ]
    },
-   "narration": "channel-profiles/sejarah-nusantara.md",
+   "narration": "channel-profiles/the-architales.md",
    "cover": {
-    "badge": "SEJARAH NUSANTARA"
+    "badge": "THE ARCHITALES"
    },
    "brief": {
     "motionPackage": "explorer-2-5d",
@@ -181,7 +181,7 @@
       }
      }
     },
-    "sfxGenerator": "output/sejarah-nusantara/_look-reference/scripts/generate-sfx.py"
+    "sfxGenerator": "output/the-architales/_look-reference/scripts/generate-sfx.py"
    },
    "camera": {
     "rule": "Gerak aktif dan eased, dengan bahasa kamera sinematik. Tiap beat mendapat framing baru, dengan zoom besar ke properti dan geser antar-tokoh: settle (overshoot halus) saat masuk ke reveal, whip saat pindah antar-tokoh, snap untuk punchline, roll (Dutch angle) untuk rasa nggak enak, drift genggam tipis di scene emosional, impact shake di aksi fisik besar.",
@@ -195,7 +195,7 @@
      "biggestPan": 310,
      "focusPulls": 0,
      "examples": "S02: zoom 1,08 ke 2,3 ke papan jarak. S05: geser 310 px antar-tokoh dalam 18 frame.",
-     "source": "output/sejarah-nusantara/_look-reference"
+     "source": "output/the-architales/_look-reference"
     },
     "maxAccentSpeed": 240,
     "maxZoomPercentPerFrame": 36,
@@ -231,6 +231,343 @@
    "humor": {
     "required": false,
     "rule": "Boleh satu baris ringan yang lahir dari reaksi wajar tokoh, tanpa mengejek tokoh, suku atau daerah nyata. Nada utama tetap serius untuk sejarah."
+   },
+   "voice": {
+    "rule": "v3.enabled switches Akal dan Otak to eleven_v3 with section 3a. Off = default (Brian, v2). In v3, one narrator mimics every character (solo) unless a character line is serious or emotional, or one character has three or more long lines (cast). Tempo is normalized to targetWpm on narrator lines.",
+    "default": {
+     "model": "eleven_multilingual_v2",
+     "narrator": "brian",
+     "speed": 1.15
+    },
+    "v3": {
+     "enabled": true,
+     "model": "eleven_v3",
+     "narrator": "harry",
+     "targetWpm": 160
+    },
+    "voices": {
+     "brian": "nPczCjzI2devNBz1zQrb",
+     "callum": "N2lVS1w4EtoT3dr4eOWO",
+     "eric": "cjVigY5qzO86Huf0OWal",
+     "harry": "SOYHLrjzK2X1ezoPC6cr",
+     "liam": "TX3LPaxmHKxFdv7VOQHJ",
+     "chris": "iP95p4xoKVk53GoZ742B",
+     "bill": "pqHfZKP75CvOlQylNhV4",
+     "laura": "FGY2WhTYpPnrIDTdsKH5",
+     "sarah": "EXAVITQu4vr4xnSDxMaL",
+     "jessica": "cgSgspJ2msm6clMCkdW9"
+    },
+    "postProcess": "casual-youtube-mic"
+   },
+   "depth": {
+    "rule": "Set dibangun dari 4-7 bidang kedalaman dengan bukaan sungguhan (jendela, pintu) supaya latar jauh terlihat. Kamera fisik: zoom = dolly, lens = dolly zoom. Gerak bernama sekitar 2 detik jatuh di beat: pull back membuka set, dolly zoom di titik sains atau punchline, crane, land dengan bloom. Bahasa kamera Cinema (snap, whip, settle, roll, drift, impact) tetap berlaku. Latar selalu hidup: debu di cahaya, lampu kedip, tirai, burung di luar jendela.",
+    "kit": "motion-kit/cinema/DepthStage.tsx",
+    "minPlanes": 4,
+    "maxPlanes": 7,
+    "requiredMoves": [
+     "pull-back",
+     "dolly-zoom",
+     "land"
+    ],
+    "moveSeconds": [
+     0.8,
+     3
+    ],
+    "minAmbientPerScene": 1,
+    "minMotivatedLights": 2,
+    "fillFrame": "Sepertiga bawah 9:16 tidak boleh lantai kosong: bidang foreground punya pita lantai dekat (tikar, rumput, karpet) dan benda, di luar pita caption dan zona kartu.",
+    "moves": [
+     "pull-back",
+     "push-in",
+     "dolly-zoom",
+     "crane",
+     "truck",
+     "land",
+     "whip"
+    ],
+    "reference": "Animation Video repo output/akal-dan-otak/langganan-terima-kasih (pilot cinema-pilot); no depth pilot in this channel yet."
+   },
+   "texture": {
+    "rule": "Set bertekstur seperti halaman buku cerita: dinding plaster, lantai patches+plaster, kabinet dan meja wood/woodV, tirai dan karpet fabric, tanaman Foliage, rumah di luar jendela stucco. Paper tooth halus ada di semua permukaan set. Hanya set: tokoh, wajah, chip, kartu, caption dan badge tidak pernah diberi tekstur.",
+    "kit": "motion-kit/cinema/Texture.tsx",
+    "paper": 0.4,
+    "line": 0.32,
+    "rough": false,
+    "minSurfaces": 3,
+    "requiredSurfaces": [
+     "wall",
+     "floor",
+     "wood",
+     "fabric"
+    ],
+    "layers": [
+     "plaster",
+     "stucco",
+     "sand",
+     "wood",
+     "woodV",
+     "bark",
+     "grass",
+     "grass2",
+     "patches",
+     "leaf",
+     "stone",
+     "fabric",
+     "ball",
+     "slab",
+     "under"
+    ],
+    "never": [
+     "caption",
+     "badge",
+     "card",
+     "text",
+     "face",
+     "character"
+    ],
+    "reference": "Animation Video repo output/akal-dan-otak/langganan-terima-kasih (LanggananTerimaKasihCinema); props {\"texture\": false} gives the before version"
+   },
+   "staging": {
+    "rule": "Dua cara panggung, dipilih per video di Gate 1: stage-2d (panggung datar lama: kamera geser/zoom di bidang art) atau pov-3d (kamera berdiri di dalam dunia 3D: dinding 3/4, tinggi kamera berubah, tokoh terlihat dari depan dan belakang). Agen merekomendasikan satu dengan alasan dari referensi dan ide video, lalu user memutuskan. Tidak ada default: pilih dari isi cerita, bukan kebiasaan. Run otomatis tanpa user (approve all, runner harian) memakai stage-2d. Spec mencatat 'staging'; tanpa field itu video dianggap stage-2d.",
+    "allowed": [
+     "stage-2d",
+     "pov-3d"
+    ],
+    "guide": "motion-video-plugin/skills/motion-brainstorming/references/staging.md",
+    "pov-3d": {
+     "kit": "motion-video-plugin/motion-kit/pov/",
+     "reference": "Animation Video repo output/akal-dan-otak/biarkan-waktu-menang (composition PovFull, src/pov/); no pov-3d pilot in this channel yet",
+     "maxDownPitch": 70,
+     "minCutHeight": 0.35,
+     "minCutTurn": 20,
+     "minCutDistanceRatio": 1.25,
+     "cast": "Person dari motion-kit/art/Kit.tsx lewat motion-kit/pov/person.tsx (figure, sitFor, hipAt, handAt)."
+    }
+   }
+  },
+  "negeri-dongeng": {
+   "name": "Negeri Dongeng",
+   "handle": "@negeridongeng",
+   "language": "id",
+   "referenceVideo": "output/the-architales/_look-reference",
+   "lookNote": "Look copied verbatim from Animation Video channel Akal dan Otak (Randy, 2026-12-12): brief, style, sound, camera, components, cinema, voice, depth, texture and staging rules. _look-reference is that channel's reference video (kopi-lalu-tidur), kept as the look and tempo reference only; its topic is not this channel's niche. Old Dedaun-style videos stay in output/negeri-dongeng/_legacy/; that look is not used for new videos.",
+   "formula": {
+    "id": "paradox-reveal",
+    "hookArchetype": "Absurd Action"
+   },
+   "formats": {
+    "default": "kisah-hidup",
+    "allowed": [
+     "kisah-hidup",
+     "cerita",
+     "kamu",
+     "series-gantung",
+     "series-tahap"
+    ]
+   },
+   "narration": "channel-profiles/negeri-dongeng.md",
+   "cover": {
+    "badge": "NEGERI DONGENG"
+   },
+   "brief": {
+    "motionPackage": "explorer-2-5d",
+    "cameraPresets": [
+     "slow-push-in",
+     "parallax-2-5d",
+     "focus-dive"
+    ],
+    "objectMotionPresets": [
+     "puppet-sway",
+     "spring-pop",
+     "pulse-ripple"
+    ]
+   },
+   "style": {
+    "preset": "faceless-2d-cutout",
+    "traits": {
+     "composition": "editorial-illustration",
+     "depth": "layered-2d",
+     "texture": "storybook-paper",
+     "typography": "rounded-caption",
+     "lighting": "midday-to-night-to-gold",
+     "motion": "cutout-puppet"
+    },
+    "overrides": {
+     "color.background.primary": "#4C9AA3",
+     "color.background.secondary": "#F3D29B",
+     "color.environment.ground": "#6F6B66",
+     "color.environment.structure": "#B5562F",
+     "color.accent.primary": "#F4B62F",
+     "color.accent.secondary": "#E67A3C",
+     "color.surface.panel": "#26343B",
+     "color.text.primary": "#FBF6EA",
+     "color.text.secondary": "#E2DDCD",
+     "type.family.display": "Nunito, system-ui, sans-serif",
+     "type.size.caption": 60,
+     "type.size.body": 30,
+     "space.safe.top": 220,
+     "space.safe.bottom": 320,
+     "space.safe.side": 40,
+     "motion.transition.overlapFrames": 20
+    },
+    "projectExtensions": {},
+    "lightStates": {
+     "warm": {},
+     "night": {
+      "color.background.primary": "#1D3157",
+      "color.background.secondary": "#4F6A96",
+      "color.environment.ground": "#34415A",
+      "color.environment.structure": "#3D4F72",
+      "color.accent.primary": "#FFD76A",
+      "color.accent.secondary": "#F09A63",
+      "color.surface.panel": "#18243C"
+     },
+     "gold": {
+      "color.background.primary": "#C8743A",
+      "color.background.secondary": "#FBCF7C",
+      "color.environment.ground": "#6E5A49",
+      "color.environment.structure": "#8E4B2A",
+      "color.accent.primary": "#FFDD8A",
+      "color.surface.panel": "#3A2A20"
+     }
+    }
+   },
+   "sound": {
+    "rule": "Musik bed rendah sintetis, naik di titik balik dan payoff. SFX di tiap aksi fisik.",
+    "music": {
+     "volume": 0.2
+    },
+    "secondsPerCue": 2,
+    "referenceCues": 33,
+    "referenceSeconds": 62,
+    "cueVolumes": {
+     "loop": {
+      "range": [
+       0.03,
+       0.11
+      ],
+      "examples": {
+       "snore": [
+        0.028,
+        0.028
+       ],
+       "engine": [
+        0.042,
+        0.042
+       ],
+       "snore-short": [
+        0.11,
+        0.11
+       ]
+      }
+     },
+     "movement": {
+      "range": [
+       0.13,
+       0.19
+      ],
+      "examples": {
+       "car-go": [
+        0.127,
+        0.127
+       ],
+       "whoosh": [
+        0.168,
+        0.168
+       ],
+       "alarm": [
+        0.176,
+        0.176
+       ],
+       "radio": [
+        0.193,
+        0.193
+       ]
+      }
+     },
+     "accent": {
+      "range": [
+       0.24,
+       0.36
+      ],
+      "examples": {
+       "pop": [
+        0.237,
+        0.237
+       ],
+       "sparkle": [
+        0.257,
+        0.257
+       ],
+       "seat": [
+        0.266,
+        0.266
+       ],
+       "cup-clink": [
+        0.285,
+        0.285
+       ],
+       "tap": [
+        0.324,
+        0.324
+       ],
+       "ding": [
+        0.355,
+        0.355
+       ]
+      }
+     }
+    },
+    "sfxGenerator": "output/the-architales/_look-reference/scripts/generate-sfx.py"
+   },
+   "camera": {
+    "rule": "Gerak aktif dan eased, dengan bahasa kamera sinematik. Tiap beat mendapat framing baru, dengan zoom besar ke properti dan geser antar-tokoh: settle (overshoot halus) saat masuk ke reveal, whip saat pindah antar-tokoh, snap untuk punchline, roll (Dutch angle) untuk rasa nggak enak, drift genggam tipis di scene emosional, impact shake di aksi fisik besar.",
+    "maxSecondsPerMove": 5,
+    "maxPanSpeed": 120,
+    "minBigMovePan": 250,
+    "minFocusPulls": 0,
+    "reference": {
+     "keys": 34,
+     "seconds": 63.2,
+     "biggestPan": 310,
+     "focusPulls": 0,
+     "examples": "S02: zoom 1,08 ke 2,3 ke papan jarak. S05: geser 310 px antar-tokoh dalam 18 frame.",
+     "source": "output/the-architales/_look-reference"
+    },
+    "maxAccentSpeed": 240,
+    "maxZoomPercentPerFrame": 36,
+    "maxStillSeconds": 6
+   },
+   "components": "motion-kit/cinema/Cinema.tsx",
+   "cinema": {
+    "rule": "Tiap scene punya lighting.mood. Cahaya punya sumber di dunia: jendela, pintu, lampu, layar hape, matahari (lights/rays di koordinat set). Mood ikut emosi naskah: night/cold untuk masalah, tension untuk spiral, aha di titik sains, gold/day untuk payoff. Light beat (flash, sweep, pulse) jatuh tepat di kata kunci.",
+    "moods": [
+     "day",
+     "night",
+     "gold",
+     "tension",
+     "aha",
+     "cold",
+     "dream"
+    ],
+    "eases": [
+     "glide",
+     "snap",
+     "whip",
+     "settle",
+     "linear",
+     "cut"
+    ],
+    "minMotivatedLights": 3,
+    "minLightBeats": 2,
+    "minEasedMoves": 3,
+    "maxRoll": 8,
+    "maxDrift": 10,
+    "reference": "Animation Video repo output/akal-dan-otak/kelamaan-di-rumah (demo 2026-12-02); no cinema pilot in this channel yet."
+   },
+   "humor": {
+    "required": false,
+    "rule": "Humor hangat dari reaksi wajar tokoh boleh, tanpa mengejek kelompok, profesi atau daerah."
    },
    "voice": {
     "rule": "v3.enabled switches Akal dan Otak to eleven_v3 with section 3a. Off = default (Brian, v2). In v3, one narrator mimics every character (solo) unless a character line is serious or emotional, or one character has three or more long lines (cast). Tempo is normalized to targetWpm on narrator lines.",

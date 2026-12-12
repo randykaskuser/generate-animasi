@@ -1,0 +1,1248 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "fps": 30,
+  "durationSeconds": 68.261,
+  "durationFrames": 2063,
+  "text": "Menjulang megah setinggi lima ratus delapan meter di pusat Kota Taipei, Taiwan, gedung seratus satu lantai ini tampak unik menyerupai ruas batang bambu raksasa karya arsitek kenamaan C.Y. Lee. Dibangun pada tahun 1999 hingga 2004, pencakar langit ini berdiri di kawasan yang paling sering dihantam gempa bumi dahsyat serta terjangan angin topan kencang dari Samudra Pasifik setiap tahunnya. Demi kekuatan fondasi vertikal, rangka bangunannya bertumpu pada delapan pilar kolom super atau megacolumns dari baja raksasa berisi beton berkekuatan tinggi, yang mengunci kestabilan menara hingga ratusan meter ke atas. Keajaiban utamanya bersembunyi di antara lantai delapan puluh tujuh hingga sembilan puluh dua, berupa bola baja berlapis emas seberat enam ratus enam puluh ton yang menggantung bebas. Saat topan atau gempa mengguncang gedung ke kanan, bandul raksasa tersebut langsung mengayun berlawanan arah ke kiri. Mekanisme penyerap hidroliknya mampu meredam goyangan gedung hingga empat puluh persen. Hingga kini, jaringan sensor seismik canggih dan pemantauan ketegangan kabel bandul bekerja nonstop memantau setiap getaran bumi, menjadikan Taipei 101 tetap berdiri kokoh melindungi ribuan penghuninya.",
+  "words": [
+    {
+      "text": "Menjulang",
+      "startSec": 0.115,
+      "endSec": 0.532,
+      "startFrame": 3,
+      "endFrame": 16
+    },
+    {
+      "text": "megah",
+      "startSec": 0.532,
+      "endSec": 0.727,
+      "startFrame": 16,
+      "endFrame": 22
+    },
+    {
+      "text": "setinggi",
+      "startSec": 0.727,
+      "endSec": 1.118,
+      "startFrame": 22,
+      "endFrame": 34
+    },
+    {
+      "text": "lima",
+      "startSec": 1.118,
+      "endSec": 1.3,
+      "startFrame": 34,
+      "endFrame": 39
+    },
+    {
+      "text": "ratus",
+      "startSec": 1.3,
+      "endSec": 1.547,
+      "startFrame": 39,
+      "endFrame": 46
+    },
+    {
+      "text": "delapan",
+      "startSec": 1.547,
+      "endSec": 1.847,
+      "startFrame": 46,
+      "endFrame": 55,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "meter",
+      "startSec": 1.847,
+      "endSec": 2.146,
+      "startFrame": 55,
+      "endFrame": 64
+    },
+    {
+      "text": "di",
+      "startSec": 2.146,
+      "endSec": 2.264,
+      "startFrame": 64,
+      "endFrame": 68
+    },
+    {
+      "text": "pusat",
+      "startSec": 2.264,
+      "endSec": 2.563,
+      "startFrame": 68,
+      "endFrame": 77
+    },
+    {
+      "text": "Kota",
+      "startSec": 2.563,
+      "endSec": 2.784,
+      "startFrame": 77,
+      "endFrame": 84
+    },
+    {
+      "text": "Taipei",
+      "startSec": 2.784,
+      "endSec": 3.396,
+      "startFrame": 84,
+      "endFrame": 102,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "Taiwan",
+      "startSec": 3.67,
+      "endSec": 4.321,
+      "startFrame": 110,
+      "endFrame": 130,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "gedung",
+      "startSec": 4.646,
+      "endSec": 4.946,
+      "startFrame": 139,
+      "endFrame": 148
+    },
+    {
+      "text": "seratus",
+      "startSec": 4.946,
+      "endSec": 5.258,
+      "startFrame": 148,
+      "endFrame": 158
+    },
+    {
+      "text": "satu",
+      "startSec": 5.258,
+      "endSec": 5.454,
+      "startFrame": 158,
+      "endFrame": 164
+    },
+    {
+      "text": "lantai",
+      "startSec": 5.454,
+      "endSec": 5.688,
+      "startFrame": 164,
+      "endFrame": 171
+    },
+    {
+      "text": "ini",
+      "startSec": 5.688,
+      "endSec": 5.974,
+      "startFrame": 171,
+      "endFrame": 179
+    },
+    {
+      "text": "tampak",
+      "startSec": 5.974,
+      "endSec": 6.261,
+      "startFrame": 179,
+      "endFrame": 188
+    },
+    {
+      "text": "unik",
+      "startSec": 6.261,
+      "endSec": 6.521,
+      "startFrame": 188,
+      "endFrame": 196
+    },
+    {
+      "text": "menyerupai",
+      "startSec": 6.521,
+      "endSec": 6.938,
+      "startFrame": 196,
+      "endFrame": 208
+    },
+    {
+      "text": "ruas",
+      "startSec": 6.938,
+      "endSec": 7.198,
+      "startFrame": 208,
+      "endFrame": 216
+    },
+    {
+      "text": "batang",
+      "startSec": 7.198,
+      "endSec": 7.498,
+      "startFrame": 216,
+      "endFrame": 225
+    },
+    {
+      "text": "bambu",
+      "startSec": 7.498,
+      "endSec": 7.771,
+      "startFrame": 225,
+      "endFrame": 233,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "raksasa",
+      "startSec": 7.771,
+      "endSec": 8.175,
+      "startFrame": 233,
+      "endFrame": 245
+    },
+    {
+      "text": "karya",
+      "startSec": 8.175,
+      "endSec": 8.475,
+      "startFrame": 245,
+      "endFrame": 254
+    },
+    {
+      "text": "arsitek",
+      "startSec": 8.475,
+      "endSec": 8.93,
+      "startFrame": 254,
+      "endFrame": 268
+    },
+    {
+      "text": "kenamaan",
+      "startSec": 8.93,
+      "endSec": 9.36,
+      "startFrame": 268,
+      "endFrame": 281
+    },
+    {
+      "text": "C.Y.",
+      "startSec": 9.36,
+      "endSec": 9.581,
+      "startFrame": 281,
+      "endFrame": 287
+    },
+    {
+      "text": "Lee",
+      "startSec": 9.581,
+      "endSec": 9.946,
+      "startFrame": 287,
+      "endFrame": 298,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "Dibangun",
+      "startSec": 10.833,
+      "endSec": 11.302,
+      "startFrame": 325,
+      "endFrame": 339
+    },
+    {
+      "text": "pada",
+      "startSec": 11.302,
+      "endSec": 11.484,
+      "startFrame": 339,
+      "endFrame": 345
+    },
+    {
+      "text": "tahun",
+      "startSec": 11.484,
+      "endSec": 11.732,
+      "startFrame": 345,
+      "endFrame": 352
+    },
+    {
+      "text": "1999 hingga 2004",
+      "startSec": 11.732,
+      "endSec": 14.31,
+      "startFrame": 352,
+      "endFrame": 429,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "pencakar",
+      "startSec": 14.635,
+      "endSec": 15.039,
+      "startFrame": 439,
+      "endFrame": 451
+    },
+    {
+      "text": "langit",
+      "startSec": 15.039,
+      "endSec": 15.286,
+      "startFrame": 451,
+      "endFrame": 459
+    },
+    {
+      "text": "ini",
+      "startSec": 15.286,
+      "endSec": 15.495,
+      "startFrame": 459,
+      "endFrame": 465
+    },
+    {
+      "text": "berdiri",
+      "startSec": 15.495,
+      "endSec": 15.859,
+      "startFrame": 465,
+      "endFrame": 476
+    },
+    {
+      "text": "di",
+      "startSec": 15.859,
+      "endSec": 15.951,
+      "startFrame": 476,
+      "endFrame": 479
+    },
+    {
+      "text": "kawasan",
+      "startSec": 15.951,
+      "endSec": 16.367,
+      "startFrame": 479,
+      "endFrame": 491
+    },
+    {
+      "text": "yang",
+      "startSec": 16.367,
+      "endSec": 16.523,
+      "startFrame": 491,
+      "endFrame": 496
+    },
+    {
+      "text": "paling",
+      "startSec": 16.523,
+      "endSec": 16.784,
+      "startFrame": 496,
+      "endFrame": 504
+    },
+    {
+      "text": "sering",
+      "startSec": 16.784,
+      "endSec": 17.057,
+      "startFrame": 504,
+      "endFrame": 512
+    },
+    {
+      "text": "dihantam",
+      "startSec": 17.057,
+      "endSec": 17.461,
+      "startFrame": 512,
+      "endFrame": 524
+    },
+    {
+      "text": "gempa",
+      "startSec": 17.461,
+      "endSec": 17.695,
+      "startFrame": 524,
+      "endFrame": 531,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "bumi",
+      "startSec": 17.695,
+      "endSec": 17.891,
+      "startFrame": 531,
+      "endFrame": 537
+    },
+    {
+      "text": "dahsyat",
+      "startSec": 17.891,
+      "endSec": 18.307,
+      "startFrame": 537,
+      "endFrame": 549
+    },
+    {
+      "text": "serta",
+      "startSec": 18.307,
+      "endSec": 18.555,
+      "startFrame": 549,
+      "endFrame": 557
+    },
+    {
+      "text": "terjangan",
+      "startSec": 18.555,
+      "endSec": 19.049,
+      "startFrame": 557,
+      "endFrame": 571
+    },
+    {
+      "text": "angin",
+      "startSec": 19.049,
+      "endSec": 19.31,
+      "startFrame": 571,
+      "endFrame": 579
+    },
+    {
+      "text": "topan",
+      "startSec": 19.31,
+      "endSec": 19.583,
+      "startFrame": 579,
+      "endFrame": 587,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "kencang",
+      "startSec": 19.583,
+      "endSec": 19.961,
+      "startFrame": 587,
+      "endFrame": 599
+    },
+    {
+      "text": "dari",
+      "startSec": 19.961,
+      "endSec": 20.117,
+      "startFrame": 599,
+      "endFrame": 604
+    },
+    {
+      "text": "Samudra",
+      "startSec": 20.117,
+      "endSec": 20.508,
+      "startFrame": 604,
+      "endFrame": 615
+    },
+    {
+      "text": "Pasifik",
+      "startSec": 20.508,
+      "endSec": 20.99,
+      "startFrame": 615,
+      "endFrame": 630
+    },
+    {
+      "text": "setiap",
+      "startSec": 20.99,
+      "endSec": 21.302,
+      "startFrame": 630,
+      "endFrame": 639
+    },
+    {
+      "text": "tahunnya",
+      "startSec": 21.302,
+      "endSec": 21.914,
+      "startFrame": 639,
+      "endFrame": 657
+    },
+    {
+      "text": "Demi",
+      "startSec": 22.799,
+      "endSec": 23.034,
+      "startFrame": 684,
+      "endFrame": 691
+    },
+    {
+      "text": "kekuatan",
+      "startSec": 23.034,
+      "endSec": 23.464,
+      "startFrame": 691,
+      "endFrame": 704
+    },
+    {
+      "text": "fondasi",
+      "startSec": 23.464,
+      "endSec": 23.815,
+      "startFrame": 704,
+      "endFrame": 714
+    },
+    {
+      "text": "vertikal",
+      "startSec": 23.815,
+      "endSec": 24.518,
+      "startFrame": 714,
+      "endFrame": 736
+    },
+    {
+      "text": "rangka",
+      "startSec": 24.818,
+      "endSec": 25.143,
+      "startFrame": 745,
+      "endFrame": 754
+    },
+    {
+      "text": "bangunannya",
+      "startSec": 25.143,
+      "endSec": 25.625,
+      "startFrame": 754,
+      "endFrame": 769
+    },
+    {
+      "text": "bertumpu",
+      "startSec": 25.625,
+      "endSec": 26.042,
+      "startFrame": 769,
+      "endFrame": 781
+    },
+    {
+      "text": "pada",
+      "startSec": 26.042,
+      "endSec": 26.237,
+      "startFrame": 781,
+      "endFrame": 787
+    },
+    {
+      "text": "delapan",
+      "startSec": 26.237,
+      "endSec": 26.562,
+      "startFrame": 787,
+      "endFrame": 797,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "pilar",
+      "startSec": 26.562,
+      "endSec": 26.81,
+      "startFrame": 797,
+      "endFrame": 804,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "kolom",
+      "startSec": 26.81,
+      "endSec": 27.044,
+      "startFrame": 804,
+      "endFrame": 811,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "super",
+      "startSec": 27.044,
+      "endSec": 27.37,
+      "startFrame": 811,
+      "endFrame": 821,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "atau",
+      "startSec": 27.37,
+      "endSec": 27.604,
+      "startFrame": 821,
+      "endFrame": 828
+    },
+    {
+      "text": "megacolumns",
+      "startSec": 27.604,
+      "endSec": 28.294,
+      "startFrame": 828,
+      "endFrame": 849,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "dari",
+      "startSec": 28.294,
+      "endSec": 28.464,
+      "startFrame": 849,
+      "endFrame": 854
+    },
+    {
+      "text": "baja",
+      "startSec": 28.464,
+      "endSec": 28.75,
+      "startFrame": 854,
+      "endFrame": 862
+    },
+    {
+      "text": "raksasa",
+      "startSec": 28.75,
+      "endSec": 29.193,
+      "startFrame": 862,
+      "endFrame": 876
+    },
+    {
+      "text": "berisi",
+      "startSec": 29.193,
+      "endSec": 29.466,
+      "startFrame": 876,
+      "endFrame": 884
+    },
+    {
+      "text": "beton",
+      "startSec": 29.466,
+      "endSec": 29.766,
+      "startFrame": 884,
+      "endFrame": 893,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "berkekuatan",
+      "startSec": 29.766,
+      "endSec": 30.273,
+      "startFrame": 893,
+      "endFrame": 908
+    },
+    {
+      "text": "tinggi",
+      "startSec": 30.273,
+      "endSec": 30.807,
+      "startFrame": 908,
+      "endFrame": 924
+    },
+    {
+      "text": "yang",
+      "startSec": 31.12,
+      "endSec": 31.302,
+      "startFrame": 934,
+      "endFrame": 939
+    },
+    {
+      "text": "mengunci",
+      "startSec": 31.302,
+      "endSec": 31.654,
+      "startFrame": 939,
+      "endFrame": 950
+    },
+    {
+      "text": "kestabilan",
+      "startSec": 31.654,
+      "endSec": 32.135,
+      "startFrame": 950,
+      "endFrame": 964
+    },
+    {
+      "text": "menara",
+      "startSec": 32.135,
+      "endSec": 32.474,
+      "startFrame": 964,
+      "endFrame": 974
+    },
+    {
+      "text": "hingga",
+      "startSec": 32.474,
+      "endSec": 32.812,
+      "startFrame": 974,
+      "endFrame": 984
+    },
+    {
+      "text": "ratusan",
+      "startSec": 32.812,
+      "endSec": 33.216,
+      "startFrame": 984,
+      "endFrame": 996
+    },
+    {
+      "text": "meter",
+      "startSec": 33.216,
+      "endSec": 33.49,
+      "startFrame": 996,
+      "endFrame": 1005
+    },
+    {
+      "text": "ke",
+      "startSec": 33.49,
+      "endSec": 33.555,
+      "startFrame": 1005,
+      "endFrame": 1007
+    },
+    {
+      "text": "atas",
+      "startSec": 33.555,
+      "endSec": 34.128,
+      "startFrame": 1007,
+      "endFrame": 1024
+    },
+    {
+      "text": "Keajaiban",
+      "startSec": 35.013,
+      "endSec": 35.534,
+      "startFrame": 1050,
+      "endFrame": 1066
+    },
+    {
+      "text": "utamanya",
+      "startSec": 35.534,
+      "endSec": 36.016,
+      "startFrame": 1066,
+      "endFrame": 1080
+    },
+    {
+      "text": "bersembunyi",
+      "startSec": 36.016,
+      "endSec": 36.576,
+      "startFrame": 1080,
+      "endFrame": 1097
+    },
+    {
+      "text": "di",
+      "startSec": 36.576,
+      "endSec": 36.654,
+      "startFrame": 1097,
+      "endFrame": 1100
+    },
+    {
+      "text": "antara",
+      "startSec": 36.654,
+      "endSec": 36.914,
+      "startFrame": 1100,
+      "endFrame": 1107
+    },
+    {
+      "text": "lantai",
+      "startSec": 36.914,
+      "endSec": 37.266,
+      "startFrame": 1107,
+      "endFrame": 1118
+    },
+    {
+      "text": "delapan",
+      "startSec": 37.266,
+      "endSec": 37.604,
+      "startFrame": 1118,
+      "endFrame": 1128,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "puluh",
+      "startSec": 37.604,
+      "endSec": 37.799,
+      "startFrame": 1128,
+      "endFrame": 1134,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "tujuh",
+      "startSec": 37.8,
+      "endSec": 38.151,
+      "startFrame": 1134,
+      "endFrame": 1145
+    },
+    {
+      "text": "hingga",
+      "startSec": 38.151,
+      "endSec": 38.411,
+      "startFrame": 1145,
+      "endFrame": 1152
+    },
+    {
+      "text": "sembilan",
+      "startSec": 38.411,
+      "endSec": 38.724,
+      "startFrame": 1152,
+      "endFrame": 1162
+    },
+    {
+      "text": "puluh",
+      "startSec": 38.724,
+      "endSec": 38.919,
+      "startFrame": 1162,
+      "endFrame": 1168,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "dua",
+      "startSec": 38.919,
+      "endSec": 39.388,
+      "startFrame": 1168,
+      "endFrame": 1182
+    },
+    {
+      "text": "berupa",
+      "startSec": 39.701,
+      "endSec": 40.013,
+      "startFrame": 1191,
+      "endFrame": 1200
+    },
+    {
+      "text": "bola",
+      "startSec": 40.013,
+      "endSec": 40.208,
+      "startFrame": 1200,
+      "endFrame": 1206
+    },
+    {
+      "text": "baja",
+      "startSec": 40.208,
+      "endSec": 40.534,
+      "startFrame": 1206,
+      "endFrame": 1216
+    },
+    {
+      "text": "berlapis",
+      "startSec": 40.534,
+      "endSec": 40.911,
+      "startFrame": 1216,
+      "endFrame": 1227
+    },
+    {
+      "text": "emas",
+      "startSec": 40.911,
+      "endSec": 41.211,
+      "startFrame": 1227,
+      "endFrame": 1236,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "seberat",
+      "startSec": 41.211,
+      "endSec": 41.51,
+      "startFrame": 1236,
+      "endFrame": 1245
+    },
+    {
+      "text": "enam",
+      "startSec": 41.51,
+      "endSec": 41.719,
+      "startFrame": 1245,
+      "endFrame": 1252
+    },
+    {
+      "text": "ratus",
+      "startSec": 41.719,
+      "endSec": 41.979,
+      "startFrame": 1252,
+      "endFrame": 1259
+    },
+    {
+      "text": "enam",
+      "startSec": 41.979,
+      "endSec": 42.174,
+      "startFrame": 1259,
+      "endFrame": 1265
+    },
+    {
+      "text": "puluh",
+      "startSec": 42.175,
+      "endSec": 42.383,
+      "startFrame": 1265,
+      "endFrame": 1271,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "ton",
+      "startSec": 42.383,
+      "endSec": 42.617,
+      "startFrame": 1271,
+      "endFrame": 1279,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "yang",
+      "startSec": 42.617,
+      "endSec": 42.76,
+      "startFrame": 1279,
+      "endFrame": 1283
+    },
+    {
+      "text": "menggantung",
+      "startSec": 42.76,
+      "endSec": 43.19,
+      "startFrame": 1283,
+      "endFrame": 1296
+    },
+    {
+      "text": "bebas",
+      "startSec": 43.19,
+      "endSec": 43.776,
+      "startFrame": 1296,
+      "endFrame": 1313
+    },
+    {
+      "text": "Saat",
+      "startSec": 44.661,
+      "endSec": 44.948,
+      "startFrame": 1340,
+      "endFrame": 1348
+    },
+    {
+      "text": "topan",
+      "startSec": 44.948,
+      "endSec": 45.286,
+      "startFrame": 1348,
+      "endFrame": 1359,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "atau",
+      "startSec": 45.286,
+      "endSec": 45.469,
+      "startFrame": 1359,
+      "endFrame": 1364
+    },
+    {
+      "text": "gempa",
+      "startSec": 45.469,
+      "endSec": 45.729,
+      "startFrame": 1364,
+      "endFrame": 1372,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "mengguncang",
+      "startSec": 45.729,
+      "endSec": 46.185,
+      "startFrame": 1372,
+      "endFrame": 1386
+    },
+    {
+      "text": "gedung",
+      "startSec": 46.185,
+      "endSec": 46.406,
+      "startFrame": 1386,
+      "endFrame": 1392
+    },
+    {
+      "text": "ke",
+      "startSec": 46.406,
+      "endSec": 46.471,
+      "startFrame": 1392,
+      "endFrame": 1394
+    },
+    {
+      "text": "kanan",
+      "startSec": 46.471,
+      "endSec": 47.005,
+      "startFrame": 1394,
+      "endFrame": 1410
+    },
+    {
+      "text": "bandul",
+      "startSec": 47.331,
+      "endSec": 47.695,
+      "startFrame": 1420,
+      "endFrame": 1431,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "raksasa",
+      "startSec": 47.695,
+      "endSec": 48.073,
+      "startFrame": 1431,
+      "endFrame": 1442
+    },
+    {
+      "text": "tersebut",
+      "startSec": 48.073,
+      "endSec": 48.529,
+      "startFrame": 1442,
+      "endFrame": 1456
+    },
+    {
+      "text": "langsung",
+      "startSec": 48.529,
+      "endSec": 48.867,
+      "startFrame": 1456,
+      "endFrame": 1466
+    },
+    {
+      "text": "mengayun",
+      "startSec": 48.867,
+      "endSec": 49.258,
+      "startFrame": 1466,
+      "endFrame": 1478
+    },
+    {
+      "text": "berlawanan",
+      "startSec": 49.258,
+      "endSec": 49.714,
+      "startFrame": 1478,
+      "endFrame": 1491,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "arah",
+      "startSec": 49.714,
+      "endSec": 49.935,
+      "startFrame": 1491,
+      "endFrame": 1498
+    },
+    {
+      "text": "ke",
+      "startSec": 49.935,
+      "endSec": 50.026,
+      "startFrame": 1498,
+      "endFrame": 1501
+    },
+    {
+      "text": "kiri",
+      "startSec": 50.026,
+      "endSec": 50.495,
+      "startFrame": 1501,
+      "endFrame": 1515
+    },
+    {
+      "text": "Mekanisme",
+      "startSec": 51.366,
+      "endSec": 51.939,
+      "startFrame": 1541,
+      "endFrame": 1558
+    },
+    {
+      "text": "penyerap",
+      "startSec": 51.939,
+      "endSec": 52.265,
+      "startFrame": 1558,
+      "endFrame": 1568
+    },
+    {
+      "text": "hidroliknya",
+      "startSec": 52.265,
+      "endSec": 52.916,
+      "startFrame": 1568,
+      "endFrame": 1587,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "mampu",
+      "startSec": 52.916,
+      "endSec": 53.241,
+      "startFrame": 1587,
+      "endFrame": 1597
+    },
+    {
+      "text": "meredam",
+      "startSec": 53.241,
+      "endSec": 53.593,
+      "startFrame": 1597,
+      "endFrame": 1608,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "goyangan",
+      "startSec": 53.593,
+      "endSec": 53.957,
+      "startFrame": 1608,
+      "endFrame": 1619
+    },
+    {
+      "text": "gedung",
+      "startSec": 53.957,
+      "endSec": 54.322,
+      "startFrame": 1619,
+      "endFrame": 1630
+    },
+    {
+      "text": "hingga",
+      "startSec": 54.322,
+      "endSec": 54.66,
+      "startFrame": 1630,
+      "endFrame": 1640
+    },
+    {
+      "text": "empat",
+      "startSec": 54.66,
+      "endSec": 54.934,
+      "startFrame": 1640,
+      "endFrame": 1648,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "puluh",
+      "startSec": 54.934,
+      "endSec": 55.116,
+      "startFrame": 1648,
+      "endFrame": 1653,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "persen",
+      "startSec": 55.116,
+      "endSec": 55.689,
+      "startFrame": 1653,
+      "endFrame": 1671,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "Hingga",
+      "startSec": 56.576,
+      "endSec": 56.849,
+      "startFrame": 1697,
+      "endFrame": 1705
+    },
+    {
+      "text": "kini",
+      "startSec": 56.849,
+      "endSec": 57.344,
+      "startFrame": 1705,
+      "endFrame": 1720
+    },
+    {
+      "text": "jaringan",
+      "startSec": 57.643,
+      "endSec": 58.06,
+      "startFrame": 1729,
+      "endFrame": 1742
+    },
+    {
+      "text": "sensor",
+      "startSec": 58.06,
+      "endSec": 58.424,
+      "startFrame": 1742,
+      "endFrame": 1753,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "seismik",
+      "startSec": 58.425,
+      "endSec": 58.815,
+      "startFrame": 1753,
+      "endFrame": 1764,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "canggih",
+      "startSec": 58.815,
+      "endSec": 59.193,
+      "startFrame": 1764,
+      "endFrame": 1776
+    },
+    {
+      "text": "dan",
+      "startSec": 59.193,
+      "endSec": 59.362,
+      "startFrame": 1776,
+      "endFrame": 1781
+    },
+    {
+      "text": "pemantauan",
+      "startSec": 59.362,
+      "endSec": 59.844,
+      "startFrame": 1781,
+      "endFrame": 1795
+    },
+    {
+      "text": "ketegangan",
+      "startSec": 59.844,
+      "endSec": 60.273,
+      "startFrame": 1795,
+      "endFrame": 1808
+    },
+    {
+      "text": "kabel",
+      "startSec": 60.273,
+      "endSec": 60.547,
+      "startFrame": 1808,
+      "endFrame": 1816
+    },
+    {
+      "text": "bandul",
+      "startSec": 60.547,
+      "endSec": 60.911,
+      "startFrame": 1816,
+      "endFrame": 1827,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "bekerja",
+      "startSec": 60.911,
+      "endSec": 61.302,
+      "startFrame": 1827,
+      "endFrame": 1839
+    },
+    {
+      "text": "nonstop",
+      "startSec": 61.302,
+      "endSec": 61.745,
+      "startFrame": 1839,
+      "endFrame": 1852
+    },
+    {
+      "text": "memantau",
+      "startSec": 61.745,
+      "endSec": 62.135,
+      "startFrame": 1852,
+      "endFrame": 1864
+    },
+    {
+      "text": "setiap",
+      "startSec": 62.135,
+      "endSec": 62.474,
+      "startFrame": 1864,
+      "endFrame": 1874
+    },
+    {
+      "text": "getaran",
+      "startSec": 62.474,
+      "endSec": 62.812,
+      "startFrame": 1874,
+      "endFrame": 1884
+    },
+    {
+      "text": "bumi",
+      "startSec": 62.812,
+      "endSec": 63.268,
+      "startFrame": 1884,
+      "endFrame": 1898
+    },
+    {
+      "text": "menjadikan",
+      "startSec": 63.607,
+      "endSec": 64.102,
+      "startFrame": 1908,
+      "endFrame": 1923
+    },
+    {
+      "text": "Taipei",
+      "startSec": 64.102,
+      "endSec": 64.453,
+      "startFrame": 1923,
+      "endFrame": 1934,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "101",
+      "startSec": 64.453,
+      "endSec": 65.078,
+      "startFrame": 1934,
+      "endFrame": 1952,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "tetap",
+      "startSec": 65.078,
+      "endSec": 65.339,
+      "startFrame": 1952,
+      "endFrame": 1960
+    },
+    {
+      "text": "berdiri",
+      "startSec": 65.339,
+      "endSec": 65.664,
+      "startFrame": 1960,
+      "endFrame": 1970
+    },
+    {
+      "text": "kokoh",
+      "startSec": 65.664,
+      "endSec": 65.99,
+      "startFrame": 1970,
+      "endFrame": 1980,
+      "emphasis": true,
+      "color": "#facc15"
+    },
+    {
+      "text": "melindungi",
+      "startSec": 65.99,
+      "endSec": 66.406,
+      "startFrame": 1980,
+      "endFrame": 1992
+    },
+    {
+      "text": "ribuan",
+      "startSec": 66.406,
+      "endSec": 66.745,
+      "startFrame": 1992,
+      "endFrame": 2002
+    },
+    {
+      "text": "penghuninya",
+      "startSec": 66.745,
+      "endSec": 67.461,
+      "startFrame": 2002,
+      "endFrame": 2024
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+[
+  {
+    "text": "SIAP",
+    "startFrame": 3,
+    "endFrame": 23,
+    "emphasis": false
+  },
+  {
+    "text": "KALI INI KITA",
+    "startFrame": 29,
+    "endFrame": 48,
+    "emphasis": false
+  },
+  {
+    "text": "BEDAH",
+    "startFrame": 48,
+    "endFrame": 55,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN MAHAKAM",
+    "startFrame": 55,
+    "endFrame": 78,
+    "emphasis": true
+  },
+  {
+    "text": "DI SAMARINDA",
+    "startFrame": 78,
+    "endFrame": 105,
+    "emphasis": true
+  },
+  {
+    "text": "GIMANA CARANYA",
+    "startFrame": 127,
+    "endFrame": 150,
+    "emphasis": false
+  },
+  {
+    "text": "PARA INSINYUR TAHUN",
+    "startFrame": 150,
+    "endFrame": 176,
+    "emphasis": false
+  },
+  {
+    "text": "DELAPAN PULUHAN MEMBANGUN",
+    "startFrame": 176,
+    "endFrame": 207,
+    "emphasis": true
+  },
+  {
+    "text": "JEMBATAN PERTAMA",
+    "startFrame": 207,
+    "endFrame": 230,
+    "emphasis": false
+  },
+  {
+    "text": "YANG MEMBELAH SALAH",
+    "startFrame": 230,
+    "endFrame": 249,
+    "emphasis": false
+  },
+  {
+    "text": "SATU SUNGAI TERDALAM",
+    "startFrame": 249,
+    "endFrame": 277,
+    "emphasis": true
+  },
+  {
+    "text": "DAN TERLEBAR",
+    "startFrame": 277,
+    "endFrame": 294,
+    "emphasis": true
+  },
+  {
+    "text": "DI INDONESIA",
+    "startFrame": 294,
+    "endFrame": 322,
+    "emphasis": true
+  },
+  {
+    "text": "SEBELUM",
+    "startFrame": 344,
+    "endFrame": 355,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN INI BERDIRI",
+    "startFrame": 355,
+    "endFrame": 391,
+    "emphasis": false
+  },
+  {
+    "text": "SUNGAI MAHAKAM",
+    "startFrame": 396,
+    "endFrame": 417,
+    "emphasis": true
+  },
+  {
+    "text": "YANG LEBARNYA MENCAPAI",
+    "startFrame": 417,
+    "endFrame": 442,
+    "emphasis": false
+  },
+  {
+    "text": "RATUSAN METER JADI",
+    "startFrame": 442,
+    "endFrame": 469,
+    "emphasis": true
+  },
+  {
+    "text": "PEMISAH UTAMA ANTARA",
+    "startFrame": 469,
+    "endFrame": 501,
+    "emphasis": false
+  },
+  {
+    "text": "KAWASAN SAMARINDA KOTA",
+    "startFrame": 501,
+    "endFrame": 537,
+    "emphasis": true
+  },
+  {
+    "text": "DAN SAMARINDA SEBERANG",
+    "startFrame": 537,
+    "endFrame": 576,
+    "emphasis": true
+  },
+  {
+    "text": "WARGA",
+    "startFrame": 598,
+    "endFrame": 609,
+    "emphasis": false
+  },
+  {
+    "text": "DAN ANGKUTAN BARANG",
+    "startFrame": 609,
+    "endFrame": 632,
+    "emphasis": true
+  },
+  {
+    "text": "HARUS BERGANTUNG PENUH",
+    "startFrame": 632,
+    "endFrame": 660,
+    "emphasis": true
+  },
+  {
+    "text": "PADA KAPAL FERI",
+    "startFrame": 660,
+    "endFrame": 681,
+    "emphasis": true
+  },
+  {
+    "text": "DAN PERAHU PENYEBERANGAN",
+    "startFrame": 681,
+    "endFrame": 719,
+    "emphasis": true
+  },
+  {
+    "text": "YANG SERING",
+    "startFrame": 725,
+    "endFrame": 737,
+    "emphasis": false
+  },
+  {
+    "text": "KALI ANTRE PANJANG",
+    "startFrame": 737,
+    "endFrame": 763,
+    "emphasis": false
+  },
+  {
+    "text": "DAN TERHAMBAT SAAT",
+    "startFrame": 763,
+    "endFrame": 787,
+    "emphasis": false
+  },
+  {
+    "text": "ARUS SUNGAI SEDANG",
+    "startFrame": 787,
+    "endFrame": 810,
+    "emphasis": true
+  },
+  {
+    "text": "DERAS",
+    "startFrame": 810,
+    "endFrame": 828,
+    "emphasis": true
+  },
+  {
+    "text": "PROYEK AMBISIUS INI AKHIRNYA",
+    "startFrame": 850,
+    "endFrame": 894,
+    "emphasis": false
+  },
+  {
+    "text": "MULAI DIBANGUN PADA TAHUN",
+    "startFrame": 894,
+    "endFrame": 929,
+    "emphasis": false
+  },
+  {
+    "text": "1982",
+    "startFrame": 929,
+    "endFrame": 987,
+    "emphasis": true
+  },
+  {
+    "text": "TANTANGAN TERBESARNYA ADA",
+    "startFrame": 1010,
+    "endFrame": 1046,
+    "emphasis": false
+  },
+  {
+    "text": "DI BAWAH AIR",
+    "startFrame": 1046,
+    "endFrame": 1073,
+    "emphasis": false
+  },
+  {
+    "text": "SUNGAI MAHAKAM PUNYA",
+    "startFrame": 1078,
+    "endFrame": 1108,
+    "emphasis": true
+  },
+  {
+    "text": "KEDALAMAN EKSTREM",
+    "startFrame": 1108,
+    "endFrame": 1132,
+    "emphasis": false
+  },
+  {
+    "text": "DAN ARUS DERAS",
+    "startFrame": 1132,
+    "endFrame": 1163,
+    "emphasis": true
+  },
+  {
+    "text": "PARA INSINYUR HARUS",
+    "startFrame": 1185,
+    "endFrame": 1212,
+    "emphasis": true
+  },
+  {
+    "text": "MENANAM TIANG PANCANG",
+    "startFrame": 1212,
+    "endFrame": 1239,
+    "emphasis": true
+  },
+  {
+    "text": "BAJA",
+    "startFrame": 1239,
+    "endFrame": 1251,
+    "emphasis": true
+  },
+  {
+    "text": "DAN PILAR BETON",
+    "startFrame": 1251,
+    "endFrame": 1271,
+    "emphasis": true
+  },
+  {
+    "text": "RAKSASA JAUH MENEMBUS",
+    "startFrame": 1271,
+    "endFrame": 1306,
+    "emphasis": false
+  },
+  {
+    "text": "DASAR SUNGAI BERLUMPUR",
+    "startFrame": 1306,
+    "endFrame": 1348,
+    "emphasis": true
+  },
+  {
+    "text": "SEMENTARA",
+    "startFrame": 1371,
+    "endFrame": 1383,
+    "emphasis": false
+  },
+  {
+    "text": "UNTUK BENTANG TENGAHNYA",
+    "startFrame": 1383,
+    "endFrame": 1418,
+    "emphasis": false
+  },
+  {
+    "text": "DIGUNAKAN STRUKTUR RANGKA",
+    "startFrame": 1423,
+    "endFrame": 1454,
+    "emphasis": true
+  },
+  {
+    "text": "BAJA MELENGKUNG SEPANJANG",
+    "startFrame": 1454,
+    "endFrame": 1488,
+    "emphasis": true
+  },
+  {
+    "text": "400 METER",
+    "startFrame": 1488,
+    "endFrame": 1511,
+    "emphasis": true
+  },
+  {
+    "text": "AGAR TETAP RINGAN",
+    "startFrame": 1511,
+    "endFrame": 1534,
+    "emphasis": false
+  },
+  {
+    "text": "NAMUN KOKOH",
+    "startFrame": 1534,
+    "endFrame": 1559,
+    "emphasis": false
+  },
+  {
+    "text": "SEKALIGUS MEMBERI RUANG",
+    "startFrame": 1564,
+    "endFrame": 1593,
+    "emphasis": false
+  },
+  {
+    "text": "TINGGI",
+    "startFrame": 1593,
+    "endFrame": 1602,
+    "emphasis": false
+  },
+  {
+    "text": "DI BAWAHNYA",
+    "startFrame": 1602,
+    "endFrame": 1617,
+    "emphasis": false
+  },
+  {
+    "text": "SUPAYA KAPAL TONGKANG",
+    "startFrame": 1617,
+    "endFrame": 1645,
+    "emphasis": true
+  },
+  {
+    "text": "BATU BARA RAKSASA",
+    "startFrame": 1645,
+    "endFrame": 1671,
+    "emphasis": true
+  },
+  {
+    "text": "TETAP BISA MELINTAS",
+    "startFrame": 1671,
+    "endFrame": 1708,
+    "emphasis": true
+  },
+  {
+    "text": "JEMBATAN INI RESMI",
+    "startFrame": 1730,
+    "endFrame": 1760,
+    "emphasis": false
+  },
+  {
+    "text": "DIBUKA PADA TAHUN",
+    "startFrame": 1760,
+    "endFrame": 1784,
+    "emphasis": false
+  },
+  {
+    "text": "1986",
+    "startFrame": 1784,
+    "endFrame": 1834,
+    "emphasis": true
+  },
+  {
+    "text": "DAN LANGSUNG MENGUBAH",
+    "startFrame": 1834,
+    "endFrame": 1860,
+    "emphasis": false
+  },
+  {
+    "text": "WAJAH EKONOMI KALIMANTAN",
+    "startFrame": 1860,
+    "endFrame": 1898,
+    "emphasis": true
+  },
+  {
+    "text": "TIMUR",
+    "startFrame": 1898,
+    "endFrame": 1915,
+    "emphasis": false
+  },
+  {
+    "text": "NAMUN SEIRING PADATNYA",
+    "startFrame": 1937,
+    "endFrame": 1968,
+    "emphasis": false
+  },
+  {
+    "text": "LALU LINTAS KAPAL",
+    "startFrame": 1968,
+    "endFrame": 1989,
+    "emphasis": true
+  },
+  {
+    "text": "TONGKANG RAKSASA",
+    "startFrame": 1989,
+    "endFrame": 2021,
+    "emphasis": true
+  },
+  {
+    "text": "PILAR",
+    "startFrame": 2028,
+    "endFrame": 2035,
+    "emphasis": true
+  },
+  {
+    "text": "JEMBATAN MAHAKAM TERCATAT",
+    "startFrame": 2035,
+    "endFrame": 2070,
+    "emphasis": true
+  },
+  {
+    "text": "SUDAH LEBIH DARI DUA",
+    "startFrame": 2070,
+    "endFrame": 2097,
+    "emphasis": false
+  },
+  {
+    "text": "PULUH",
+    "startFrame": 2097,
+    "endFrame": 2102,
+    "emphasis": false
+  },
+  {
+    "text": "KALI TERTABRAK KAPAL",
+    "startFrame": 2102,
+    "endFrame": 2139,
+    "emphasis": true
+  },
+  {
+    "text": "AKIBATNYA",
+    "startFrame": 2162,
+    "endFrame": 2187,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN INI BEBERAPA",
+    "startFrame": 2193,
+    "endFrame": 2221,
+    "emphasis": false
+  },
+  {
+    "text": "KALI MENJALANI RENOVASI",
+    "startFrame": 2221,
+    "endFrame": 2253,
+    "emphasis": true
+  },
+  {
+    "text": "BESAR PENGUATAN STRUKTUR",
+    "startFrame": 2253,
+    "endFrame": 2301,
+    "emphasis": false
+  },
+  {
+    "text": "RANGKA BAJA",
+    "startFrame": 2301,
+    "endFrame": 2327,
+    "emphasis": true
+  },
+  {
+    "text": "HINGGA PEMASANGAN FENDER",
+    "startFrame": 2331,
+    "endFrame": 2362,
+    "emphasis": true
+  },
+  {
+    "text": "PELINDUNG PILAR EKSTRA",
+    "startFrame": 2362,
+    "endFrame": 2391,
+    "emphasis": true
+  },
+  {
+    "text": "TEBAL",
+    "startFrame": 2391,
+    "endFrame": 2409,
+    "emphasis": false
+  },
+  {
+    "text": "KARENA VOLUME KENDARAAN",
+    "startFrame": 2432,
+    "endFrame": 2459,
+    "emphasis": false
+  },
+  {
+    "text": "MAKIN PADAT",
+    "startFrame": 2459,
+    "endFrame": 2485,
+    "emphasis": false
+  },
+  {
+    "text": "PEMERINTAH AKHIRNYA MEMBANGUN",
+    "startFrame": 2490,
+    "endFrame": 2525,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN KEMBAR TEPAT",
+    "startFrame": 2525,
+    "endFrame": 2552,
+    "emphasis": false
+  },
+  {
+    "text": "DI SEBELAHNYA",
+    "startFrame": 2552,
+    "endFrame": 2579,
+    "emphasis": false
+  },
+  {
+    "text": "YAITU",
+    "startFrame": 2584,
+    "endFrame": 2594,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN MAHAKAM EMPAT",
+    "startFrame": 2594,
+    "endFrame": 2624,
+    "emphasis": true
+  },
+  {
+    "text": "YANG DIRESMIKAN TAHUN",
+    "startFrame": 2624,
+    "endFrame": 2651,
+    "emphasis": false
+  },
+  {
+    "text": "2020",
+    "startFrame": 2650,
+    "endFrame": 2674,
+    "emphasis": true
+  },
+  {
+    "text": "UNTUK MEMBAGI BEBAN",
+    "startFrame": 2674,
+    "endFrame": 2702,
+    "emphasis": false
+  },
+  {
+    "text": "LALU LINTAS",
+    "startFrame": 2702,
+    "endFrame": 2728,
+    "emphasis": true
+  },
+  {
+    "text": "WARGA KALTIM MANA",
+    "startFrame": 2750,
+    "endFrame": 2776,
+    "emphasis": true
+  },
+  {
+    "text": "SUARANYA",
+    "startFrame": 2776,
+    "endFrame": 2800,
+    "emphasis": false
+  },
+  {
+    "text": "KIRA-KIRA INFRASTRUKTUR KEBANGGAAN",
+    "startFrame": 2822,
+    "endFrame": 2866,
+    "emphasis": false
+  },
+  {
+    "text": "KALIMANTAN ATAU DAERAH",
+    "startFrame": 2866,
+    "endFrame": 2898,
+    "emphasis": false
+  },
+  {
+    "text": "MANA LAGI NIH",
+    "startFrame": 2898,
+    "endFrame": 2916,
+    "emphasis": false
+  },
+  {
+    "text": "YANG WAJIB KITA",
+    "startFrame": 2916,
+    "endFrame": 2936,
+    "emphasis": false
+  },
+  {
+    "text": "BEDAH",
+    "startFrame": 2936,
+    "endFrame": 2943,
+    "emphasis": false
+  },
+  {
+    "text": "DI ARCHITALES",
+    "startFrame": 2943,
+    "endFrame": 2973,
+    "emphasis": true
+  },
+  {
+    "text": "TULIS",
+    "startFrame": 2995,
+    "endFrame": 3007,
+    "emphasis": false
+  },
+  {
+    "text": "DI KOLOM KOMENTAR",
+    "startFrame": 3007,
+    "endFrame": 3036,
+    "emphasis": true
+  }
+]

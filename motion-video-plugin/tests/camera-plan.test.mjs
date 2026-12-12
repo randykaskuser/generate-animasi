@@ -5,7 +5,7 @@ import { checkCameraPlan, checkJokeBeats, measurePovPlan, withShotKeys } from ".
 import { channelLook } from "../scripts/channel-look.mjs";
 
 const { channels } = JSON.parse(await readFile(new URL("../style-library/channel-defaults.json", import.meta.url), "utf8"));
-const sn = channels["sejarah-nusantara"];
+const sn = channels["the-architales"];
 // The channel's own camera block: an active, cinematic camera (the Akal dan Otak look).
 const ado = sn.camera;
 // Gate behaviour the shipped channel does not switch on is checked on copies of its camera block with the
@@ -69,7 +69,7 @@ test("a pan that is too fast fails, measured on screen", () => {
   assert.match(errors.join(), /peak pan speed/);
 });
 
-// A channel that requires a staged joke (the rule shipped on Akal dan Otak; sejarah-nusantara allows humor but does not require it).
+// A channel that requires a staged joke (the rule shipped on Akal dan Otak; the-architales allows humor but does not require it).
 const jokeRequired = { required: true, rule: "Every variant has at least one written joke line." };
 
 test("a required joke needs a pause, a sound and a picture", () => {
@@ -378,7 +378,7 @@ test("pov-3d speed: a key without an ease is linear, as in the engine; snap coun
 test("pov-3d limits fall back to the channel's 2D camera limits", async () => {
   const gate = await readFile(new URL("../scripts/check-camera-plan.mjs", import.meta.url), "utf8");
   assert.match(gate, /maxAimSpeed: rules\.maxAimSpeed \?\? channel\.camera\?\.maxPanSpeed/);
-  assert.equal(sn.staging["pov-3d"].maxAimSpeed, undefined, "sejarah-nusantara sets no 3D number of its own yet");
+  assert.equal(sn.staging["pov-3d"].maxAimSpeed, undefined, "the-architales sets no 3D number of its own yet");
   assert.ok(sn.camera.maxPanSpeed >= 40);
   // a 30 degree orbit in one second (15.7 px/frame) passes the 2D pan limit of 40
   const orbit = povScene([pkey(0, [0, 1.5, -4], [0, 1.5, 0]), pkey(30, [2, 1.5, -3.46], [0, 1.5, 0])]);

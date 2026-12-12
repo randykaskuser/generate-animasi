@@ -1,6 +1,6 @@
-# Sejarah Nusantara — Workspace Guidelines & Agent Harness
+# The Architales & Negeri Dongeng — Workspace Guidelines & Agent Harness
 
-Repository produksi video animasi edukasi & sejarah Nusantara format vertikal (1080x1920 9:16 Shorts / TikTok / Reels @ 30 FPS) berbasis Remotion, React, dan Dual-Engine AI TTS (powered by Hybrid Harness Engineering + `ai-memory`). Sistem produksi (gate, style library, motion-kit, skill) mengikuti repo Animation Video; niche dan channel milik repo ini sendiri.
+Repository produksi video animasi dua channel, The Architales (arsitektur, rekayasa, sejarah bangunan) dan Negeri Dongeng (kisah hidup sehari-hari), format vertikal (1080x1920 9:16 Shorts / TikTok / Reels @ 30 FPS) berbasis Remotion, React, dan Dual-Engine AI TTS (powered by Hybrid Harness Engineering + `ai-memory`). Sistem produksi (gate, style library, motion-kit, skill) mengikuti repo Animation Video; niche dan channel milik repo ini sendiri.
 
 ## Startup Workflow
 
@@ -74,9 +74,10 @@ Every project lives at `output/<channel-slug>/<project-name>/`, never directly u
 
 | Channel | Folder |
 |---|---|
-| Sejarah Nusantara (`@sejarahnusantara`) | `output/sejarah-nusantara/` |
+| The Architales (`@thearchitales`) | `output/the-architales/` |
+| Negeri Dongeng (`@negeridongeng`) | `output/negeri-dongeng/` |
 
-Repo ini tidak punya tool publish. Unggah dilakukan manual dari `UPLOAD.md` tiap video; status unggah dicatat di `output/sejarah-nusantara/README.md`.
+Repo ini tidak punya tool publish. Unggah dilakukan manual dari `UPLOAD.md` tiap video; status unggah dicatat di `output/<channel>/README.md`.
 
 When the shared checkout is on another session's branch, commit a video from a temporary worktree: `git worktree add -b draft/<slug> <tmp> <base>`, copy the project in with `rsync -a --exclude '*.mp4' --exclude node_modules --exclude .env.local` (quote the patterns in zsh), commit, then `git worktree remove <tmp>`.
 
@@ -163,11 +164,12 @@ Before ending a session:
 Required checks:
 - `(cd motion-video-plugin && npm test && npm run validate)`
 
-## Channel Sejarah Nusantara
+## Channel The Architales & Negeri Dongeng
 
-- Default channel: `motion-video-plugin/style-library/channel-defaults.json` (`sejarah-nusantara`). Profil narasi: `motion-video-plugin/channel-profiles/sejarah-nusantara.md`.
-- **Tampilan:** disalin apa adanya dari channel Akal dan Otak (repo Animation Video): preset `faceless-2d-cutout`, kit `motion-kit/cinema/Cinema.tsx`, blok `style`, `camera`, `cinema`, `sound`, `voice`, `depth`, `texture`. Acuan tampilan dan tempo: `output/sejarah-nusantara/_look-reference` (video referensi channel itu; topiknya bukan niche channel ini).
-- **Panggung 2D atau 3D:** setiap video memilih `stage-2d` atau `pov-3d` di Gate 1 (`motion-video-plugin/skills/motion-brainstorming/references/staging.md`). Tidak ada default; run tanpa user memakai `stage-2d`. 3D memakai proyeksi sendiri di `motion-kit/pov/` (SVG/HTML), tanpa dependensi Three.js.
-- **Format:** `kisah-sejarah` (bawaan, 5 beat 60–70 dtk), `cerita`, `kamu`, `series-gantung`, `series-tahap`.
+- Default per channel: `motion-video-plugin/style-library/channel-defaults.json` (`the-architales`, `negeri-dongeng`). Profil narasi: `motion-video-plugin/channel-profiles/<slug>.md`. Logo: `output/<channel>/_assets/logo.png`.
+- **Tampilan:** sama untuk kedua channel, disalin apa adanya dari channel Akal dan Otak (repo Animation Video): preset `faceless-2d-cutout`, kit `motion-kit/cinema/Cinema.tsx`, blok `style`, `camera`, `cinema`, `sound`, `voice`, `depth`, `texture`. Acuan tampilan dan tempo: `output/the-architales/_look-reference` (video referensi channel itu; topiknya bukan niche repo ini).
+- **Panggung 2D atau 3D:** setiap video memilih `stage-2d` atau `pov-3d` di Gate 1 (`motion-video-plugin/skills/motion-brainstorming/references/staging.md`). Tidak ada default; run tanpa user memakai `stage-2d`. 3D memakai proyeksi sendiri di `motion-kit/pov/` (SVG/HTML), tanpa dependensi Three.js. Tokoh 2D dan 3D digambar oleh rig yang sama (`motion-kit/art/Kit.tsx`), jadi gayanya sama.
+- **Kostum:** tokoh memakai pakaian daerah dan zaman kisahnya, adegan perang memakai pakaian perang daerah itu (`motion-kit/art/costumes.ts`, prop `costume`). Kostum baru wajib bersumber.
+- **Format:** The Architales `kisah-sejarah` (bawaan), Negeri Dongeng `kisah-hidup` (bawaan); keduanya juga `cerita`, `kamu`, `series-gantung`, `series-tahap`.
+- **Video lama (163 video sebelum port):** `output/the-architales/_legacy/` (gaya TimeForge) dan `output/negeri-dongeng/_legacy/` (gaya Dedaun). Masing-masing satu project Remotion apa adanya (`npm i && npx remotion studio`); naskah pembuat audio lama ada di `scripts/` dan `scripts/root/`. Tampilannya bertentangan dengan tampilan channel sekarang: jangan jadikan acuan tampilan atau kode. Video baru dibuat di `output/<channel>/<slug>/` lewat `motion-new-video`.
 - **Data ukur lama:** `references/channel-profiles/` (TimeForge dan Dedaun Sore) hanya catatan riset; tampilannya tidak dipakai.
-- **Video lama:** `benteng-buton`, `cetbang-majapahit`, `benteng-dedaun`, `dedaun-test-10s` dipindah dari root `src/` ke `output/sejarah-nusantara/<slug>/` apa adanya. Tampilannya (stickman komik dan pastel) bertentangan dengan tampilan channel sekarang, kodenya memakai komponen lama (`src/components/timeforge|dedaun/`) dan belum melewati Gate 1–6; jangan jadikan acuan tampilan atau kode, pakai `motion-remotion-bridge` + `motion-kit` untuk video baru.

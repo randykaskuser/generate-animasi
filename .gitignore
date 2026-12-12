@@ -46,3 +46,7 @@ __pycache__
 
 # Old root renders from before the per-project layout (local only)
 /out/
+
+# Remotion bundle output (remotion bundle)
+build/
+**/build/

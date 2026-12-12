@@ -8,11 +8,12 @@ Diadaptasi dari analisis 20 Shorts RicksClips3000 untuk produksi bahasa Indonesi
 
 ## 1. Pilih Varian
 
-Setiap varian adalah satu format dengan file sendiri di `formats/`: struktur, hook, penutup dan durasinya ada di sana. File ini memuat aturan yang sama untuk ketiga varian: tes topik, aturan kalimat, gerbang fakta, tempo, visual dan caption.
+Setiap varian adalah satu format dengan file sendiri di `formats/`: struktur, hook, penutup dan durasinya ada di sana. File ini memuat aturan yang sama untuk keempat varian: tes topik, aturan kalimat, gerbang fakta, tempo, visual dan caption.
 
 | Format | File |
 |---|---|
 | Kisah Sejarah | `formats/kisah-sejarah.md` |
+| Kisah Hidup | `formats/kisah-hidup.md` |
 | Cerita | `formats/cerita.md` |
 | Kamu | `formats/kamu.md` |
 
@@ -21,6 +22,7 @@ Ringkasan:
 | Jenis konten | Varian | Tokoh rekaan | Peragu yang melucu | Penutup |
 |---|---|---|---|---|
 | Benteng, kerajaan, senjata, pertempuran, teknologi kuno | **Kisah Sejarah** (60–70 dtk, ~165–190 kata) | Tidak boleh untuk tokoh bernama | Tidak | Warisan hari ini + satu pertanyaan pemantik komentar |
+| Kisah orang biasa: keluarga, kerja, kampung (Negeri Dongeng) | **Kisah Hidup** (60–90 dtk, ~165–240 kata) | Boleh sebagai tokoh komposit, wajib dicatat di bagian fakta | Tidak | Penutup hangat, tanpa nasihat |
 | Sejarah, sains, sebab-akibat | **Cerita** (55–65 dtk, ~180 kata) | Boleh, wajib dicatat di bagian fakta | Ya | Berhenti di gambar payoff |
 | Konsep tanpa tokoh yang kuat | **Kamu** (30–45 dtk, ~120 kata; pengandaian 40–90 dtk, lihat `formats/kamu.md`) | Penonton sebagai "kamu" | Tidak wajib | Satu baris payoff |
 
@@ -84,7 +86,7 @@ Isi bagian `Fakta & Sumber` di naskah sebelum menulis narasi.
 ## 6. Tempo dan Audio
 
 - **Target Cerita dan Kamu:** ~3 kata/detik (~180 WPM), ~10 frame per kata.
-- **Target Kisah Sejarah:** ~2,7 kata/detik (~160 WPM, `voice.v3.targetWpm`), ~11 frame per kata.
+- **Target Kisah Sejarah dan Kisah Hidup:** ~2,7 kata/detik (~160 WPM, `voice.v3.targetWpm`), ~11 frame per kata.
 - **Status target:** asumsi awal. Kalibrasi dari durasi audio nyata dan catat hasilnya di bagian 9.
 - **Jeda:** paling banyak satu `[Pause]`, tepat sebelum payoff. Jeda untuk joke wajib tidak dihitung.
 - **Audio:** satu trek narasi utuh. Framing yang berganti tidak butuh jeda napas.

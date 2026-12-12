@@ -14,9 +14,9 @@ const motion = await json(lib("motion-catalog.json"));
 const { tokens } = await json(lib("default-tokens.json"));
 
 test("covers the channel with its default format", () => {
-  assert.ok("sejarah-nusantara" in channels, "missing sejarah-nusantara");
+  assert.ok("the-architales" in channels, "missing the-architales");
   // The default may be switched between allowed formats (scripts/channel-format.mjs).
-  const { formats } = channels["sejarah-nusantara"];
+  const { formats } = channels["the-architales"];
   assert.equal(formats.default, "kisah-sejarah");
   assert.ok(formats.allowed.includes(formats.default));
 });
@@ -53,12 +53,12 @@ for (const [slug, channel] of Object.entries(channels)) {
   });
 }
 
-test("the sejarah-nusantara channel has a music bed under the narration", () => {
-  assert.equal(channels["sejarah-nusantara"].sound.music.volume, 0.2);
+test("the the-architales channel has a music bed under the narration", () => {
+  assert.equal(channels["the-architales"].sound.music.volume, 0.2);
 });
 
-test("sejarah-nusantara voice: v3 on with Harry, default is Brian v2, every narrator resolves", () => {
-  const c = channels["sejarah-nusantara"];
+test("the-architales voice: v3 on with Harry, default is Brian v2, every narrator resolves", () => {
+  const c = channels["the-architales"];
   const { voice } = c;
   assert.equal(typeof voice.v3.enabled, "boolean");
   assert.equal(voice.v3.targetWpm, 160);
@@ -84,7 +84,7 @@ for (const [slug, channel] of Object.entries(channels).filter(([, c]) => c.voice
 }
 
 test("channel voice post-processing presets resolve cleanly for every channel", () => {
-  assert.equal(resolveVoice(channels["sejarah-nusantara"]).postProcess, "casual-youtube-mic");
+  assert.equal(resolveVoice(channels["the-architales"]).postProcess, "casual-youtube-mic");
   for (const [slug, channel] of Object.entries(channels).filter(([, c]) => c.voice)) {
     const preset = resolveVoice(channel).postProcess;
     assert.ok(preset in VOICE_POST_PROCESS_PRESETS, `${slug}: unknown postProcess "${preset}"`);
@@ -106,10 +106,10 @@ test("staging: every channel lists allowed stagings, and pov-3d names a kit and 
   }
 });
 
-test("staging: sejarah-nusantara can build pov-3d, and has no themes to exclude", () => {
-  const { staging, themes } = channels["sejarah-nusantara"];
+test("staging: the-architales can build pov-3d, and has no themes to exclude", () => {
+  const { staging, themes } = channels["the-architales"];
   assert.ok(staging.allowed.includes("pov-3d"));
   assert.equal(themes, undefined);
   assert.equal(staging["pov-3d"].notForThemes, undefined, "a theme exclusion needs a themes block");
-  for (const format of staging["pov-3d"].notForFormats ?? []) assert.ok(channels["sejarah-nusantara"].formats.allowed.includes(format), `unknown format ${format}`);
+  for (const format of staging["pov-3d"].notForFormats ?? []) assert.ok(channels["the-architales"].formats.allowed.includes(format), `unknown format ${format}`);
 });

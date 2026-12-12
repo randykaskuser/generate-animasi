@@ -172,7 +172,7 @@ const cam = depthCameraAt(KEYS, frame, { drift: 3, impacts });
 - Label/sparkle di atas stage: `projectPoint(cam, x, y, k, anchor)` dengan `k` bidang subjeknya. Benda yang pindah bidang (piring dari rak dinding ke tangan): `reproject`.
 - Hidup terus: `Birds`, `Motes`, `Sway` (pelepah, tirai, lampu gantung), `Flame`, `flicker`, `twinkle`.
 - Isi 9:16: bidang foreground punya pita lantai dekat dan benda di bawah, jadi sepertiga bawah tidak kosong; jaga di luar zona kartu dan pita caption.
-- Contoh 2D channel ini: `output/sejarah-nusantara/benteng-buton`.
+- Contoh 2D channel ini: `output/the-architales/benteng-buton`.
 
 ## Tekstur buku cerita (`cinema/Texture.tsx`, semua channel, default)
 
@@ -185,7 +185,7 @@ Permukaan set diberi tekstur SVG yang deterministik: tidak bergantung frame (tid
 - `<GrassTuft x y fill stroke sway />`: rumput besar di foreground, helai terpisah dengan urat tengah terang, bayangan di pangkal dan ujung, dan warna tiap helai sedikit beda.
 - `Rough` (displacement) ada tetapi mati: di 1080p tepinya bergerigi dan render 2-2,5x lebih lama. `PaperGrain` (layar penuh) hanya untuk scene kartu tanpa tokoh, karena ikut menutup wajah.
 - Jangan pernah membungkus caption, badge, kartu, teks, tokoh, atau wajah. Biaya: sekitar 30% lebih lama per frame (26 s jadi 34 s untuk 60 frame di pilot pertama).
-- Contoh 2D channel ini: `output/sejarah-nusantara/benteng-buton`.
+- Contoh 2D channel ini: `output/the-architales/benteng-buton`.
 
 ## Caption Narasi (`<NarrationCaptions>`)
 
@@ -225,7 +225,7 @@ Package `@remotion/captions` dipakai untuk tipe `Caption`, jadi harus ada di `no
 
 Every video shows a badge and a cover title from frame 0. `CoverBadge.tsx` draws both over the hook, fades the title out and moves the badge to the top-left corner for the rest of the video.
 
-- **Badge text:** the channel's `cover.badge` in `style-library/channel-defaults.json`, for example `label="SEJARAH NUSANTARA"`. A series episode uses the series label instead: `SeriesBadge.tsx` wraps `CoverBadge` and builds "SERIES · TAHAP n/total", or takes the bible's text, for example `label="SERIES MAJAPAHIT · BAGIAN 2 DARI 7"`. Number a stage series by stage, not by release order.
+- **Badge text:** the channel's `cover.badge` in `style-library/channel-defaults.json`, for example `label="THE ARCHITALES"`. A series episode uses the series label instead: `SeriesBadge.tsx` wraps `CoverBadge` and builds "SERIES · TAHAP n/total", or takes the bible's text, for example `label="SERIES MAJAPAHIT · BAGIAN 2 DARI 7"`. Number a stage series by stage, not by release order.
 - **Cover title:** a short title, 2 to 5 words, from the video's title. It does not give away the reveal.
 - Badge and title sit inside the centre 3:4 crop (y 240–1680) that Instagram and TikTok profile grids show, so frame 30 works as the cover. Keep both away from the bottom-left, where TikTok shows the view count.
 - Mount once at the composition root, above the scenes and below the captions. The narration still starts at frame 0; the title does not replace the hook.
@@ -258,7 +258,7 @@ Kostum digambar oleh satu gambar tokoh di `art/Kit.tsx`, jadi `Person` (3D POV) 
 - Bagian: penutup kepala (`kampurui`), warna baju dan kerah, sarung bergaris (`lutut`/`betis`), ikat pinggang, keris, tombak di tangan kanan, perisai di tangan kiri. Senjata hanya digambar kalau tangan itu tidak memegang benda lain (`holdL`/`holdR` menang).
 - Tampak belakang (`pov/Figure.tsx`): kepala tertutup warna penutup kepala, kerah tokoh kamu disembunyikan.
 - Setiap kostum mencatat `region`, `era`, `sources` dan `status`. `rekonstruksi` berarti ada bagian yang disimpulkan; tulis itu di `Fakta & Sumber`. Kostum baru wajib punya sumber.
-- Isi sekarang: `buton-adat` (terverifikasi) dan `buton-prajurit` (rekonstruksi: tombak dan perisai). Contoh: `output/sejarah-nusantara/tes-edge-15s` (2D) dan `tes-edge-15s-3d` (3D).
+- Isi sekarang: `buton-adat` (terverifikasi) dan `buton-prajurit` (rekonstruksi: tombak dan perisai). Contoh: `output/the-architales/tes-edge-15s` (2D) dan `tes-edge-15s-3d` (3D).
 
 ## 3D POV: kamera di dalam dunia (`pov/`, semua channel)
 

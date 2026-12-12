@@ -2,34 +2,38 @@
   "active_context": {
     "current_feature_id": "feat-002",
     "last_updated": "2026-12-12",
-    "summary": "12 Dec (feat-001): repo ported to the Animation Video production system (motion-video-plugin, motion-* skills, 6 gates, style library, motion-kit with 2D stage and 3D POV) with one channel, sejarah-nusantara (look copied verbatim from Akal dan Otak, staging stage-2d/pov-3d). Old TimeForge/Dedaun rules, skills and root Remotion project removed; four old videos moved to output/sejarah-nusantara/<slug>/ unchanged. Branch feat/motion-system-port.",
+    "summary": "12 Dec (feat-001): repo ported to the Animation Video production system (motion-video-plugin, motion-* skills, 6 gates, style library, motion-kit with 2D stage and 3D POV, regional costumes). Merged Diaz's main (8ca0a74, 163 videos) and split into two channels, the-architales and negeri-dongeng, both with the Akal dan Otak look; the old videos live unchanged in output/<channel>/_legacy/. Branch feat/motion-system-port, PR to Diaznaufal/generate-animasi.",
     "blockers": [
-      "Channel handle @sejarahnusantara is a placeholder until Randy confirms the real handle."
+      "Channel handles @thearchitales and @negeridongeng are placeholders until Randy confirms them."
     ],
-    "next_step": "feat-002: make the first gated video (Gate 1-6) for sejarah-nusantara; it replaces benteng-buton as the referenceVideo once approved."
+    "next_step": "feat-002: make the first gated video (Gate 1-6) for each channel; the first approved one replaces _look-reference as that channel's referenceVideo."
   },
   "features": [
     {
       "id": "feat-001",
       "name": "Port Animation Video production system",
-      "description": "Copy motion-video-plugin, motion-* skills and harness from Animation Video; replace its channels with sejarah-nusantara; migrate old videos to output/; remove contradicting TimeForge/Dedaun rules",
+      "description": "Copy motion-video-plugin, motion-* skills and harness from Animation Video; set up the-architales and negeri-dongeng with the Akal dan Otak look; move old videos to per-channel legacy projects; remove contradicting TimeForge/Dedaun rules",
       "dependencies": [],
       "status": "done",
-      "evidence": "./init.sh 2026-12-12: 270/270 plugin tests pass, style library validation passed, skills in sync; tsc --noEmit clean in all 4 output/sejarah-nusantara projects; cover stills rendered for benteng-buton, benteng-dedaun and _look-reference"
+      "evidence": "2026-12-12: npm test 278/278, validate passed, skills in sync; tsc --noEmit clean in both _legacy projects and both tests; stills render from both legacy projects; check-render-motion 0 errors (2D and 3D tests)"
     },
     {
       "id": "feat-002",
-      "name": "First gated Sejarah Nusantara video",
+      "name": "First gated video per channel",
       "description": "New video through Gates 1-6 with motion-kit (CoverBadge, NarrationCaptions), UPLOAD.md and QA report",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "todo",
       "evidence": ""
     },
     {
       "id": "feat-003",
       "name": "First pov-3d pilot",
-      "description": "One sejarah-nusantara video staged pov-3d (motion-kit/pov), approved, then set as staging.pov-3d.reference",
-      "dependencies": ["feat-001"],
+      "description": "One video staged pov-3d (motion-kit/pov), approved, then set as staging.pov-3d.reference",
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "todo",
       "evidence": ""
     }

@@ -15,8 +15,8 @@ const realSection = `## Uji Adegan Nyata
 `;
 
 test("a channel without the rule passes without a check", () => {
-  assert.equal(channels["sejarah-nusantara"].realScene, undefined);
-  assert.deepEqual(checkRealScene("anything", channels["sejarah-nusantara"].realScene), []);
+  assert.equal(channels["the-architales"].realScene, undefined);
+  assert.deepEqual(checkRealScene("anything", channels["the-architales"].realScene), []);
 });
 
 test("a real scene in cerita passes", () => {
@@ -68,11 +68,11 @@ test("the CLI runs when called through a symlink, and skips a channel without th
   const path = await import("node:path");
   const root = mkdtempSync(path.join(tmpdir(), "real-scene-"));
   symlinkSync((await import("node:url")).fileURLToPath(new URL("..", import.meta.url)), path.join(root, "motion-video-plugin"));
-  mkdirSync(path.join(root, "output/sejarah-nusantara/x/.motion"), { recursive: true });
-  writeFileSync(path.join(root, "output/sejarah-nusantara/x/.motion/script.md"), script("Cerita", ""));
+  mkdirSync(path.join(root, "output/the-architales/x/.motion"), { recursive: true });
+  writeFileSync(path.join(root, "output/the-architales/x/.motion/script.md"), script("Cerita", ""));
   const run = (project) => execFileSync("node", ["motion-video-plugin/scripts/check-real-scene.mjs", project], { cwd: root, encoding: "utf8" });
-  const out = JSON.parse(run("output/sejarah-nusantara/x"));
-  assert.deepEqual(out, { channel: "sejarah-nusantara", checked: false, pass: true, errors: [] });
+  const out = JSON.parse(run("output/the-architales/x"));
+  assert.deepEqual(out, { channel: "the-architales", checked: false, pass: true, errors: [] });
   mkdirSync(path.join(root, "output/no-such-channel/x"), { recursive: true });
   assert.throws(() => execFileSync("node", ["motion-video-plugin/scripts/check-real-scene.mjs", "output/no-such-channel/x"], { cwd: root, encoding: "utf8", stdio: "pipe" }), (e) => e.status === 2 && /Unknown channel/.test(e.stderr));
 });

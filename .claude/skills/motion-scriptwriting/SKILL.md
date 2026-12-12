@@ -38,13 +38,14 @@ Speech rate dictates scene duration. Never write more words than the scene durat
 
   | Format | Use | Template |
   |---|---|---|
-  | `kisah-sejarah` | Default. Comic-action history explainer: the viewer's assumption is flipped, scale and threat build, then the ancestors' secret answers it; real, sourced people, places and numbers | `templates/script-paradox-reveal.template.md` |
+  | `kisah-sejarah` | The Architales default. Building, engineering or history explainer: the viewer's assumption is flipped, scale and threat build, then the engineering or ancestral secret answers it; real, sourced places and numbers | `templates/script-paradox-reveal.template.md` |
+  | `kisah-hidup` | Negeri Dongeng default. One ordinary person's story: two fates compared, a time jump, then quiet dedication pays back; composite characters allowed and recorded | `templates/script-paradox-reveal.template.md` |
   | `cerita` | One person does something that sounds stupid; a hidden reason flips the judgment | `templates/script-paradox-reveal.template.md` |
   | `kamu` | A concept without a strong character; the viewer is "kamu" | `templates/script-paradox-reveal.template.md` |
   | `series-gantung` | One episode of a `cliffhanger` series | `templates/script-series-episode.template.md` |
   | `series-tahap` | One episode of a `stage` series | the base format's template |
 
-  `kisah-sejarah`, `cerita` and `kamu` share the rules in `references/paradox-reveal-formula.md` (topic test, sentences, fact gate, tempo, visuals, captions). Follow them instead of sections 3 and 4 below where they conflict; a format file names any part it leaves out.
+  `kisah-sejarah`, `kisah-hidup`, `cerita` and `kamu` share the rules in `references/paradox-reveal-formula.md` (topic test, sentences, fact gate, tempo, visuals, captions). Follow them instead of sections 3 and 4 below where they conflict; a format file names any part it leaves out.
 
 ## Channel Profile
 

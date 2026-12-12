@@ -45,7 +45,7 @@ Every episode delivers one payoff of its channel's kind. The label promises that
 
 | Channel | Topic test | Payoff of one episode | Closing | Label promise |
 |---|---|---|---|---|
-| Sejarah Nusantara | the format's topic test plus the fact gate (two sources, one academic or primary; `channel-profiles/sejarah-nusantara.md`, Wajib), no overlap with older videos | One sourced place, weapon, person or turn of history made clear | Per format; no joke required (`humor.required` is false). `cliffhanger`: open question or dilemma, then the next-part card. `stage`: the stage line with the next episode | "Bagian N dari M" or "Tahap N"; name only what every episode delivers |
+| The Architales | the format's topic test plus the fact gate (two sources, one academic or primary; `channel-profiles/the-architales.md`, Wajib), no overlap with older videos | One sourced place, weapon, person or turn of history made clear | Per format; no joke required (`humor.required` is false). `cliffhanger`: open question or dilemma, then the next-part card. `stage`: the stage line with the next episode | "Bagian N dari M" or "Tahap N"; name only what every episode delivers |
 | Other channels | the channel profile's topic test | Per channel profile | Per format | Name what each episode delivers |
 
 ## Gate S: Series Bible

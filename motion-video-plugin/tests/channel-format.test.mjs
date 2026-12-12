@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { describe, switchFormat } from "../scripts/channel-format.mjs";
 
 const text = await readFile(new URL("../style-library/channel-defaults.json", import.meta.url), "utf8");
-const slug = "sejarah-nusantara";
+const slug = "the-architales";
 
 test("switching changes only that channel's default, and switching back restores the file", () => {
   const start = JSON.parse(text).channels[slug].formats.default;

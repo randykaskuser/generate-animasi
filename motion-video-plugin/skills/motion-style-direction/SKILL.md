@@ -40,7 +40,7 @@ Every channel has a `depth` block in `channel-defaults.json`. Record in `.motion
 
 ## Storybook texture (all channels)
 
-Every channel has a textured `style.traits.texture` (Sejarah Nusantara: `storybook-paper`) and a `texture` block in `channel-defaults.json` (kit `motion-kit/cinema/Texture.tsx`). Record in `.motion/style-direction.md` which set surfaces get which layers, for example walls `plaster` or `stucco`, ground `sand`, `grass` or `patches`, wood `wood`/`woodV`, cloth `fabric`, trees and bushes `Foliage`, big foreground grass `GrassTuft`. Paper tooth (0.4) and the hand-drawn offset line (0.32) are on by default. Texture is for the set only: never captions, badges, cards, text, characters or faces. A user-chosen flat look goes in `textureOverride`.
+Every channel has a textured `style.traits.texture` (The Architales: `storybook-paper`) and a `texture` block in `channel-defaults.json` (kit `motion-kit/cinema/Texture.tsx`). Record in `.motion/style-direction.md` which set surfaces get which layers, for example walls `plaster` or `stucco`, ground `sand`, `grass` or `patches`, wood `wood`/`woodV`, cloth `fabric`, trees and bushes `Foliage`, big foreground grass `GrassTuft`. Paper tooth (0.4) and the hand-drawn offset line (0.32) are on by default. Texture is for the set only: never captions, badges, cards, text, characters or faces. A user-chosen flat look goes in `textureOverride`.
 
 ## Painted AI layers
 
