@@ -1,0 +1,428 @@
+[
+  {
+    "text": "MEMBENTANG DI ATAS JURANG",
+    "startFrame": 3,
+    "endFrame": 32,
+    "emphasis": false
+  },
+  {
+    "text": "CURAM ANTARA PURWAKARTA",
+    "startFrame": 32,
+    "endFrame": 66,
+    "emphasis": true
+  },
+  {
+    "text": "DAN BANDUNG BARAT",
+    "startFrame": 66,
+    "endFrame": 96,
+    "emphasis": true
+  },
+  {
+    "text": "INILAH",
+    "startFrame": 102,
+    "endFrame": 112,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN CISOMANG",
+    "startFrame": 112,
+    "endFrame": 145,
+    "emphasis": true
+  },
+  {
+    "text": "JEMBATAN KERETA API",
+    "startFrame": 151,
+    "endFrame": 177,
+    "emphasis": true
+  },
+  {
+    "text": "AKTIF",
+    "startFrame": 177,
+    "endFrame": 185,
+    "emphasis": false
+  },
+  {
+    "text": "TERTINGGI DI INDONESIA",
+    "startFrame": 185,
+    "endFrame": 226,
+    "emphasis": true
+  },
+  {
+    "text": "PILAR UTAMANYA MENJULANG",
+    "startFrame": 249,
+    "endFrame": 280,
+    "emphasis": true
+  },
+  {
+    "text": "HAMPIR SERATUS METER",
+    "startFrame": 280,
+    "endFrame": 310,
+    "emphasis": true
+  },
+  {
+    "text": "DI ATAS ALIRAN",
+    "startFrame": 310,
+    "endFrame": 328,
+    "emphasis": false
+  },
+  {
+    "text": "SUNGAI CISOMANG",
+    "startFrame": 328,
+    "endFrame": 352,
+    "emphasis": true
+  },
+  {
+    "text": "SEJAK",
+    "startFrame": 352,
+    "endFrame": 362,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN BESI PERTAMA",
+    "startFrame": 362,
+    "endFrame": 390,
+    "emphasis": true
+  },
+  {
+    "text": "ZAMAN BELANDA DIBANGUN",
+    "startFrame": 390,
+    "endFrame": 422,
+    "emphasis": true
+  },
+  {
+    "text": "TAHUN SERIBU SEMBILAN",
+    "startFrame": 422,
+    "endFrame": 449,
+    "emphasis": false
+  },
+  {
+    "text": "RATUS ENAM",
+    "startFrame": 449,
+    "endFrame": 473,
+    "emphasis": false
+  },
+  {
+    "text": "SEIRING BERTAMBAH BERATNYA",
+    "startFrame": 496,
+    "endFrame": 530,
+    "emphasis": false
+  },
+  {
+    "text": "LOKOMOTIF UAP",
+    "startFrame": 530,
+    "endFrame": 560,
+    "emphasis": true
+  },
+  {
+    "text": "PADA TAHUN SERIBU",
+    "startFrame": 566,
+    "endFrame": 588,
+    "emphasis": false
+  },
+  {
+    "text": "SEMBILAN RATUS TIGA",
+    "startFrame": 588,
+    "endFrame": 610,
+    "emphasis": false
+  },
+  {
+    "text": "PULUH DUA DIBANGUN",
+    "startFrame": 610,
+    "endFrame": 634,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN KEDUA YANG JAUH",
+    "startFrame": 634,
+    "endFrame": 674,
+    "emphasis": true
+  },
+  {
+    "text": "LEBIH KOKOH",
+    "startFrame": 674,
+    "endFrame": 699,
+    "emphasis": false
+  },
+  {
+    "text": "LALU",
+    "startFrame": 722,
+    "endFrame": 729,
+    "emphasis": false
+  },
+  {
+    "text": "PADA TAHUN DUA",
+    "startFrame": 729,
+    "endFrame": 745,
+    "emphasis": false
+  },
+  {
+    "text": "RIBU EMPAT",
+    "startFrame": 745,
+    "endFrame": 767,
+    "emphasis": false
+  },
+  {
+    "text": "DIBANGUN",
+    "startFrame": 772,
+    "endFrame": 784,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN BAJA RANGKA",
+    "startFrame": 784,
+    "endFrame": 809,
+    "emphasis": true
+  },
+  {
+    "text": "MODERN",
+    "startFrame": 809,
+    "endFrame": 821,
+    "emphasis": true
+  },
+  {
+    "text": "UNTUK MENOPANG BEBAN",
+    "startFrame": 821,
+    "endFrame": 846,
+    "emphasis": false
+  },
+  {
+    "text": "KERETA API LINTAS",
+    "startFrame": 846,
+    "endFrame": 870,
+    "emphasis": true
+  },
+  {
+    "text": "PRIANGAN MASA KINI",
+    "startFrame": 870,
+    "endFrame": 904,
+    "emphasis": true
+  },
+  {
+    "text": "NAMUN DI BALIK",
+    "startFrame": 926,
+    "endFrame": 943,
+    "emphasis": false
+  },
+  {
+    "text": "KEMEGAHANNYA KAWASAN PERBUKITAN",
+    "startFrame": 943,
+    "endFrame": 1002,
+    "emphasis": false
+  },
+  {
+    "text": "PRIANGAN MENYIMPAN ANCAMAN",
+    "startFrame": 1002,
+    "endFrame": 1039,
+    "emphasis": true
+  },
+  {
+    "text": "SENYAP BERUPA PERGESERAN",
+    "startFrame": 1039,
+    "endFrame": 1074,
+    "emphasis": true
+  },
+  {
+    "text": "TANAH LABIL",
+    "startFrame": 1074,
+    "endFrame": 1101,
+    "emphasis": true
+  },
+  {
+    "text": "TEKANAN TANAH BASAH",
+    "startFrame": 1124,
+    "endFrame": 1149,
+    "emphasis": true
+  },
+  {
+    "text": "LERENG GUNUNG SEMPAT",
+    "startFrame": 1149,
+    "endFrame": 1175,
+    "emphasis": false
+  },
+  {
+    "text": "MENDORONG FONDASI",
+    "startFrame": 1175,
+    "endFrame": 1194,
+    "emphasis": true
+  },
+  {
+    "text": "PILAR",
+    "startFrame": 1194,
+    "endFrame": 1202,
+    "emphasis": true
+  },
+  {
+    "text": "JEMBATAN",
+    "startFrame": 1202,
+    "endFrame": 1217,
+    "emphasis": true
+  },
+  {
+    "text": "SEHINGGA BERISIKO MENGGESER",
+    "startFrame": 1217,
+    "endFrame": 1252,
+    "emphasis": false
+  },
+  {
+    "text": "POSISI REL KERETA",
+    "startFrame": 1252,
+    "endFrame": 1279,
+    "emphasis": true
+  },
+  {
+    "text": "API DI ATASNYA",
+    "startFrame": 1279,
+    "endFrame": 1311,
+    "emphasis": true
+  },
+  {
+    "text": "UNTUK MENYELAMATKAN",
+    "startFrame": 1333,
+    "endFrame": 1358,
+    "emphasis": false
+  },
+  {
+    "text": "PILAR RAKSASA SETINGGI",
+    "startFrame": 1358,
+    "endFrame": 1389,
+    "emphasis": true
+  },
+  {
+    "text": "SERATUS METER TERSEBUT",
+    "startFrame": 1389,
+    "endFrame": 1428,
+    "emphasis": true
+  },
+  {
+    "text": "PARA INSINYUR MELAKUKAN",
+    "startFrame": 1435,
+    "endFrame": 1467,
+    "emphasis": false
+  },
+  {
+    "text": "PERKUATAN FONDASI TEBING",
+    "startFrame": 1467,
+    "endFrame": 1501,
+    "emphasis": true
+  },
+  {
+    "text": "SECARA BESAR-BESARAN",
+    "startFrame": 1501,
+    "endFrame": 1540,
+    "emphasis": false
+  },
+  {
+    "text": "DERETAN TIANG BORE",
+    "startFrame": 1563,
+    "endFrame": 1587,
+    "emphasis": true
+  },
+  {
+    "text": "PILE DITANAM DALAM",
+    "startFrame": 1587,
+    "endFrame": 1616,
+    "emphasis": true
+  },
+  {
+    "text": "MENEMBUS LAPISAN TANAH",
+    "startFrame": 1616,
+    "endFrame": 1643,
+    "emphasis": true
+  },
+  {
+    "text": "KERAS",
+    "startFrame": 1643,
+    "endFrame": 1659,
+    "emphasis": false
+  },
+  {
+    "text": "LALU DIPADUKAN DENGAN INJEKSI",
+    "startFrame": 1665,
+    "endFrame": 1704,
+    "emphasis": true
+  },
+  {
+    "text": "GROUTING",
+    "startFrame": 1704,
+    "endFrame": 1718,
+    "emphasis": true
+  },
+  {
+    "text": "AGAR LERENG KEMBALI",
+    "startFrame": 1718,
+    "endFrame": 1743,
+    "emphasis": false
+  },
+  {
+    "text": "TERKUNCI STABIL",
+    "startFrame": 1743,
+    "endFrame": 1777,
+    "emphasis": true
+  },
+  {
+    "text": "BERKAT EVOLUSI TIGA",
+    "startFrame": 1799,
+    "endFrame": 1829,
+    "emphasis": false
+  },
+  {
+    "text": "GENERASI DAN PENYELAMATAN",
+    "startFrame": 1829,
+    "endFrame": 1864,
+    "emphasis": false
+  },
+  {
+    "text": "STRUKTUR MODERN",
+    "startFrame": 1864,
+    "endFrame": 1894,
+    "emphasis": true
+  },
+  {
+    "text": "JEMBATAN CISOMANG TETAP",
+    "startFrame": 1900,
+    "endFrame": 1935,
+    "emphasis": true
+  },
+  {
+    "text": "GAGAH MELESATKAN KERETA",
+    "startFrame": 1935,
+    "endFrame": 1968,
+    "emphasis": true
+  },
+  {
+    "text": "API",
+    "startFrame": 1968,
+    "endFrame": 1976,
+    "emphasis": true
+  },
+  {
+    "text": "MENEMBUS LEMBAH JAWA",
+    "startFrame": 1975,
+    "endFrame": 2002,
+    "emphasis": false
+  },
+  {
+    "text": "BARAT",
+    "startFrame": 2002,
+    "endFrame": 2018,
+    "emphasis": false
+  },
+  {
+    "text": "JEMBATAN IKONIK NUSANTARA",
+    "startFrame": 2040,
+    "endFrame": 2077,
+    "emphasis": true
+  },
+  {
+    "text": "MANA LAGI NIH YANG WAJIB",
+    "startFrame": 2077,
+    "endFrame": 2110,
+    "emphasis": false
+  },
+  {
+    "text": "KITA BEDAH DI ARCHITALES",
+    "startFrame": 2110,
+    "endFrame": 2149,
+    "emphasis": true
+  }
+]

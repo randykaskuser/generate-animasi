@@ -10,6 +10,8 @@ export interface CoverBadgeProps {
   titleUntil?: number;
   /** Frame saat badge selesai merapat ke atas (docking), animasi berjalan [dockAt-18, dockAt] (default: frame 60 / detik 2) */
   dockAt?: number;
+  /** Frame opsional saat badge disembunyikan sepenuhnya (misal saat Outro CTA tiba) */
+  hideAt?: number;
   /** Posisi Y awal Badge di tengah Safe Zone IG Grid (default: 470, di dalam crop 1:1 Y 420–1500) */
   centerY?: number;
   /** Posisi Y awal Judul Hook Thumbnail (default: 560) */
@@ -42,6 +44,7 @@ export const CoverBadge: React.FC<CoverBadgeProps> = ({
   title,
   titleUntil = 45,
   dockAt = 60,
+  hideAt,
   centerY = 470,
   titleTop = 560,
   accentColor = "#dc2626", // Merah bendera / aksen TimeForge
@@ -50,13 +53,17 @@ export const CoverBadge: React.FC<CoverBadgeProps> = ({
   fontFamily = "Impact, Arial Black, sans-serif",
 }) => {
   const frame = useCurrentFrame();
+  if (hideAt !== undefined && frame >= hideAt) {
+    return null;
+  }
   const label = labelText.toUpperCase();
 
-  // Animasi Docking (Badge mengecil dan merapat ke pojok atas agar adegan utama leluasa)
+  // Animasi Docking (Badge mengecil dan merapat ke pojok kiri atas, SEJAJAR HORIZONTAL dengan Watermark di kanan atas)
   const dock = interpolate(frame, [dockAt - 18, dockAt], [0, 1], clampEasing);
-  const scale = 1 - dock * 0.32;
-  const x = interpolate(dock, [0, 1], [540, 180]);
-  const y = interpolate(dock, [0, 1], [centerY, 260]);
+  const scale = 1 - dock * 0.36;
+  const x = interpolate(dock, [0, 1], [540, 45]);
+  const y = interpolate(dock, [0, 1], [centerY, 94]);
+  const translateXPercent = interpolate(dock, [0, 1], [-50, 0]);
 
   // Title Thumbnail menghilang halus saat narasi mulai masuk
   const titleOpacity = interpolate(frame, [titleUntil, titleUntil + 12], [1, 0], clampEasing);
@@ -69,8 +76,8 @@ export const CoverBadge: React.FC<CoverBadgeProps> = ({
           position: "absolute",
           left: `${x}px`,
           top: `${y}px`,
-          transform: `translate(-50%, -50%) scale(${scale})`,
-          transformOrigin: "center center",
+          transform: `translate(${translateXPercent}%, -50%) scale(${scale})`,
+          transformOrigin: "left center",
           display: "inline-flex",
           alignItems: "center",
           justifyContent: "center",

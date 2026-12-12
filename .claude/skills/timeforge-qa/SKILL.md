@@ -44,6 +44,15 @@ Setiap video wajib lolos 5 gerbang audit di bawah ini:
   ffmpeg -y -i out/<video>.mp4 -vf "fps=12/<durasi_detik>,scale=270:480,tile=4x3" -frames:v 1 out/qa-report/contact_sheet.jpg
   ```
 
+### 6. Template Compliance: BGM, Contextual SFX, Anti-PowerPoint & Physics Sim
+- Komposisi memakai `<DedaunSceneShell>` / `<TimeForgeSceneShell>` atau secara eksplisit me-mount `<BackgroundBgm>` (`bgm_dedaun_hangat.wav` / `bgm_timeforge_epik.wav`).
+- Kendaraan lewat, konstruksi, hujan, ketokan, maupun guncangan gempa wajib memiliki `<VehicleSfxCue>` / `<SceneSfxCue>` di dalam `<Sequence from={frame}>` serta animasi fisika nyata (seperti `computeSeismicSimulation` & `SeismicFaultWave` pada `TajMahalExplainer`).
+- Bebas dari kotak presentasi *PowerPoint* dan bebas `Stickman scale >= 0.5`.
+- Verifikasi cepat sebelum render:
+  ```bash
+  python scripts/check_template_compliance.py src/<CompositionId>.tsx
+  ```
+
 ---
 
 ## 2. AUTOMATED QA EXECUTION

@@ -13,18 +13,24 @@ Templates and reusable code are in `templates/` and `src/components/timeforge/`.
 ---
 
 ## Directorial Rules & Golden Laws
-1. **Durasi Wajib: Minimal 60 Detik (60–70s / ~135–160 kata):**
+1. **Full-Canvas Living Scene & Real-Life Architectural Realism (Anti-Presentasi):**
+   - Dilarang membuat kotak presentasi di atas dengan karakter berdiri di bawah seperti membaca slide.
+   - Bangunan ikonik, jembatan, jalan raya, dan interior wajib digambar semirip mungkin dengan wujud aslinya di dunia nyata (detail fasad, warna kubah/atap asli, tangga, kolam, trotoar kanstin, kendaraan, dan lanskap sekitar).
+2. **Proporsi Skala Real-World (`Stickman` Scale `0.12` – `0.22`):**
+   - `Stickman` memiliki kanvas dasar `1000×1600 px`. Di dalam adegan bersama bangunan/pagar/kendaraan, WAJIB gunakan `scale={0.12}` s.d. `scale={0.22}` agar proporsional. Dilarang menggunakan `scale >= 0.5` yang membuat karakter raksasa menutupi gedung.
+   - Untuk adegan massa/pekerja/pasukan, tampilkan **8–15+ karakter** dalam beberapa baris kedalaman (*multi-row crowd*).
+3. **Durasi Wajib: Minimal 60 Detik (60–70s / ~135–160 kata):**
    - Video explainer edukasi & sejarah harus memiliki durasi minimal 1 menit (60 detik) untuk memenuhi standar monetisasi, algoritma retensi Shorts/Reels, dan bobot cerita yang mendalam.
-2. **Engine 100% 2D Vector (Anti-3D):**
+4. **Engine 100% 2D Vector (Anti-3D):**
    - Dilarang membuat mesh Three.js, box geometry, atau render 3D primitif. Seluruh visual dibangun dari SVG beranimasi dan canvas di Remotion.
-3. **Detik 0 Wajib CoverBadge:**
+5. **Detik 0 Wajib CoverBadge:**
    - Setiap video wajib memasang `<CoverBadge />` di root komposisi (frame 0–45) di dalam safe zone IG Grid (`Y: 420–1500`).
    - Ekspor `out/cover-<CompositionId>.png` pada frame 30 sebagai aset thumbnail resmi.
-4. **Kaki Stickman Asimetris & Lutut Artikulasi:**
+6. **Kaki Stickman Asimetris & Lutut Artikulasi:**
    - Gunakan pose lunge dinamis atau bertolak pinggang gagah dengan sendi lutut fleksibel dan bayangan pijakan terpisah. Dilarang menggambar kaki jangka segitiga kaku.
-5. **Kinetic Subtitle di Dada (Y: 56–58%):**
+7. **Kinetic Subtitle di Dada (Y: 56–58%):**
    - Subtitle 42–56px (default 54px) font Impact weight 900 stroke 3–5px (default 5px) tepat di area dada/perut karakter. Dilarang menaruh subtitle di footer layar.
-6. **Kunci Durasi dari File Audio:**
+8. **Kunci Durasi dari File Audio:**
    - `durationInFrames = Math.ceil(audioDurationInSeconds * 30)`.
 
 ---
@@ -59,56 +65,44 @@ export const DURATION_IN_FRAMES = Math.ceil(audioDurationInSeconds * 30);
 Pecah video ke dalam shot 80–110 frame (2.7–3.7 detik) menggunakan `<Series>` dan `<Series.Sequence>`.
 Untuk beat naratif yang lebih panjang, bungkus isi `<Series.Sequence durationInFrames={N}>` dengan `<CameraShots durationInFrames={N} offset={k}>`: komponen ini memecah beat menjadi sub-shot 80–110 frame dengan camera cut (push-in, punch-in, pan, pull-out, dutch tilt). `N` harus bisa dibagi dalam rentang itu (contoh: 230 tidak bisa, 240 bisa); kalau tidak, render melempar error.
 
-### Langkah 4: Perakitan Scene (`src/components/timeforge/`)
-Import komponen modular yang tersedia:
+### Langkah 4: Perakitan Scene (`src/components/timeforge/` & `templates/SCENE_template.tsx`)
+WAJIB memakai template resmi (`TimeForgeSceneShell`, `TimeForgeTopInfoCard`, `computeSeismicSimulation`, `SeismicFaultWave`, `VehicleSfxCue`, `SceneSfxCue`) agar **BGM (`bgm_timeforge_epik.wav`)**, **SFX `<Sequence>`**, **CoverBadge**, **Watermark**, dan **simulasi fisika nyata (seperti menara miring jatuh menjauh keluar saat gempa pada `TajMahalExplainer`)** selalu aktif dan tidak berubah-ubah:
 ```tsx
+import { Series } from "remotion";
 import {
-  CameraShots,
-  CoverBadge,
-  FlagRibbon,
-  KineticSubtitle,
-  ParchmentBg,
-  SpeedLines,
-  Stickman,
+  SceneSfxCue,
+  TimeForgeSceneShell,
+  VehicleSfxCue,
 } from "./components/timeforge";
 
 export const MyComposition: React.FC = () => {
   return (
-    <AbsoluteFill style={{ backgroundColor: "#000000" }}>
-      {/* 1. Audio Narasi Global */}
-      <Audio src={staticFile("audio/<slug>_narasi.mp3")} volume={1} />
-
-      {/* 2. CoverBadge Detik 0 (IG Grid Safe Zone Y: 420-1500) */}
-      <CoverBadge
-        label="BENTENG KUNO"
-        title="TAK PERNAH JEBOL!"
-        titleUntil={45}
-        dockAt={60}
-      />
-
-      {/* 3. Sequences Adegan */}
+    <TimeForgeSceneShell
+      narrationFile="audio/<slug>_narasi.mp3"
+      subtitleWords={CUES}
+      durationInFrames={DURATION_IN_FRAMES}
+      badgeLabel="BENTENG KUNO"
+      badgeTitle="TAK PERNAH JEBOL!"
+      sfxLayer={
+        <>
+          <SceneSfxCue from={180} durationInFrames={105} sfx="earthquake" volume={0.55} />
+          <VehicleSfxCue from={60} durationInFrames={84} kind="car_pass" volume={0.34} />
+        </>
+      }
+    >
       <Series>
-        <Series.Sequence durationInFrames={180}>
-          <CameraShots durationInFrames={180} offset={0}>
-            <ParchmentBg mood="sunburst" />
-            <SpeedLines intensity={1.2} />
-            <div style={{ position: "absolute", top: "50%", left: "50%", transform: "translate(-50%, -50%)" }}>
-              <Stickman pose="point_forward" face="determined" accessory="headband" prop="flag" />
-            </div>
-          </CameraShots>
-        </Series.Sequence>
+        {/* Adegan full-canvas dunia nyata (Anti-PowerPoint), Stickman scale 0.12-0.22 */}
       </Series>
-
-      {/* 4. Subtitle Global di Tengah Dada */}
-      <KineticSubtitle words={CUES} top="58%" fontSize={54} />
-    </AbsoluteFill>
+    </TimeForgeSceneShell>
   );
 };
 ```
+Lihat contoh penuh siap salin di `templates/SCENE_template.tsx`.
 
-### Langkah 5: QA Stills & Verifikasi Cover Frame 30
-Ekspor frame cover untuk verifikasi:
+### Langkah 5: Compliance Audit, QA Stills & Verifikasi Cover Frame 30
+Jalankan cek template otomatis dan ekspor frame cover untuk verifikasi:
 ```bash
+python scripts/check_template_compliance.py src/<CompositionId>.tsx
 npx remotion still <CompositionId> out/cover-<CompositionId>.png --frame=30
 ```
 Periksa dengan mata kepala sendiri:

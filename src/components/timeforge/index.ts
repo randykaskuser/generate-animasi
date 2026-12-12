@@ -5,3 +5,7 @@ export * from "./KineticSubtitle";
 export * from "./FlagRibbon";
 export * from "./CoverBadge";
 export * from "./CameraShots";
+export * from "./Watermark";
+export * from "./OutroCTA";
+export * from "./TimeForgeTemplates";
+export * from "../shared/LivingBackdrop";

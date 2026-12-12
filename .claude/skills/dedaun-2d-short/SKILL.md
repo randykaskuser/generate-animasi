@@ -43,8 +43,13 @@ Komponen visual ada di `src/components/dedaun/`.
    ```bash
    .venv/bin/python3 scripts/generate_dedaun_voiceover.py content/<slug>/script.md public/audio/<slug>_narasi.mp3 content/<slug>/subtitles.json
    ```
-3. **Komposisi:** Gunakan komponen `src/components/dedaun/` (`DedaunStorybookBg`, `DedaunCharacter`, `DedaunSubtitle`, `TimeJumpOverlay`).
-4. **Render:**
+3. **Komposisi (Wajib Pakai Template Resmi Dedaun):**
+   Gunakan `templates/SCENE_template.tsx` (`DedaunSceneShell`, `DedaunTopInfoCard`, `DedaunForegroundDesk`, `DedaunForwardBus`, `VehicleSfxCue`, `SceneSfxCue` dari `src/components/dedaun/`).
+   - **BGM Wajib:** Otomatis terpasang via `DedaunSceneShell` (`public/audio/bgm_dedaun_hangat.wav`, volume halus `0.12–0.14`).
+   - **SFX Sinkron Wajib (`<Sequence>`):** Sertakan `VehicleSfxCue` saat kendaraan lewat (`sfx_kendaraan_lewat.wav` / `sfx_motor_lewat.wav` / `klakson_motor.wav`) dan `SceneSfxCue` untuk stempel, ketukan, atau hujan.
+   - **Anti-PowerPoint & Natural Desk Occlusion:** Full-canvas dunia nyata (`top = 1075, scale = 0.72` di belakang `DedaunForegroundDesk` `tableY = 1435` agar kaki tertutup alami; `top = 1105` di trotoar dengan `DedaunSubtitle` `top="88.5%"`).
+4. **Cek Kepatuhan Template & Render:**
    ```bash
+   python scripts/check_template_compliance.py src/<CompositionId>.tsx
    npx remotion render <CompositionId> out/<output-name>.mp4
    ```

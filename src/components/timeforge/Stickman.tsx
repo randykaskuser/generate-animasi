@@ -18,6 +18,7 @@ export type StickmanAccessory =
   | "headband"        // Ikat kepala merah putih pejuang
   | "turban"          // Sorban putih ulama/pangeran (Diponegoro)
   | "colonial_hat"    // Topi shako komandan Belanda
+  | "hard_hat"        // Helm proyek insinyur kuning
   | "none";
 
 export type StickmanProp =
@@ -270,6 +271,36 @@ export const Stickman: React.FC<StickmanProps> = ({
               <ellipse cx="0" cy="-145" rx="12" ry="28" fill="#dc2626" stroke="#000" strokeWidth="4" />
               {/* Pet Topi Depan */}
               <path d="M -115 10 Q 0 45 115 10" stroke="#000" strokeWidth="20" fill="none" strokeLinecap="round" />
+            </g>
+          )}
+
+          {/* Helm Proyek Insinyur Kuning (Engineering Hard Hat) */}
+          {accessory === "hard_hat" && (
+            <g transform="translate(0, -65)">
+              {/* Kubah Helm Kuning */}
+              <path
+                d="M -110 15 Q 0 -130 110 15 Z"
+                fill="#facc15"
+                stroke="#000"
+                strokeWidth="16"
+              />
+              {/* Pinggiran / Visor Helm */}
+              <path
+                d="M -135 15 Q 0 40 135 15"
+                stroke="#000"
+                strokeWidth="22"
+                fill="none"
+                strokeLinecap="round"
+              />
+              <path
+                d="M -130 15 Q 0 35 130 15"
+                stroke="#ca8a04"
+                strokeWidth="12"
+                fill="none"
+                strokeLinecap="round"
+              />
+              {/* Garis Reflektif Putih di Tengah */}
+              <line x1="0" y1="-80" x2="0" y2="10" stroke="#ffffff" strokeWidth="14" strokeLinecap="round" opacity={0.85} />
             </g>
           )}
 
