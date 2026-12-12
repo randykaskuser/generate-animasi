@@ -1,0 +1,83 @@
+{
+  "project": "Tes Edge 15s",
+  "version": "1.0.0",
+  "note": "Technical test after the system port: Edge-TTS id-ID-ArdiNeural, captions, CoverBadge, channel look. Not gated, not for upload.",
+  "channel": "sejarah-nusantara",
+  "format": "kisah-sejarah",
+  "staging": "stage-2d",
+  "composition": {
+    "id": "TesEdge15s",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "totalDurationFrames": 476
+  },
+  "audio": {
+    "narration": {
+      "file": "public/audio/narration.mp3",
+      "wordTimings": "public/audio/narration-words.json",
+      "durationFrames": 456,
+      "startFrame": 0,
+      "volume": 1,
+      "engine": "edge-tts id-ID-ArdiNeural"
+    }
+  },
+  "captions": {
+    "maxWordsPerGroup": 2,
+    "mergeWordsUpToChars": 3,
+    "centerY": 1344,
+    "switchOn": "spoken word start",
+    "stripPunctuation": true,
+    "replacements": [
+      {
+        "words": [
+          "tiga",
+          "kilometer"
+        ],
+        "text": "3 km"
+      },
+      {
+        "words": [
+          "dua",
+          "belas",
+          "gerbang"
+        ],
+        "text": "12 gerbang"
+      },
+      {
+        "words": [
+          "enam",
+          "belas",
+          "bastion"
+        ],
+        "text": "16 bastion"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01_Hook",
+      "startFrame": 0,
+      "durationInFrames": 75,
+      "archetypeId": "comparison"
+    },
+    {
+      "id": "S02_Rekor",
+      "startFrame": 75,
+      "durationInFrames": 125,
+      "archetypeId": "establishing-shot"
+    },
+    {
+      "id": "S03_Benteng",
+      "startFrame": 200,
+      "durationInFrames": 100,
+      "archetypeId": "establishing-shot"
+    },
+    {
+      "id": "S04_Angka",
+      "startFrame": 300,
+      "durationInFrames": 176,
+      "archetypeId": "close-up-detail"
+    }
+  ]
+}
